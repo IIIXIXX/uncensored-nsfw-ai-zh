@@ -1,0 +1,876 @@
+{
+  "lang": "zh",
+  "dir": "ltr",
+  "meta": {
+    "title": "无审查 NSFW AI 导航：54 款成人图像与视频工具（18+）",
+    "description": "仅限成年人（18+）。收录 54 款支持 NSFW 创作的无审查 AI 图像与视频模型、模型社区、在线生成器及本地客户端，已清晰标注免费额度。"
+  },
+  "gate": {
+    "heading": "本网站包含成人内容，你是否已满 18 周岁？",
+    "desc": "本站收录可生成裸露及成人内容的 AI 工具。仅限成年人且在当地法律允许的情况下访问。",
+    "dobLabel": "你的出生日期",
+    "yearPlaceholder": "年份",
+    "monthPlaceholder": "月份",
+    "dayPlaceholder": "日期",
+    "yearAria": "出生年份",
+    "monthAria": "出生月份",
+    "dayAria": "出生日期",
+    "dobOrder": "ymd",
+    "months": [
+      "1 月",
+      "2 月",
+      "3 月",
+      "4 月",
+      "5 月",
+      "6 月",
+      "7 月",
+      "8 月",
+      "9 月",
+      "10 月",
+      "11 月",
+      "12 月"
+    ],
+    "yearSuffix": " 年",
+    "daySuffix": " 日",
+    "enterBtn": "进入（我已满 18 岁）",
+    "leaveBtn": "离开",
+    "small": "本站不收录任何涉及未成年人、未经同意的真实人物或脱衣（Undress）类应用。",
+    "errEmpty": "请选择你的出生日期。",
+    "errUnder18": "抱歉，你必须年满 18 周岁才能访问。"
+  },
+  "nav": {
+    "ariaLabel": "主导航",
+    "items": [
+      "完整清单",
+      "图像",
+      "视频",
+      "本地运行",
+      "在线使用",
+      "大语言模型",
+      "精选模型"
+    ],
+    "cta": "查看清单"
+  },
+  "hero": {
+    "eyebrow": "仅限 18+ / 图像与视频 / 标注免费额度",
+    "h1Highlight": "无审查",
+    "h1Mid": " AI ",
+    "h1Muted": "成人图像与视频工具",
+    "lede": "收录 54 款允许成年人创作 NSFW 作品的模型、模型社区、在线生成器与本地客户端。逐一说明特点及是否免费。",
+    "btnAll": "查看全部 54 款",
+    "btnFree": "只看免费工具",
+    "note": "链接核验日期：2026 年 11 月 25 日"
+  },
+  "built": {
+    "label": "无缝兼容大家日常使用的主流生态与工具"
+  },
+  "band": {
+    "b1": "54 款工具。",
+    "span": "36 款免费。",
+    "b2": "26 款支持视频。",
+    "cta": "查看完整清单",
+    "stats": [
+      "收录工具总数",
+      "支持本地电脑运行",
+      "支持视频生成",
+      "完全免费"
+    ]
+  },
+  "best": {
+    "h2Main": "精选模型",
+    "h2Muted": "与上手教程",
+    "desc": "最推荐优先上手的 8 款模型。附各官方模型页真实示例图，以及完整的分步安装与参数指南。",
+    "fullGuide": "完整上手教程",
+    "hInstall": "安装与加载",
+    "hSettings": "推荐参数",
+    "hSample": "示例提示词（英文原词，直接复制使用）",
+    "hNeg": "负向提示词",
+    "hTips": "实用技巧",
+    "copy": "复制",
+    "copied": "已复制",
+    "factHardware": "硬件要求",
+    "factUseWith": "搭配工具",
+    "factDownload": "下载地址",
+    "models": {
+      "m-lustify": {
+        "kind": "图像 · 写实风格",
+        "what": "从立项之初就专为女性成人摄影打造的写实 SDXL 底模。肤质、光影与人体质感非常接近真实照片，几乎不需要复杂堆词，同时也能胜任普通全年龄（SFW）人像。",
+        "hardware": "SDXL 版本（ZENITH V9）：8 GB 显存流畅运行，Forge 中 6 GB 也可跑。新版 v10（Krea 2）体积更大：8 GB 显存用 Q4 GGUF，12 GB 用 fp8，24 GB 可跑完整版。",
+        "useWith": "SDXL 版可用 Forge Neo 或 ComfyUI；v10 Krea 2 版请使用 ComfyUI。",
+        "steps": [
+          "安装 Forge Neo 或 ComfyUI（下方“本地客户端”列表中提供下载链接）。",
+          "在 Civitai 模型页选择 ZENITH (V9) SDXL 版本，下载 <code>lustify_v9_finalsdxl_.safetensors</code>（约 6.8 GB）。需注册免费 Civitai 账号并在设置中开启成人内容显示。",
+          "Forge 放入 <code>models/Stable-diffusion</code> 目录；ComfyUI 放入 <code>models/checkpoints</code> 目录。",
+          "重启软件或点击刷新，在底模（Checkpoint）下拉菜单中选择 Lustify。",
+          "按下方推荐参数设置，填入提示词并点击生成即可。"
+        ],
+        "settings": [
+          [
+            "采样器",
+            "DPM++ 2M SDE, Karras"
+          ],
+          [
+            "步数（Steps）",
+            "30"
+          ],
+          [
+            "CFG",
+            "3 到 5"
+          ],
+          [
+            "分辨率",
+            "竖图 832 x 1216，方图 1024 x 1024"
+          ],
+          [
+            "VAE",
+            "已内置，无需额外加载"
+          ],
+          [
+            "触发标签",
+            "无需特殊标签，像写照片说明一样描述即可"
+          ]
+        ],
+        "tips": [
+          "提示词中务必写明成年人年龄，并在负向提示词中保留 <code>child, teen</code>。",
+          "加入 <code>amateur photo</code>、<code>phone photo</code> 或 <code>film grain</code> 等词会让画面更像实拍。",
+          "需要更高分辨率时，开启高清修复（Hires fix），放大 1.5 倍、重绘幅度（Denoise）设为 0.3。"
+        ],
+        "alt": "Lustify SDXL 官方示例图"
+      },
+      "m-juggernaut": {
+        "kind": "图像 · 写实风格",
+        "what": "知名度最高的 SDXL 写实模型之一。最终版 Ragnarok 融合了 NSFW 数据集（包含部分 Lustify），对裸体表现自然，尤其擅长电影感与氛围感镜头。",
+        "hardware": "常规使用建议 8 GB 显存；Forge 开启低显存模式可在 6 GB 上运行。",
+        "useWith": "Forge Neo（最简单）或 ComfyUI",
+        "steps": [
+          "安装 Forge Neo 或 ComfyUI。",
+          "在 Civitai 页面下载 <code>JuggernautXL_Ragnarok_ByRunDiffusion.safetensors</code>（约 6.9 GB）。",
+          "Forge 放入 <code>models/Stable-diffusion</code>；ComfyUI 放入 <code>models/checkpoints</code>。",
+          "刷新底模列表并选中该模型。",
+          "套用下方推荐参数即可开始生成。"
+        ],
+        "settings": [
+          [
+            "采样器",
+            "DPM++ 2M SDE"
+          ],
+          [
+            "步数（Steps）",
+            "30 到 40"
+          ],
+          [
+            "CFG",
+            "3 到 6（越低越显真实）"
+          ],
+          [
+            "分辨率",
+            "832 x 1216"
+          ],
+          [
+            "VAE",
+            "已内置"
+          ],
+          [
+            "负向提示词",
+            "建议留空起步，仅补充你明确不想要的元素"
+          ]
+        ],
+        "tips": [
+          "作者建议先不填负向提示词，仅在画面出现不需要的元素时再按需添加。",
+          "高清修复推荐：放大 1.5 倍、15 步、重绘幅度 0.3，放大算法选 <code>4x NMKD Siax</code>。",
+          "另有 Lightning 加速版：采样器选 DPM++ SDE，4 到 6 步，CFG 设为 1 到 2。"
+        ],
+        "alt": "Juggernaut XL Ragnarok 官方示例图"
+      },
+      "m-realvis": {
+        "kind": "图像 · 写实风格",
+        "what": "口碑极佳的写实 SDXL 融合模型，作者明确说明可高质量生成 SFW 与 NSFW 图像。五官和肤质非常干净，且提供适合入门显卡的 Lightning 极速版。",
+        "hardware": "8 GB 显存；Lightning 加速版即便在 6 GB 显存下出图也很快。",
+        "useWith": "Forge Neo（最简单）或 ComfyUI",
+        "steps": [
+          "安装 Forge Neo 或 ComfyUI。",
+          "下载 <code>RealVisXL_V5.0_fp16.safetensors</code>（6.8 GB）。务必选 fp16 版本，fp32 体积翻倍但画质无明显提升。",
+          "Forge 放入 <code>models/Stable-diffusion</code>；ComfyUI 放入 <code>models/checkpoints</code>。",
+          "在底模下拉菜单中选中它。",
+          "填入下方参数与作者推荐的负向提示词即可出图。"
+        ],
+        "settings": [
+          [
+            "采样器",
+            "DPM++ SDE Karras（30+ 步）或 DPM++ 2M Karras（50+ 步）"
+          ],
+          [
+            "CFG",
+            "4 到 7"
+          ],
+          [
+            "分辨率",
+            "896 x 1152 或 832 x 1216"
+          ],
+          [
+            "加速版",
+            "Lightning：DPM++ SDE Karras，4 到 6 步，CFG 1 到 2"
+          ],
+          [
+            "高清修复",
+            "1.1 到 1.5 倍，重绘幅度 0.1 到 0.3，4x UltraSharp"
+          ]
+        ],
+        "tips": [
+          "上方负向提示词来自模型原作者，仅额外补充了 <code>child, teen</code>。",
+          "在提示词开头加上 <code>RAW photo</code> 或 <code>film photo</code> 可获得最逼真的摄影质感。",
+          "日常快速试词可用 Lightning 版，确定构图后再切回完整 V5 精修出图。"
+        ],
+        "alt": "RealVisXL V5 官方示例图"
+      },
+      "m-ponyreal": {
+        "kind": "图像 · 写实 Pony 系",
+        "what": "面向真实摄影风格微调的 Pony Diffusion V6 衍生模型。既保留了 Pony 生态全部标签、姿势控制与海量 LoRA 兼容性，又能呈现真实皮肤、光影与人体质感，是 Civitai 下载量最高的成人模型之一。",
+        "hardware": "8 GB 显存，与常规 SDXL 模型相同。",
+        "useWith": "Forge Neo（最简单）或 ComfyUI",
+        "steps": [
+          "安装 Forge Neo 或 ComfyUI。",
+          "下载最新主力版本（例如 <code>PonyRealism_v2.2_VAE.safetensors</code>，约 6.9 GB），已内置 VAE。",
+          "Forge 放入 <code>models/Stable-diffusion</code>；ComfyUI 放入 <code>models/checkpoints</code>。",
+          "选中模型，并将 <code>Clip skip</code> 设为 2。",
+          "在提示词开头加上下方质量评分标签（score tags）即可生成。"
+        ],
+        "settings": [
+          [
+            "采样器",
+            "DPM++ 2M SDE Karras 或 Euler a"
+          ],
+          [
+            "步数（Steps）",
+            "30 及以上"
+          ],
+          [
+            "CFG",
+            "6 到 7"
+          ],
+          [
+            "Clip skip",
+            "2"
+          ],
+          [
+            "分辨率",
+            "1024 px 以上，如 896 x 1152 或 832 x 1216"
+          ],
+          [
+            "正向评分标签",
+            "开头加 score_9, score_8_up, score_7_up, BREAK"
+          ],
+          [
+            "负向评分标签",
+            "score_4, score_5, score_6"
+          ]
+        ],
+        "tips": [
+          "作者建议使用 <code>female</code> 和 <code>male</code> 代替 <code>woman</code> 和 <code>man</code>。",
+          "单个提示词的权重不要超过 1.5。",
+          "每条提示词都建议加上 <code>mature female</code> 或明确的成年年龄。"
+        ],
+        "alt": "Pony Realism 官方示例图"
+      },
+      "m-cyberpony": {
+        "kind": "图像 · 写实 Pony 系",
+        "what": "Cyberdelia 打造的写实 Pony 融合模型，人脸和皮肤非常精致。兼容各类 Pony LoRA，而且即便去掉 Pony 的 score 评分标签，像普通摄影模型一样写词也能出好图。",
+        "hardware": "8 GB 显存。",
+        "useWith": "Forge Neo（最简单）或 ComfyUI",
+        "steps": [
+          "安装 Forge Neo 或 ComfyUI。",
+          "下载 <code>CyberRealisticPony_V18.0_F16.safetensors</code>（6.8 GB）。无需下载体积翻倍的 F32 版本。",
+          "Forge 放入 <code>models/Stable-diffusion</code>；ComfyUI 放入 <code>models/checkpoints</code>。",
+          "选中模型并将 <code>Clip skip</code> 设为 2。",
+          "套用下方作者推荐的正负提示词即可；想让全身照的人脸更清晰，建议配合 ADetailer 与 <code>face_yolov9c.pt</code>。"
+        ],
+        "settings": [
+          [
+            "采样器",
+            "DPM++ SDE Karras、DPM++ 2M Karras 或 Euler a"
+          ],
+          [
+            "步数（Steps）",
+            "30 及以上"
+          ],
+          [
+            "CFG",
+            "5"
+          ],
+          [
+            "Clip skip",
+            "2"
+          ],
+          [
+            "分辨率",
+            "896 x 1152 或 832 x 1216"
+          ],
+          [
+            "触发标签",
+            "score_9, score_8_up, score_7_up，后接主体描述"
+          ]
+        ],
+        "tips": [
+          "不加 score 评分标签同样能产出高质量照片。",
+          "全身构图时使用 ADetailer 可显著修复远景小脸细节。",
+          "可搭配任意 Pony NSFW LoRA，权重建议从 0.6 起步微调。"
+        ],
+        "alt": "CyberRealistic Pony 官方示例图"
+      },
+      "m-cyberill": {
+        "kind": "图像 · 写实 Illustrious 系",
+        "what": "基于 Illustrious XL 微调的写实模型，把 Illustrious 庞大的标签知识库转化成相机实拍质感。非常适合时尚杂志风、华丽写真和带写实质感的奇幻题材。",
+        "hardware": "8 GB 显存。",
+        "useWith": "Forge Neo（最简单）或 ComfyUI",
+        "steps": [
+          "安装 Forge Neo 或 ComfyUI。",
+          "下载 <code>CyberIllustrious_V12_FP16.safetensors</code>（6.8 GB），已内置 VAE。",
+          "Forge 放入 <code>models/Stable-diffusion</code>；ComfyUI 放入 <code>models/checkpoints</code>。",
+          "在底模菜单中选中它。",
+          "输入标签或简短英文句子，搭配下方参数生成。"
+        ],
+        "settings": [
+          [
+            "采样器",
+            "DPM++ SDE Karras、DPM++ 2M Karras 或 Euler a"
+          ],
+          [
+            "步数（Steps）",
+            "30 及以上"
+          ],
+          [
+            "CFG",
+            "4 到 5"
+          ],
+          [
+            "分辨率",
+            "896 x 1152 或 832 x 1216"
+          ],
+          [
+            "极速版本",
+            "DMD2 版本大幅减少所需采样步数"
+          ]
+        ],
+        "tips": [
+          "Illustrious 生态的标签在这里依然生效，可以与摄影关键词混用。",
+          "正向加上 <code>mature female</code>，负向保留 <code>child, loli, petite</code>。",
+          "想要快速试词抽卡时，可以试试 DMD2 极速版。"
+        ],
+        "alt": "CyberRealistic CyberIllustrious 官方示例图"
+      },
+      "m-uncanny": {
+        "kind": "图像 · 写实 Chroma 系",
+        "what": "基于开源无审查底模 Chroma1 HD 的写实微调版。完整保留 Chroma 丰富的概念理解力，同时让人物与环境都呈现真实照片观感。",
+        "hardware": "fp8 版需 12 GB 显存；bf16 需 24 GB；Hugging Face 上的 GGUF 量化版可在 8 GB 显存运行。",
+        "useWith": "ComfyUI",
+        "steps": [
+          "安装并将 ComfyUI 更新至最新版本。",
+          "下载 <code>UnCanny_v1.3</code>（fp8 约 8.7 GB 或 bf16 约 17.4 GB），放入 <code>models/diffusion_models</code> 目录。",
+          "同时需要下载 Chroma 文本编码器 <code>t5xxl_fp8_e4m3fn.safetensors</code> 放入 <code>models/text_encoders</code>，以及 <code>ae.safetensors</code> 放入 <code>models/vae</code>。",
+          "在 ComfyUI 的 Templates（模板）中打开默认 Chroma 工作流，在模型加载器里切换为 UnCanny。",
+          "用简单的自然语言句子描述画面，点击运行即可。"
+        ],
+        "settings": [
+          [
+            "步数（Steps）",
+            "30 到 40（Flash 加速版：15 到 17）"
+          ],
+          [
+            "CFG",
+            "约 3.5（Flash 版：1）"
+          ],
+          [
+            "采样器",
+            "res_2m、dpmpp_sde 或 exp_heun_2_x0_sde"
+          ],
+          [
+            "调度器（Scheduler）",
+            "bong_tangent、beta 或 beta57"
+          ],
+          [
+            "分辨率",
+            "1024 x 1024 或 896 x 1152"
+          ]
+        ],
+        "tips": [
+          "简明直白的自然语言句子效果最好，可参考原作者示例风格。",
+          "负向提示词仅在 CFG 大于 1 时生效；需要强排除元素时请使用基础版而非 Flash 版。",
+          "Flash 版生成速度大约快一倍。"
+        ],
+        "alt": "UnCanny Chroma 官方示例图"
+      },
+      "m-smoothwan": {
+        "kind": "视频 · Wan 2.2 微调模型",
+        "what": "专为成人动态动作微调的 Wan 2.2 14B 视频模型，已内置 Lightx2v 加速 LoRA。兼顾写实与二次元风格，支持文生视频（T2V）与图生视频（I2V），仅需 4 到 6 步即可出片。基础 Wan 模型仓库：github.com/Wan-Video。",
+        "hardware": "fp16 版本需 16 GB 及以上显存；模型页同时提供适合 8 到 12 GB 显存的 GGUF 量化版。",
+        "useWith": "ComfyUI",
+        "steps": [
+          "安装并将 ComfyUI 更新至最新版。",
+          "成对下载模型文件：<code>SmoothMix_T2V_High_v4</code> 和 <code>SmoothMix_T2V_Low_v4</code>（或对应的 I2V 图生视频一对），放入 <code>models/diffusion_models</code> 目录。",
+          "下载 Wan 2.2 文本编码器（<code>umt5 xxl</code>）放入 <code>models/text_encoders</code>，下载 Wan VAE 放入 <code>models/vae</code>（ComfyUI 的 Wan 2.2 官方模板中列有对应文件）。",
+          "加载模型页提供的 Smooth Workflow，或打开 ComfyUI 的 Wan 2.2 14B 模板，将高低噪模型替换为 SmoothMix 的 High 和 Low 文件。",
+          "在提示词中加入 <code>smoothmixrealism</code> 或 <code>realistic style</code> 即可开始生成。"
+        ],
+        "settings": [
+          [
+            "步数（Steps）",
+            "4 或 6"
+          ],
+          [
+            "CFG",
+            "1"
+          ],
+          [
+            "采样器",
+            "Euler a（Normal）或 UniPC（Simple）"
+          ],
+          [
+            "分辨率",
+            "主流配置 480 x 720，高配显卡 560 x 940"
+          ],
+          [
+            "触发词",
+            "smoothmixrealism, realistic style, smoothmixanime, anime style"
+          ],
+          [
+            "LoRA 权重",
+            "建议从 0.3 到 0.5 起步"
+          ]
+        ],
+        "tips": [
+          "建议先不挂载额外 LoRA 直接测试，官方展示视频均未叠加 LoRA。",
+          "先用 Lustify 或 CyberRealistic 生成高质量底图，再交由 I2V 图生视频版驱动，人体结构会更稳定。",
+          "单段视频控制在 5 秒左右，长片建议分段生成后再拼接。"
+        ],
+        "alt": "Smooth Mix Wan 2.2 官方示例视频"
+      }
+    }
+  },
+  "webq": {
+    "onlineMain": "在线直出，无需安装",
+    "onlineMuted": "3 步上手",
+    "localMain": "本地电脑",
+    "localMuted": "快速上手",
+    "items": [
+      {
+        "name": "Venice",
+        "steps": [
+          "访问 venice.ai 注册免费账号。",
+          "打开设置（Settings），关闭安全模式（Safe Mode）并确认已满 18 岁。",
+          "选择图像模型，输入提示词直接生成。"
+        ]
+      },
+      {
+        "name": "Perchance",
+        "steps": [
+          "打开 Perchance AI 图像生成页，无需注册账号。",
+          "输入提示词并挑选画面风格。",
+          "点击生成。支持成人提示词，除非手动保存，否则不会留存结果。"
+        ]
+      },
+      {
+        "name": "Unstable Diffusion",
+        "steps": [
+          "访问 unstability.ai 免费注册账号。",
+          "选择写实、二次元等风格并输入提示词。",
+          "使用每日赠送的免费额度直接生成。"
+        ]
+      },
+      {
+        "name": "ArtBot (AI Horde)",
+        "steps": [
+          "打开 artbot.site，无需登录账号。",
+          "在设置中允许 NSFW，并选择 Pony 或 Juggernaut 等模型。",
+          "输入提示词开始生成。由志愿者的分布式显卡渲染，排队稍等片刻即可。"
+        ]
+      },
+      {
+        "name": "Frosting",
+        "steps": [
+          "访问 frosting.ai，填写出生日期完成注册。",
+          "选择二次元、福瑞（Furry）或写实摄影风格。",
+          "输入提示词，直接使用 100 次免费生成额度，成图默认私密保存。"
+        ]
+      },
+      {
+        "name": "Civitai Generate",
+        "steps": [
+          "登录 civitai.com 并在账号设置中开启成人内容（Mature content）。",
+          "进入 Generate 在线生成页，选择 Pony Realism 或 Lustify 等底模。",
+          "输入提示词，消耗每日免费领取的 Buzz 积分生成。"
+        ]
+      },
+      {
+        "name": "NSFW Wan",
+        "steps": [
+          "打开 nsfwwan.video 并确认已满 18 岁。",
+          "上传一张 AI 成年角色参考图，或直接输入文字提示词。",
+          "选择 Wan 模型生成短视频。"
+        ]
+      },
+      {
+        "name": "BoredSexy Studio",
+        "steps": [
+          "打开 boredsexy.studio，确认 18+ 并注册领取免费积分。",
+          "选择奇幻模板，或自己编写提示词。",
+          "选定 AI 虚拟角色作为主角，生成图像或视频。"
+        ]
+      },
+      {
+        "name": "Locally Uncensored",
+        "steps": [
+          "从官网下载对应 Windows、Linux 或 Mac 的安装包。",
+          "运行安装程序，会自动检测 Ollama 或 LM Studio 并帮你配置好 ComfyUI。",
+          "选择对话、图像或视频模型即可开用。"
+        ]
+      },
+      {
+        "name": "GLM 5.3 Uncensored",
+        "steps": [
+          "安装 TabbyAPI 或搭配 ExLlamaV3 加载器的 text-generation-webui。",
+          "从 Hugging Face 下载 EXL3 3.0bpw 量化目录（约 55 GB）。",
+          "在 64 GB+ 显存环境下使用 ExLlamaV3 加载器启动即可对话。"
+        ]
+      },
+      {
+        "name": "AnimateDiff Evolved",
+        "steps": [
+          "在 ComfyUI 中打开 Manager，搜索 AnimateDiff Evolved 并安装。",
+          "下载动作模块（如 <code>mm_sd_v15_v2</code> 或 SDXL 动作模块）放入其 models 目录。",
+          "加载示例工作流，选好你的 NSFW 底模即可渲染动画。"
+        ]
+      },
+      {
+        "name": "Qwen Image",
+        "steps": [
+          "更新 ComfyUI 并打开 Templates（模板）。",
+          "选择 Qwen Image 或 Qwen Image Edit，按提示下载所需模型文件。",
+          "从 Civitai 下载 Qwen NSFW LoRA 放入 <code>models/loras</code> 即可生成。"
+        ]
+      }
+    ]
+  },
+  "list": {
+    "title": "完整清单",
+    "desc": "所有链接均于 2026 年 11 月 25 日实测可打开。本地模型永久免费；在线站点规则可能随时变动，请留意各站服务条款。",
+    "searchPlaceholder": "搜索 54 款工具（支持中英文）",
+    "searchAria": "搜索工具",
+    "filterAria": "分类筛选",
+    "filters": {
+      "all": "全部",
+      "image": "图像",
+      "video": "视频",
+      "local": "本地",
+      "online": "在线",
+      "free": "免费",
+      "llm": "大语言模型"
+    },
+    "shownFmt": "显示 {n} 项",
+    "empty": "没有找到匹配项，换个关键词试试吧。",
+    "badges": {
+      "model": "本地模型",
+      "hub": "模型社区",
+      "web": "在线生成",
+      "ui": "本地客户端",
+      "llm": "无审查 LLM"
+    },
+    "tags": {
+      "image": "图像",
+      "video": "视频",
+      "image_video": "图像 + 视频",
+      "text": "文本",
+      "free": "免费",
+      "freemium": "免费增值",
+      "paid": "付费"
+    },
+    "cards": [
+      {
+        "name": "Pony V7",
+        "best": "最新一代 Pony 底模。兼顾二次元、福瑞与写实风格，训练过程未加裸露过滤。",
+        "q": "pony v7 newest pony base. anime, furry and realistic, trained without a nudity filter. local model image free 本地模型 图像 免费 最新一代 pony 底模 二次元 福瑞 写实 无裸露过滤"
+      },
+      {
+        "name": "Pony Diffusion V6 XL",
+        "best": "撑起数千款成人 LoRA 生态的经典 SDXL 底模。",
+        "q": "pony diffusion v6 xl the classic sdxl checkpoint behind thousands of adult loras. local model image free 本地模型 图像 免费 经典 sdxl 底模 成人 lora 生态"
+      },
+      {
+        "name": "Illustrious XL",
+        "best": "顶级二次元 SDXL 底模。拥有海量标签知识库，成人标签开箱即用。",
+        "q": "illustrious xl top anime sdxl base. huge tag knowledge, adult tags work out of the box. local model image free 本地模型 图像 免费 顶级 二次元 动漫 sdxl 底模 标签知识库 成人标签开箱即用"
+      },
+      {
+        "name": "NoobAI XL",
+        "best": "基于更大数据集微调的 Illustrious 衍生模型，画风锐利且标签控制极强。",
+        "q": "noobai xl illustrious finetune on a bigger dataset. sharp anime with full tag control. local model image free 本地模型 图像 免费 illustrious 更大数据集微调 锐利 二次元 动漫 精准标签控制"
+      },
+      {
+        "name": "WAI Illustrious SDXL",
+        "best": "下载量名列前茅的 Illustrious 融合模型。画风干净细腻，无审查过滤。",
+        "q": "wai illustrious sdxl one of the most downloaded illustrious mixes. clean anime, no filter. local model image free 本地模型 图像 免费 下载量最高 illustrious 融合模型 干净 二次元 动漫 无过滤"
+      },
+      {
+        "name": "Chroma1 HD",
+        "best": "基于 Flux 架构的无审查开源模型，采用 Apache 2.0 开源协议。",
+        "q": "chroma1 hd open flux based model trained uncensored. apache 2.0 license. local model image free 本地模型 图像 免费 开源 flux 架构 无审查训练 apache 2.0 协议"
+      },
+      {
+        "name": "Juggernaut XL",
+        "best": "口碑首选的 SDXL 写实底模，配合恰当提示词可出色驾驭裸体题材。",
+        "q": "juggernaut xl go to sdxl realism checkpoint. handles nudity well with the right prompt. local model image free 本地模型 图像 免费 首选 sdxl 写实底模 裸体 电影感"
+      },
+      {
+        "name": "RealVisXL V5",
+        "best": "人像与肤质极具摄影感的 SDXL 模型，也是各类成人 LoRA 的热门底模。",
+        "q": "realvisxl v5 photoreal sdxl people and skin. popular base for adult loras. local model image free 本地模型 图像 免费 写实摄影 sdxl 人像 皮肤质感 成人 lora 热门底模"
+      },
+      {
+        "name": "Lustify SDXL",
+        "best": "从底层训练就专为 NSFW 摄影打造的写实 SDXL 底模。",
+        "q": "lustify sdxl realistic sdxl checkpoint made for nsfw from the start. local model image free 本地模型 图像 免费 写实 sdxl 底模 专为成人 nsfw 打造"
+      },
+      {
+        "name": "Z Image Turbo",
+        "best": "高速 6B 写实出图模型，仅做轻度过滤，12 GB 显存即可运行。",
+        "q": "z image turbo fast 6b photoreal model. light filtering, runs on 12 gb. local model image free 本地模型 图像 免费 高速 6b 写实模型 轻度过滤 12gb 显存可跑"
+      },
+      {
+        "name": "Pony Realism",
+        "best": "写实风格 Pony 微调模型，真实肤质光影与全套 Pony 标签/LoRA 兼得。",
+        "q": "pony realism realistic pony finetune. real skin and light with all the pony tags and loras. local model image free 本地模型 图像 免费 写实 pony 微调 真实肤质光影 兼容全部 pony 标签与 lora"
+      },
+      {
+        "name": "CyberRealistic Pony",
+        "best": "人脸极为精致干净的写实 Pony 融合模型，成人写实圈超高人气之选。",
+        "q": "cyberrealistic pony photoreal pony mix with clean faces. huge favourite for adult realism. local model image free 本地模型 图像 免费 写实 pony 融合 五官干净 成人写实人气王"
+      },
+      {
+        "name": "CyberRealistic CyberIllustrious",
+        "best": "拥有真实照片质感的 Illustrious 微调模型，保留完整 Illustrious 标签控制力。",
+        "q": "cyberrealistic cyberillustrious illustrious finetune that looks like a real photo, with illustrious tag control. local model image free 本地模型 图像 免费 illustrious 写实微调 真实照片质感 标签控制"
+      },
+      {
+        "name": "UnCanny Chroma",
+        "best": "写实风 Chroma 微调模型。自然语言直出真实人像，无任何过滤限制。",
+        "q": "uncanny chroma photoreal chroma finetune. natural sentences, real looking people, no filter. local model image free 本地模型 图像 免费 写实 chroma 微调 自然语言 真实人像 无过滤"
+      },
+      {
+        "name": "Qwen models",
+        "best": "包含 Qwen Image 与 Qwen Image Edit。权重开源、过滤较轻，Civitai 上已有大量 NSFW LoRA。",
+        "q": "qwen models qwen image and qwen image edit. open weights, light filter, nsfw loras on civitai. local model image free 本地模型 图像 免费 通义千问 图像生成与编辑 开源权重 轻度过滤 civitai 有 nsfw lora"
+      },
+      {
+        "name": "Flux finetunes",
+        "best": "原版 Flux 默认仅限 SFW，各类成人微调版与专用 LoRA 集中在 Civitai。",
+        "q": "flux finetunes base flux is sfw. the adult finetunes and loras live on civitai. local model image free 本地模型 图像 免费 flux 微调与 lora 成人分支都在 civitai"
+      },
+      {
+        "name": "Smooth Mix Wan 2.2",
+        "best": "内置加速 LoRA 的 Wan 2.2 NSFW 微调视频模型，仅需 4 到 6 步即可出片。",
+        "q": "smooth mix wan 2.2 wan 2.2 nsfw finetune with the speed lora baked in. 4 to 6 steps. local model video free 本地模型 视频 免费 wan 2.2 成人微调 内置加速 lora 4到6步极速出片"
+      },
+      {
+        "name": "Wan 2.2",
+        "best": "目前最强的开源视频基座模型，Civitai 上拥有庞大的 NSFW LoRA 生态。",
+        "q": "wan 2.2 best open video model. huge nsfw lora scene on civitai. local model video free 本地模型 视频 免费 最强开源视频模型 庞大 nsfw lora 生态"
+      },
+      {
+        "name": "HunyuanVideo 1.5",
+        "best": "腾讯开源的混元视频模型，无内置过滤，动态表现力出色。",
+        "q": "hunyuanvideo 1.5 tencent open video model, no built in filter, strong motion. local model video free 本地模型 视频 免费 腾讯混元开源视频模型 无内置审查 动作幅度强"
+      },
+      {
+        "name": "LTX 2.3",
+        "best": "带音频同步的高速开源视频模型，中端显卡即可流畅运行。",
+        "q": "ltx 2.3 fast open video with audio. runs on mid range gpus. local model video free 本地模型 视频 免费 高速开源音视频同步生成 中端显卡可跑"
+      },
+      {
+        "name": "FramePack",
+        "best": "仅需 6 GB 显存即可把单张静态图片延展成长视频片段。",
+        "q": "framepack turn one image into a long clip on just 6 gb vram. local model video free 本地模型 视频 免费 单图转长视频 仅需6gb显存 低显存图生视频"
+      },
+      {
+        "name": "Civitai",
+        "best": "全球最大的成人底模与 LoRA 集散地，记得在设置中开启成人内容开关。",
+        "q": "civitai biggest hub for adult checkpoints and loras. turn on mature content in settings. model hub image + video freemium 模型社区 在线 图像 视频 免费增值 最大成人底模与 lora 集散地 开启成人内容"
+      },
+      {
+        "name": "Civitai Generate",
+        "best": "直接用 Buzz 积分在浏览器运行 Civitai 上的模型，使用前先开启成人内容。",
+        "q": "civitai generate run civitai models in your browser with buzz credits. turn on mature content first. web generator image + video freemium 在线生成 浏览器运行 buzz 积分 图像 视频 免费增值"
+      },
+      {
+        "name": "TensorHub",
+        "best": "Tensor.art 转为全年龄站后，原有的成人模型资源均已迁移至此。",
+        "q": "tensorhub tensor.art went sfw, so its adult models moved here. model hub image + video freemium 模型社区 在线 图像 视频 免费增值 tensor.art 成人模型迁移新站"
+      },
+      {
+        "name": "SeaArt",
+        "best": "海量 LoRA 资源库，通过年龄验证后可在私密模式下进行成人内容生成。",
+        "q": "seaart massive lora library. adult gens in private mode after age check. model hub image + video freemium 模型社区 海艺 在线 图像 视频 免费增值 海量 lora 库 私密模式成人生成"
+      },
+      {
+        "name": "Unstable Diffusion",
+        "best": "从诞生起就主打无过滤艺术创作的在线平台，每天提供免费生成次数。",
+        "q": "unstable diffusion built for unfiltered art from day one. free daily gens. web generator image freemium 在线生成 图像 免费增值 无过滤艺术 每日免费额度"
+      },
+      {
+        "name": "Perchance",
+        "best": "免注册、不限次数，支持成人提示词，由页面广告支撑免费运行。",
+        "q": "perchance no sign up, no limit. adult prompts work, ads pay for it. web generator image free 在线生成 图像 免费 免注册 不限次数 广告维持免费"
+      },
+      {
+        "name": "Venice",
+        "best": "注重隐私的无审查对话、图像与视频平台，在设置中关闭安全模式即可。",
+        "q": "venice private uncensored chat, image and video. turn off safe mode. web generator image + video freemium 在线生成 图像 视频 免费增值 隐私无审查 对话 绘图 视频 关闭安全模式"
+      },
+      {
+        "name": "Pollinations",
+        "best": "聚合多款开源模型的免费图像生成与 API 服务，安全过滤为可选项。",
+        "q": "pollinations free image api with open models. safe filter is optional. web generator image free 在线生成 图像 免费 免费绘图 api 开源模型 可关闭安全过滤"
+      },
+      {
+        "name": "Mage",
+        "best": "模型选择极其丰富的在线图生图与视频平台，向 18+ 用户开放成人模式。",
+        "q": "mage huge model menu for image and video. adult mode for 18+ users. web generator image + video freemium 在线生成 图像 视频 免费增值 模型库丰富 18+ 成人模式"
+      },
+      {
+        "name": "Dezgo",
+        "best": "免费在线生成器，界面内直接提供成人显式内容开关。",
+        "q": "dezgo free online generator with an explicit content switch. web generator image + video freemium 在线生成 图像 视频 免费增值 自带成人内容开关"
+      },
+      {
+        "name": "AI Horde",
+        "best": "由志愿者贡献的分布式 GPU 算力网络，无需账号，开启许可的节点允许 NSFW。",
+        "q": "ai horde volunteer gpus, no account. nsfw allowed on opted in workers. web generator image free 在线生成 图像 免费 分布式志愿算力 免账号 支持 nsfw 节点"
+      },
+      {
+        "name": "ArtBot",
+        "best": "基于 AI Horde 的易用网页客户端，可一键开启 NSFW 并任选社区模型。",
+        "q": "artbot easy web app on top of ai horde. toggle nsfw, pick any model. web generator image free 在线生成 图像 免费 ai horde 网页前端 一键开关 nsfw 任选模型"
+      },
+      {
+        "name": "Frosting",
+        "best": "提供 100 次免费生成，涵盖成人二次元、福瑞与写实风格，作品默认私密。",
+        "q": "frosting 100 free gens. adult anime, furry and photo styles, private by default. web generator image freemium 在线生成 图像 免费增值 100次免费生成 二次元 福瑞 写实 默认私密"
+      },
+      {
+        "name": "PixAI",
+        "best": "二次元创作体验极佳；允许成人二次元内容，但不允许写实类 NSFW。",
+        "q": "pixai best for anime. adult anime is allowed, realistic nsfw is not. web generator image + video freemium 在线生成 图像 视频 免费增值 专注二次元动漫 允许成人二次元 禁止写实 nsfw"
+      },
+      {
+        "name": "Moescape",
+        "best": "原 Yodayo 的全新站点，主打二次元绘图，成年验证后可开启 18+ 模式。",
+        "q": "moescape yodayo's new home. anime art with an 18+ mode for verified adults. web generator image freemium 在线生成 图像 免费增值 yodayo 新站 二次元绘图 成年验证后开启 18+ 模式"
+      },
+      {
+        "name": "Promptchan",
+        "best": "面向成人的在线图像与视频生成工具，提供基础免费额度。",
+        "q": "promptchan adult image and video maker with a free tier. web generator image + video freemium 在线生成 图像 视频 免费增值 成人图像视频生成器 带免费额度"
+      },
+      {
+        "name": "PornWorks",
+        "best": "内置丰富图像与短视频预设的成人在线生成器。",
+        "q": "pornworks adult generator with presets for image and short video. web generator image + video freemium 在线生成 图像 视频 免费增值 成人预设模板 图像与短视频"
+      },
+      {
+        "name": "Seduced",
+        "best": "专业级成人在线生成器，支持视频生成、片段续写及自定义模型。",
+        "q": "seduced pro adult generator with video, extend and custom models. web generator image + video paid 在线生成 图像 视频 付费 专业成人生成 视频续写 自定义模型"
+      },
+      {
+        "name": "NSFW Generator",
+        "best": "上手极简的成人文生图站点，带有公开作品画廊可供参考。",
+        "q": "nsfw generator simple adult prompt to image with a public gallery. web generator image freemium 在线生成 图像 免费增值 极简文生图 附公开画廊"
+      },
+      {
+        "name": "Aitubo",
+        "best": "综合型图像与视频创作平台，提供可选的 NSFW 开关。",
+        "q": "aitubo mixed image and video platform with an nsfw option. web generator image + video freemium 在线生成 图像 视频 免费增值 综合图生视频平台 含 nsfw 选项"
+      },
+      {
+        "name": "NSFW Wan",
+        "best": "在浏览器中直接体验 Wan 2.1 至 2.7 NSFW 微调模型，支持图生/文生视频，无需安装。",
+        "q": "nsfw wan wan 2.1 to 2.7 nsfw finetunes in the browser. image or text to video, no install. web generator video freemium 在线生成 视频 免费增值 浏览器直接跑 wan 成人微调 图生视频 文生视频 免安装"
+      },
+      {
+        "name": "BoredSexy Studio",
+        "best": "主打私密创作的成人图像与视频工作室，注册即赠免费积分。",
+        "q": "boredsexy studio private adult image and video studio. free credits when you sign up. web generator image + video freemium 在线生成 图像 视频 免费增值 私密成人工作室 注册送免费积分"
+      },
+      {
+        "name": "ComfyUI",
+        "best": "节点式工作流客户端，能够运行本站收录的全部图像与视频模型。",
+        "q": "comfyui node based ui. runs every model here, image and video. local ui image + video free 本地客户端 图像 视频 免费 节点式工作流 支持全部图像与视频模型"
+      },
+      {
+        "name": "Forge Neo",
+        "best": "延续 A1111 经典操作布局但速度更快，现已支持 Flux、Chroma 与 Wan。",
+        "q": "forge neo a1111 style ui, faster, supports flux, chroma and wan. local ui image free 本地客户端 图像 免费 a1111 经典界面 更快 支持 flux chroma wan"
+      },
+      {
+        "name": "SwarmUI",
+        "best": "前端是清爽直观的标签页，底层则完整继承了 ComfyUI 的强大引擎。",
+        "q": "swarmui simple tabs up front, comfyui power underneath. local ui image + video free 本地客户端 图像 视频 免费 简洁标签页 底层驱动 comfyui"
+      },
+      {
+        "name": "Fooocus",
+        "best": "输入提示词就能直接出图，新手入门 SDXL 最省心的本地工具。",
+        "q": "fooocus type a prompt and go. easiest start for sdxl. local ui image free 本地客户端 图像 免费 输入提示词即出图 sdxl 最轻松入门工具"
+      },
+      {
+        "name": "InvokeAI",
+        "best": "打磨精良的专业画布，局部重绘（Inpaint）与扩图体验极佳，本地版免费。",
+        "q": "invokeai polished canvas for inpaint and outpaint. free local version. local ui image free 本地客户端 图像 免费 专业画布 局部重绘 扩图 免费本地版"
+      },
+      {
+        "name": "Draw Things",
+        "best": "专为 Mac、iPhone 和 iPad 打造的本地应用，完全离线运行且无内容过滤。",
+        "q": "draw things local app for mac, iphone and ipad. no filter, offline. local ui image + video free 本地客户端 图像 视频 免费 苹果 mac iphone ipad 离线运行 无过滤"
+      },
+      {
+        "name": "Locally Uncensored",
+        "best": "一站式安装器，集成无审查对话、Flux 绘图与 Wan 视频。开源可本地运行，无显卡也可在线体验。",
+        "q": "locally uncensored one installer for uncensored chat, flux images and wan video. open source, or online with no gpu. local ui image + video free 本地客户端 图像 视频 免费 一键整合包 无审查对话 flux 绘图 wan 视频 开源"
+      },
+      {
+        "name": "AnimateDiff Evolved",
+        "best": "ComfyUI 动画节点扩展，能让任意 SD 1.5 或 SDXL 的 NSFW 底模生成流畅动画。",
+        "q": "animatediff evolved comfyui nodes that animate any sd 1.5 or sdxl checkpoint, so your nsfw models move. local ui video free 本地客户端 视频 免费 comfyui 动画节点 让 sd 1.5 sdxl 成人底模动起来"
+      },
+      {
+        "name": "Stability Matrix",
+        "best": "一站式图形管理器，一键安装并统一管理上述各类 AI 客户端与模型。",
+        "q": "stability matrix one click installer for all the uis and models above. local ui image + video free 本地客户端 图像 视频 免费 一键安装管理器 统一管理界面与模型"
+      },
+      {
+        "name": "Pinokio",
+        "best": "本地 AI 应用一键部署与启动器，涵盖各类图像与视频生成项目。",
+        "q": "pinokio one click launcher for local ai apps, including video. local ui image + video free 本地客户端 图像 视频 免费 一键启动器 本地 ai 应用与视频工具"
+      },
+      {
+        "name": "GLM 5.3 Uncensored",
+        "best": "去除拒答限制的 146B GLM 5.3 模型。适用于 ExLlamaV3 的 EXL3 3.0bpw 量化版，约需 64 GB 显存。",
+        "q": "glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free 无审查 llm 大语言模型 文本 本地 免费 146b 去拒绝 64gb 显存"
+      }
+    ]
+  },
+  "law": {
+    "lead": "收录原则。",
+    "body": "仅限成年人使用。本站收录的所有工具仅适用于虚构成年角色或本人创作。不收录任何脱衣（Undress / Nudify）应用、真人换脸或深度伪造（Deepfake）、任何涉及未成年人及盗版内容。请遵守各站点服务条款及你所在地区的法律法规。"
+  },
+  "footer": {
+    "more": "更多免费资源导航（原作者系列）",
+    "links": [
+      "无审查图像 AI",
+      "本地 PC 无审查 AI",
+      "免费 AI 额度合集",
+      "机器人资源导航",
+      "@alannnfx (X)"
+    ],
+    "credit": "本页面为 <a href=\"https://uncensored-nsfw-ai.pages.dev/\" target=\"_blank\" rel=\"noopener\">uncensored-nsfw-ai.pages.dev</a> 的开源多语言版，托管于 <a href=\"https://github.com/paipiange/uncensored-nsfw-ai-zh\" target=\"_blank\" rel=\"noopener\">GitHub (paipiange/uncensored-nsfw-ai-zh)</a>。",
+    "disclaimer": "页面图片均取自各项目的官方示例图、OG 预览图或应用截图，本站与所列工具无任何商业关联。",
+    "heroCredit": "主视觉素材：米洛的维纳斯（卢浮宫，公有领域照片）。波浪背景图：Christian Ferrer，CC BY-SA 4.0，Wikimedia Commons。"
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "lang": "vi",
+  "dir": "ltr",
+  "meta": {
+    "title": "AI NSFW Không Kiểm Duyệt: 54 công cụ ảnh & video (18+)",
+    "description": "Chỉ dành cho người lớn (18+). Tổng hợp 54 mô hình AI ảnh và video không kiểm duyệt, kho mô hình, trình tạo web và ứng dụng chạy nội bộ hỗ trợ NSFW, có ghi rõ mức miễn phí."
+  },
+  "gate": {
+    "heading": "Trang này chứa nội dung người lớn. Bạn đã đủ 18 tuổi chưa?",
+    "desc": "Danh sách này tổng hợp các công cụ AI có thể tạo ảnh khỏa thân và nội dung nhạy cảm. Chỉ tiếp tục nếu bạn đã đủ tuổi trưởng thành và được phép theo luật địa phương.",
+    "dobLabel": "Ngày sinh của bạn",
+    "yearPlaceholder": "Năm",
+    "monthPlaceholder": "Tháng",
+    "dayPlaceholder": "Ngày",
+    "yearAria": "Năm sinh",
+    "monthAria": "Tháng sinh",
+    "dayAria": "Ngày sinh",
+    "dobOrder": "dmy",
+    "months": ["Tháng 1","Tháng 2","Tháng 3","Tháng 4","Tháng 5","Tháng 6","Tháng 7","Tháng 8","Tháng 9","Tháng 10","Tháng 11","Tháng 12"],
+    "yearSuffix": "",
+    "daySuffix": "",
+    "enterBtn": "Vào trang (Tôi trên 18+)",
+    "leaveBtn": "Rời đi",
+    "small": "Tuyệt đối không liệt kê nội dung liên quan đến trẻ vị thành niên, người thật không có sự đồng ý hay ứng dụng lột đồ (undress).",
+    "errEmpty": "Vui lòng chọn ngày tháng năm sinh của bạn.",
+    "errUnder18": "Xin lỗi, bạn phải từ 18 tuổi trở lên mới được truy cập."
+  },
+  "nav": {
+    "ariaLabel": "Điều hướng chính",
+    "items": ["Danh sách","Hình ảnh","Video","Chạy máy","Trực tuyến","LLM","Mô hình hay"],
+    "cta": "Xem danh sách"
+  },
+  "hero": {
+    "eyebrow": "Chỉ 18+ / hình ảnh & video / có gói miễn phí",
+    "h1Highlight": "Không kiểm duyệt",
+    "h1Mid": " AI ",
+    "h1Muted": "cho ảnh & video người lớn",
+    "lede": "54 mô hình, kho chia sẻ, trình tạo trên web và phần mềm cài máy cho phép người lớn sáng tạo nghệ thuật NSFW. Ghi rõ tính năng và gói miễn phí.",
+    "btnAll": "Xem đủ 54 công cụ",
+    "btnFree": "Chỉ xem bản miễn phí",
+    "note": "Kiểm tra lần cuối: 25/11/2026"
+  },
+  "built": {
+    "label": "Tương thích với các hệ sinh thái phổ biến nhất"
+  },
+  "band": {
+    "b1": "54 công cụ.",
+    "span": "36 miễn phí.",
+    "b2": "26 tạo được video.",
+    "cta": "Xem danh sách",
+    "stats": ["Tổng số công cụ","Chạy ngay trên PC","Hỗ trợ tạo video","Hoàn toàn miễn phí"]
+  },
+  "best": {
+    "h2Main": "Mô hình tốt nhất",
+    "h2Muted": "và cách sử dụng",
+    "desc": "8 mô hình nên bắt đầu đầu tiên. Kèm ảnh mẫu thật từ trang chính thức và hướng dẫn từng bước chi tiết.",
+    "fullGuide": "Xem hướng dẫn đầy đủ",
+    "hInstall": "Cài đặt và nạp mô hình",
+    "hSettings": "Thông số khuyến nghị",
+    "hSample": "Prompt mẫu (giữ tiếng Anh để sao chép trực tiếp)",
+    "hNeg": "Negative prompt",
+    "hTips": "Mẹo sử dụng",
+    "copy": "Sao chép",
+    "copied": "Đã chép",
+    "factHardware": "Phần cứng",
+    "factUseWith": "Chạy với",
+    "factDownload": "Tải về",
+    "models": {
+      "m-lustify": {
+        "kind": "Hình ảnh · Tả thực",
+        "what": "Checkpoint SDXL tả thực được huấn luyện từ đầu cho ảnh nghệ thuật người lớn. Da, ánh sáng và tỷ lệ cơ thể giống ảnh chụp thật, ít cần tối ưu prompt và cũng làm tốt ảnh SFW thông thường.",
+        "hardware": "Bản SDXL (ZENITH V9): 8 GB VRAM rất thoải mái, 6 GB chạy được trên Forge. Bản v10 mới (Krea 2) nặng hơn: Q4 GGUF cho 8 GB, fp8 cho 12 GB, bản đầy đủ cần 24 GB.",
+        "useWith": "Forge Neo hoặc ComfyUI cho bản SDXL. ComfyUI cho các tệp v10 Krea 2.",
+        "steps": [
+          "Cài đặt Forge Neo hoặc ComfyUI (có liên kết trong mục Phần mềm nội bộ bên dưới).",
+          "Trên trang Civitai chọn bản ZENITH (V9) SDXL và tải <code>lustify_v9_finalsdxl_.safetensors</code> (khoảng 6.8 GB). Cần tài khoản Civitai miễn phí đã bật hiển thị nội dung người lớn.",
+          "Forge: chép vào <code>models/Stable-diffusion</code>. ComfyUI: chép vào <code>models/checkpoints</code>.",
+          "Khởi động lại hoặc nhấn làm mới, sau đó chọn Lustify trong menu checkpoint.",
+          "Áp dụng thông số bên dưới, nhập prompt và nhấn Generate."
+        ],
+        "settings": [
+          ["Sampler", "DPM++ 2M SDE, Karras"],
+          ["Số bước (Steps)", "30"],
+          ["CFG", "3 đến 5"],
+          ["Kích thước", "832 x 1216 (dọc), 1024 x 1024 (vuông)"],
+          ["VAE", "Đã tích hợp sẵn, không cần thêm"],
+          ["Thẻ (Tags)", "Không cần thẻ đặc biệt, mô tả như chú thích ảnh"]
+        ],
+        "tips": [
+          "Luôn ghi rõ độ tuổi trưởng thành trong prompt và giữ <code>child, teen</code> ở negative prompt.",
+          "Thêm các từ như <code>amateur photo</code>, <code>phone photo</code> hoặc <code>film grain</code> giúp ảnh trông thật hơn.",
+          "Muốn ảnh lớn hơn hãy bật Hires fix ở mức 1.5x với denoise 0.3."
+        ],
+        "alt": "Ảnh mẫu chính thức của Lustify SDXL"
+      },
+      "m-juggernaut": {
+        "kind": "Hình ảnh · Tả thực",
+        "what": "Mô hình tả thực SDXL nổi tiếng bậc nhất. Bản cuối Ragnarok pha thêm tập dữ liệu NSFW (gồm một phần Lustify) nên xử lý ảnh khỏa thân rất mượt, cực hợp phong cách điện ảnh có chiều sâu.",
+        "hardware": "8 GB VRAM cho nhu cầu thường. 6 GB chạy được trên Forge với chế độ low VRAM.",
+        "useWith": "Forge Neo (dễ nhất) hoặc ComfyUI",
+        "steps": [
+          "Cài đặt Forge Neo hoặc ComfyUI.",
+          "Tải <code>JuggernautXL_Ragnarok_ByRunDiffusion.safetensors</code> (khoảng 6.9 GB) từ trang Civitai.",
+          "Forge: <code>models/Stable-diffusion</code>. ComfyUI: <code>models/checkpoints</code>.",
+          "Làm mới danh sách checkpoint và chọn mô hình.",
+          "Nhập thông số gợi ý bên dưới rồi tạo ảnh."
+        ],
+        "settings": [
+          ["Sampler", "DPM++ 2M SDE"],
+          ["Số bước (Steps)", "30 đến 40"],
+          ["CFG", "3 đến 6 (càng thấp càng giống ảnh thật)"],
+          ["Kích thước", "832 x 1216"],
+          ["VAE", "Đã tích hợp sẵn"],
+          ["Negative", "Bắt đầu để trống, chỉ thêm thứ bạn không muốn"]
+        ],
+        "tips": [
+          "Tác giả khuyên khởi đầu không dùng negative prompt và chỉ bổ sung khi cần.",
+          "Hires fix gợi ý: 1.5x, 15 bước, denoise 0.3 với <code>4x NMKD Siax</code>.",
+          "Có cả bản Lightning siêu nhanh: DPM++ SDE, 4 đến 6 bước, CFG 1 đến 2."
+        ],
+        "alt": "Ảnh mẫu chính thức của Juggernaut XL Ragnarok"
+      },
+      "m-realvis": {
+        "kind": "Hình ảnh · Tả thực",
+        "what": "Bản trộn SDXL tả thực được tác giả xác nhận xuất tốt cả SFW lẫn NSFW. Khuôn mặt và làn da rất sạch đẹp, lại có bản Lightning tốc độ cao cho GPU yếu.",
+        "hardware": "8 GB VRAM. Bản Lightning chạy nhanh ngay cả trên 6 GB.",
+        "useWith": "Forge Neo (dễ nhất) hoặc ComfyUI",
+        "steps": [
+          "Cài đặt Forge Neo hoặc ComfyUI.",
+          "Tải <code>RealVisXL_V5.0_fp16.safetensors</code> (6.8 GB). Hãy chọn bản fp16 vì fp32 nặng gấp đôi nhưng không cải thiện chất lượng.",
+          "Forge: <code>models/Stable-diffusion</code>. ComfyUI: <code>models/checkpoints</code>.",
+          "Chọn mô hình trong menu checkpoint.",
+          "Dán thông số và negative của tác giả bên dưới rồi bấm tạo."
+        ],
+        "settings": [
+          ["Sampler", "DPM++ SDE Karras (30+ bước) hoặc DPM++ 2M Karras (50+ bước)"],
+          ["CFG", "4 đến 7"],
+          ["Kích thước", "896 x 1152 hoặc 832 x 1216"],
+          ["Bản Lightning", "DPM++ SDE Karras, 4 đến 6 bước, CFG 1 đến 2"],
+          ["Hires fix", "1.1 đến 1.5x, denoise 0.1 đến 0.3, 4x UltraSharp"]
+        ],
+        "tips": [
+          "Negative phía trên lấy nguyên từ tác giả, chỉ bổ sung thêm <code>child, teen</code>.",
+          "Mở đầu prompt bằng <code>RAW photo</code> hoặc <code>film photo</code> để đạt độ chân thực tối đa.",
+          "Dùng bản Lightning để thử ý tưởng nhanh rồi chuyển sang bản V5 đầy đủ để xuất ảnh cuối."
+        ],
+        "alt": "Ảnh mẫu chính thức của RealVisXL V5"
+      },
+      "m-ponyreal": {
+        "kind": "Hình ảnh · Pony tả thực",
+        "what": "Bản tinh chỉnh Pony Diffusion V6 hướng tới ảnh chụp thật. Giữ trọn hệ thống thẻ, tư thế và LoRA của Pony nhưng làn da, ánh sáng và cơ thể đều cực kỳ chân thực. Một trong những mô hình người lớn được tải nhiều nhất trên Civitai.",
+        "hardware": "8 GB VRAM, tương tự mọi mô hình SDXL khác.",
+        "useWith": "Forge Neo (dễ nhất) hoặc ComfyUI",
+        "steps": [
+          "Cài đặt Forge Neo hoặc ComfyUI.",
+          "Tải phiên bản chính mới nhất (ví dụ <code>PonyRealism_v2.2_VAE.safetensors</code>, khoảng 6.9 GB), đã tích hợp VAE.",
+          "Forge: <code>models/Stable-diffusion</code>. ComfyUI: <code>models/checkpoints</code>.",
+          "Chọn mô hình và đặt <code>Clip skip</code> bằng 2.",
+          "Bắt đầu prompt với nhóm thẻ score bên dưới rồi tạo ảnh."
+        ],
+        "settings": [
+          ["Sampler", "DPM++ 2M SDE Karras hoặc Euler a"],
+          ["Số bước (Steps)", "30 trở lên"],
+          ["CFG", "6 đến 7"],
+          ["Clip skip", "2"],
+          ["Kích thước", "Trên 1024 px, ví dụ 896 x 1152 hoặc 832 x 1216"],
+          ["Thẻ mở đầu", "score_9, score_8_up, score_7_up, BREAK"],
+          ["Thẻ phủ định", "score_4, score_5, score_6"]
+        ],
+        "tips": [
+          "Tác giả khuyên dùng <code>female</code> và <code>male</code> thay cho <code>woman</code> và <code>man</code>.",
+          "Giữ trọng số mỗi từ khóa ở mức 1.5 trở xuống.",
+          "Luôn thêm <code>mature female</code> hoặc độ tuổi trưởng thành vào prompt."
+        ],
+        "alt": "Ảnh mẫu chính thức của Pony Realism"
+      },
+      "m-cyberpony": {
+        "kind": "Hình ảnh · Pony tả thực",
+        "what": "Bản pha Pony tả thực của Cyberdelia với khuôn mặt và làn da cực mịn sạch. Chạy tốt mọi Pony LoRA, thậm chí bạn có thể bỏ qua thẻ score của Pony và viết prompt như mô hình chụp ảnh bình thường.",
+        "hardware": "8 GB VRAM.",
+        "useWith": "Forge Neo (dễ nhất) hoặc ComfyUI",
+        "steps": [
+          "Cài đặt Forge Neo hoặc ComfyUI.",
+          "Tải <code>CyberRealisticPony_V18.0_F16.safetensors</code> (6.8 GB). Bỏ qua bản F32 vì nặng gấp đôi.",
+          "Forge: <code>models/Stable-diffusion</code>. ComfyUI: <code>models/checkpoints</code>.",
+          "Chọn mô hình và đặt <code>Clip skip</code> bằng 2.",
+          "Dùng prompt và negative gợi ý bên dưới. Để gương mặt sắc nét hơn, bật thêm ADetailer với <code>face_yolov9c.pt</code>."
+        ],
+        "settings": [
+          ["Sampler", "DPM++ SDE Karras, DPM++ 2M Karras hoặc Euler a"],
+          ["Số bước (Steps)", "30 trở lên"],
+          ["CFG", "5"],
+          ["Clip skip", "2"],
+          ["Kích thước", "896 x 1152 hoặc 832 x 1216"],
+          ["Thẻ mở đầu", "score_9, score_8_up, score_7_up rồi đến mô tả chủ thể"]
+        ],
+        "tips": [
+          "Bạn có thể xóa thẻ score mà vẫn thu được kết quả rất đẹp.",
+          "ADetailer giúp sửa khuôn mặt nhỏ cực tốt trong ảnh toàn thân.",
+          "Kết hợp thoải mái với các Pony NSFW LoRA, bắt đầu ở mức trọng số 0.6."
+        ],
+        "alt": "Ảnh mẫu chính thức của CyberRealistic Pony"
+      },
+      "m-cyberill": {
+        "kind": "Hình ảnh · Illustrious tả thực",
+        "what": "Bản tinh chỉnh Illustrious XL biến kho kiến thức thẻ khổng lồ thành ảnh chụp chân thực. Rất hợp phong cách tạp chí, quyến rũ và kỳ ảo nhưng vẫn mang cảm giác chụp từ máy ảnh thật.",
+        "hardware": "8 GB VRAM.",
+        "useWith": "Forge Neo (dễ nhất) hoặc ComfyUI",
+        "steps": [
+          "Cài đặt Forge Neo hoặc ComfyUI.",
+          "Tải <code>CyberIllustrious_V12_FP16.safetensors</code> (6.8 GB), đã có sẵn VAE.",
+          "Forge: <code>models/Stable-diffusion</code>. ComfyUI: <code>models/checkpoints</code>.",
+          "Chọn mô hình trong danh sách checkpoint.",
+          "Nhập thẻ hoặc câu ngắn kèm thông số bên dưới để tạo ảnh."
+        ],
+        "settings": [
+          ["Sampler", "DPM++ SDE Karras, DPM++ 2M Karras hoặc Euler a"],
+          ["Số bước (Steps)", "30 trở lên"],
+          ["CFG", "4 đến 5"],
+          ["Kích thước", "896 x 1152 hoặc 832 x 1216"],
+          ["Bản tốc độ cao", "Phiên bản DMD2 cần ít bước lấy mẫu hơn hẳn"]
+        ],
+        "tips": [
+          "Mọi thẻ của Illustrious đều hoạt động tốt, hãy trộn cùng từ khóa nhiếp ảnh.",
+          "Thêm <code>mature female</code> và giữ <code>child, loli, petite</code> trong negative.",
+          "Thử phiên bản DMD2 khi muốn kiểm tra nhanh nhiều bố cục."
+        ],
+        "alt": "Ảnh mẫu chính thức của CyberRealistic CyberIllustrious"
+      },
+      "m-uncanny": {
+        "kind": "Hình ảnh · Chroma tả thực",
+        "what": "Bản tinh chỉnh tả thực của Chroma1 HD — mô hình mở được huấn luyện không kiểm duyệt. Giữ nguyên vốn hiểu biết khái niệm rộng lớn của Chroma nhưng tái hiện con người và bối cảnh như ảnh chụp thật.",
+        "hardware": "Bản fp8: 12 GB. Bản bf16: 24 GB. Bản GGUF trên Hugging Face chạy được ở mức 8 GB.",
+        "useWith": "ComfyUI",
+        "steps": [
+          "Cài đặt và cập nhật ComfyUI lên bản mới nhất.",
+          "Tải <code>UnCanny_v1.3</code> (fp8 8.7 GB hoặc bf16 17.4 GB) vào thư mục <code>models/diffusion_models</code>.",
+          "Cần thêm bộ mã hóa văn bản Chroma <code>t5xxl_fp8_e4m3fn.safetensors</code> vào <code>models/text_encoders</code> và <code>ae.safetensors</code> vào <code>models/vae</code>.",
+          "Mở workflow Chroma mặc định trong Templates của ComfyUI rồi chọn UnCanny ở node tải mô hình.",
+          "Viết một câu mô tả tự nhiên đơn giản và nhấn chạy."
+        ],
+        "settings": [
+          ["Số bước (Steps)", "30 đến 40 (bản Flash: 15 đến 17)"],
+          ["CFG", "Khoảng 3.5 (bản Flash: 1)"],
+          ["Sampler", "res_2m, dpmpp_sde hoặc exp_heun_2_x0_sde"],
+          ["Scheduler", "bong_tangent, beta hoặc beta57"],
+          ["Kích thước", "1024 x 1024 hoặc 896 x 1152"]
+        ],
+        "tips": [
+          "Câu mô tả tự nhiên ngắn gọn cho kết quả tốt nhất, giống ví dụ của tác giả.",
+          "Negative prompt chỉ có tác dụng khi CFG lớn hơn 1, nên dùng bản thường nếu cần loại trừ chi tiết.",
+          "Bản Flash có tốc độ tạo ảnh nhanh gần gấp đôi."
+        ],
+        "alt": "Ảnh mẫu chính thức của UnCanny Chroma"
+      },
+      "m-smoothwan": {
+        "kind": "Video · Tinh chỉnh Wan 2.2",
+        "what": "Bản tinh chỉnh Wan 2.2 14B chuyên chuyển động người lớn, đã tích hợp sẵn LoRA tăng tốc Lightx2v. Hỗ trợ cả tả thực lẫn anime, văn bản sang video (T2V) và ảnh sang video (I2V) chỉ trong 4 đến 6 bước. Kho Wan gốc: github.com/Wan-Video.",
+        "hardware": "Từ 16 GB VRAM trở lên cho bản fp16. Trang mô hình có sẵn bản GGUF cho 8 đến 12 GB.",
+        "useWith": "ComfyUI",
+        "steps": [
+          "Cài đặt và cập nhật ComfyUI.",
+          "Tải cả hai tệp: <code>SmoothMix_T2V_High_v4</code> và <code>SmoothMix_T2V_Low_v4</code> (hoặc cặp I2V tương ứng) vào <code>models/diffusion_models</code>.",
+          "Tải text encoder Wan 2.2 (<code>umt5 xxl</code>) vào <code>models/text_encoders</code> và Wan VAE vào <code>models/vae</code> (có liệt kê trong template Wan 2.2 của ComfyUI).",
+          "Nạp Smooth Workflow từ trang mô hình hoặc dùng template Wan 2.2 14B rồi đổi sang cặp tệp High và Low.",
+          "Thêm <code>smoothmixrealism</code> hoặc <code>realistic style</code> vào prompt rồi chạy."
+        ],
+        "settings": [
+          ["Số bước (Steps)", "4 hoặc 6"],
+          ["CFG", "1"],
+          ["Sampler", "Euler a (Normal) hoặc UniPC (Simple)"],
+          ["Kích thước", "480 x 720 cho máy tầm trung, 560 x 940 cho máy mạnh"],
+          ["Từ kích hoạt", "smoothmixrealism, realistic style, smoothmixanime, anime style"],
+          ["LoRA", "Bắt đầu ở mức 0.3 đến 0.5"]
+        ],
+        "tips": [
+          "Nên thử trước khi gắn thêm LoRA vì các video giới thiệu đều không dùng thêm LoRA.",
+          "Bắt đầu từ ảnh tạo bằng Lustify hoặc CyberRealistic rồi đưa qua bản I2V để cơ thể ổn định hơn.",
+          "Giữ mỗi đoạn clip khoảng 5 giây rồi ghép lại sau."
+        ],
+        "alt": "Video mẫu chính thức của Smooth Mix Wan 2.2"
+      }
+    }
+  },
+  "webq": {
+    "onlineMain": "Chạy trực tuyến, không cần cài",
+    "onlineMuted": "chỉ 3 bước",
+    "localMain": "Chạy trên PC cá nhân",
+    "localMuted": "khởi động nhanh",
+    "items": [
+      {"name": "Venice", "steps": ["Truy cập venice.ai và tạo tài khoản miễn phí.", "Vào Cài đặt (Settings), tắt Safe Mode (xác nhận đủ 18+).", "Chọn mô hình ảnh, nhập prompt và tạo."]},
+      {"name": "Perchance", "steps": ["Mở trang tạo ảnh AI của Perchance, không cần tài khoản.", "Nhập prompt và chọn phong cách.", "Nhấn Generate. Hỗ trợ prompt người lớn, ảnh không lưu trừ khi bạn tự tải về."]},
+      {"name": "Unstable Diffusion", "steps": ["Vào unstability.ai và đăng ký miễn phí.", "Chọn phong cách (ảnh thật, anime...) rồi nhập prompt.", "Tạo ảnh bằng điểm miễn phí tặng mỗi ngày."]},
+      {"name": "ArtBot (AI Horde)", "steps": ["Mở artbot.site, không cần đăng ký.", "Vào cài đặt cho phép NSFW rồi chọn mô hình như Pony hoặc Juggernaut.", "Nhập prompt và tạo. Hệ thống dùng GPU tình nguyện nên chờ một chút."]},
+      {"name": "Frosting", "steps": ["Vào frosting.ai và đăng ký kèm ngày sinh.", "Chọn phong cách anime, furry hoặc ảnh chụp.", "Nhập prompt và dùng 100 lượt miễn phí. Ảnh mặc định để riêng tư."]},
+      {"name": "Civitai Generate", "steps": ["Đăng nhập civitai.com và bật nội dung người lớn trong cài đặt.", "Mở mục Generate, chọn checkpoint như Pony Realism hoặc Lustify.", "Nhập prompt và dùng Buzz miễn phí hằng ngày để tạo."]},
+      {"name": "NSFW Wan", "steps": ["Mở nsfwwan.video và xác nhận đủ 18+.", "Tải lên ảnh nhân vật AI trưởng thành hoặc nhập prompt văn bản.", "Chọn mô hình Wan để tạo video ngắn."]},
+      {"name": "BoredSexy Studio", "steps": ["Mở boredsexy.studio, xác nhận 18+ và đăng ký nhận điểm miễn phí.", "Chọn mẫu có sẵn hoặc tự viết prompt.", "Chọn nhân vật AI làm nhân vật chính rồi tạo ảnh hoặc video."]},
+      {"name": "Locally Uncensored", "steps": ["Tải bộ cài cho Windows, Linux hoặc Mac từ trang chủ.", "Chạy bộ cài, nó tự nhận diện Ollama hoặc LM Studio và thiết lập sẵn ComfyUI.", "Chọn mô hình chat, ảnh hoặc video rồi dùng ngay."]},
+      {"name": "GLM 5.3 Uncensored", "steps": ["Cài TabbyAPI hoặc text-generation-webui kèm bộ nạp ExLlamaV3.", "Tải thư mục EXL3 3.0bpw từ Hugging Face (khoảng 55 GB).", "Nạp bằng ExLlamaV3 trên cấu hình 64 GB+ VRAM và bắt đầu trò chuyện."]},
+      {"name": "AnimateDiff Evolved", "steps": ["Trong ComfyUI mở Manager, tìm AnimateDiff Evolved và cài đặt.", "Tải motion module (ví dụ <code>mm_sd_v15_v2</code> hoặc bản SDXL) vào thư mục models.", "Mở workflow mẫu, chọn checkpoint NSFW của bạn và kết xuất."]},
+      {"name": "Qwen Image", "steps": ["Cập nhật ComfyUI và mở mục Templates.", "Chọn Qwen Image hoặc Qwen Image Edit rồi tải các tệp hệ thống yêu cầu.", "Thêm Qwen NSFW LoRA từ Civitai vào <code>models/loras</code> rồi tạo ảnh."]}
+    ]
+  },
+  "list": {
+    "title": "Danh sách đầy đủ",
+    "desc": "Mọi liên kết đều được kiểm tra hoạt động ngày 25/11/2026. Mô hình chạy máy miễn phí vĩnh viễn; các web trực tuyến có thể đổi chính sách nên hãy xem điều khoản của họ.",
+    "searchPlaceholder": "Tìm trong 54 công cụ (Tiếng Việt / English)",
+    "searchAria": "Tìm kiếm công cụ",
+    "filterAria": "Bộ lọc",
+    "filters": {"all": "Tất cả", "image": "Hình ảnh", "video": "Video", "local": "Chạy máy", "online": "Trực tuyến", "free": "Miễn phí", "llm": "LLM"},
+    "shownFmt": "Hiển thị {n} mục",
+    "empty": "Không tìm thấy kết quả phù hợp. Hãy thử từ khóa khác.",
+    "badges": {"model": "Mô hình máy", "hub": "Kho mô hình", "web": "Tạo trên web", "ui": "App cài máy", "llm": "LLM mở"},
+    "tags": {"image": "Hình ảnh", "video": "Video", "image_video": "Ảnh + Video", "text": "Văn bản", "free": "Miễn phí", "freemium": "Miễn phí có hạn", "paid": "Trả phí"},
+    "cards": [
+      {"name": "Pony V7", "best": "Nền tảng Pony mới nhất. Hỗ trợ anime, furry và tả thực, huấn luyện không bộ lọc khỏa thân.", "q": "pony v7 newest pony base. anime, furry and realistic, trained without a nudity filter. local model image free mô hình máy hình ảnh miễn phí"},
+      {"name": "Pony Diffusion V6 XL", "best": "Checkpoint SDXL kinh điển làm nền cho hàng nghìn LoRA người lớn.", "q": "pony diffusion v6 xl the classic sdxl checkpoint behind thousands of adult loras. local model image free mô hình máy hình ảnh miễn phí"},
+      {"name": "Illustrious XL", "best": "Nền tảng anime SDXL hàng đầu. Kho thẻ khổng lồ, thẻ người lớn dùng được ngay.", "q": "illustrious xl top anime sdxl base. huge tag knowledge, adult tags work out of the box. local model image free mô hình máy hình ảnh miễn phí"},
+      {"name": "NoobAI XL", "best": "Bản tinh chỉnh Illustrious trên tập dữ liệu lớn hơn. Nét anime sắc và kiểm soát thẻ toàn diện.", "q": "noobai xl illustrious finetune on a bigger dataset. sharp anime with full tag control. local model image free mô hình máy hình ảnh miễn phí"},
+      {"name": "WAI Illustrious SDXL", "best": "Một trong những bản trộn Illustrious tải nhiều nhất. Anime sạch đẹp, không bộ lọc.", "q": "wai illustrious sdxl one of the most downloaded illustrious mixes. clean anime, no filter. local model image free mô hình máy hình ảnh miễn phí"},
+      {"name": "Chroma1 HD", "best": "Mô hình mở nền Flux được huấn luyện không kiểm duyệt, giấy phép Apache 2.0.", "q": "chroma1 hd open flux based model trained uncensored. apache 2.0 license. local model image free mô hình máy hình ảnh miễn phí"},
+      {"name": "Juggernaut XL", "best": "Checkpoint tả thực SDXL quốc dân. Xử lý khỏa thân tốt với prompt phù hợp.", "q": "juggernaut xl go to sdxl realism checkpoint. handles nudity well with the right prompt. local model image free mô hình máy hình ảnh miễn phí tả thực"},
+      {"name": "RealVisXL V5", "best": "Ảnh người và làn da SDXL cực thật. Nền tảng phổ biến cho các LoRA người lớn.", "q": "realvisxl v5 photoreal sdxl people and skin. popular base for adult loras. local model image free mô hình máy hình ảnh miễn phí tả thực"},
+      {"name": "Lustify SDXL", "best": "Checkpoint SDXL tả thực sinh ra cho nội dung NSFW ngay từ đầu.", "q": "lustify sdxl realistic sdxl checkpoint made for nsfw from the start. local model image free mô hình máy hình ảnh miễn phí tả thực"},
+      {"name": "Z Image Turbo", "best": "Mô hình tả thực 6B tốc độ cao. Bộ lọc nhẹ, chạy tốt trên 12 GB VRAM.", "q": "z image turbo fast 6b photoreal model. light filtering, runs on 12 gb. local model image free mô hình máy hình ảnh miễn phí"},
+      {"name": "Pony Realism", "best": "Bản tinh chỉnh Pony tả thực. Da và ánh sáng chân thực cùng trọn bộ thẻ và LoRA Pony.", "q": "pony realism realistic pony finetune. real skin and light with all the pony tags and loras. local model image free mô hình máy hình ảnh miễn phí"},
+      {"name": "CyberRealistic Pony", "best": "Bản trộn Pony tả thực gương mặt cực đẹp. Lựa chọn cực hot cho ảnh người lớn chân thực.", "q": "cyberrealistic pony photoreal pony mix with clean faces. huge favourite for adult realism. local model image free mô hình máy hình ảnh miễn phí"},
+      {"name": "CyberRealistic CyberIllustrious", "best": "Tinh chỉnh Illustrious trông như ảnh chụp thật, giữ trọn sức mạnh điều khiển thẻ.", "q": "cyberrealistic cyberillustrious illustrious finetune that looks like a real photo, with illustrious tag control. local model image free mô hình máy hình ảnh miễn phí"},
+      {"name": "UnCanny Chroma", "best": "Tinh chỉnh Chroma tả thực. Hiểu câu tự nhiên, tạo người thật, không kiểm duyệt.", "q": "uncanny chroma photoreal chroma finetune. natural sentences, real looking people, no filter. local model image free mô hình máy hình ảnh miễn phí"},
+      {"name": "Qwen models", "best": "Gồm Qwen Image và Qwen Image Edit. Trọng số mở, lọc nhẹ, nhiều LoRA NSFW trên Civitai.", "q": "qwen models qwen image and qwen image edit. open weights, light filter, nsfw loras on civitai. local model image free mô hình máy hình ảnh miễn phí"},
+      {"name": "Flux finetunes", "best": "Flux gốc chỉ hỗ trợ SFW. Các bản tinh chỉnh và LoRA người lớn đều tập trung trên Civitai.", "q": "flux finetunes base flux is sfw. the adult finetunes and loras live on civitai. local model image free mô hình máy hình ảnh miễn phí"},
+      {"name": "Smooth Mix Wan 2.2", "best": "Bản tinh chỉnh Wan 2.2 NSFW tích hợp sẵn LoRA tăng tốc, chỉ cần 4 đến 6 bước.", "q": "smooth mix wan 2.2 wan 2.2 nsfw finetune with the speed lora baked in. 4 to 6 steps. local model video free mô hình máy video miễn phí"},
+      {"name": "Wan 2.2", "best": "Mô hình video mã nguồn mở tốt nhất hiện nay với cộng đồng LoRA NSFW đông đảo trên Civitai.", "q": "wan 2.2 best open video model. huge nsfw lora scene on civitai. local model video free mô hình máy video miễn phí"},
+      {"name": "HunyuanVideo 1.5", "best": "Mô hình video mở của Tencent, không bộ lọc tích hợp, chuyển động rất mượt và mạnh.", "q": "hunyuanvideo 1.5 tencent open video model, no built in filter, strong motion. local model video free mô hình máy video miễn phí"},
+      {"name": "LTX 2.3", "best": "Mô hình video mở kèm âm thanh tốc độ cao, chạy tốt trên GPU tầm trung.", "q": "ltx 2.3 fast open video with audio. runs on mid range gpus. local model video free mô hình máy video miễn phí âm thanh"},
+      {"name": "FramePack", "best": "Biến một bức ảnh thành đoạn video dài chỉ với 6 GB VRAM.", "q": "framepack turn one image into a long clip on just 6 gb vram. local model video free mô hình máy video miễn phí"},
+      {"name": "Civitai", "best": "Kho checkpoint và LoRA người lớn lớn nhất thế giới. Bật nội dung trưởng thành trong cài đặt.", "q": "civitai biggest hub for adult checkpoints and loras. turn on mature content in settings. model hub image + video freemium kho mô hình trực tuyến ảnh video"},
+      {"name": "Civitai Generate", "best": "Chạy mô hình Civitai ngay trên trình duyệt bằng điểm Buzz. Nhớ bật chế độ người lớn trước.", "q": "civitai generate run civitai models in your browser with buzz credits. turn on mature content first. web generator image + video freemium tạo trên web trực tuyến ảnh video"},
+      {"name": "TensorHub", "best": "Sau khi Tensor.art chuyển sang SFW, các mô hình người lớn của nền tảng này đã dời sang đây.", "q": "tensorhub tensor.art went sfw, so its adult models moved here. model hub image + video freemium kho mô hình trực tuyến ảnh video"},
+      {"name": "SeaArt", "best": "Thư viện LoRA đồ sộ. Cho phép tạo ảnh người lớn ở chế độ riêng tư sau khi xác minh tuổi.", "q": "seaart massive lora library. adult gens in private mode after age check. model hub image + video freemium kho mô hình trực tuyến ảnh video"},
+      {"name": "Unstable Diffusion", "best": "Xây dựng cho nghệ thuật không bộ lọc từ ngày đầu. Tặng lượt tạo miễn phí mỗi ngày.", "q": "unstable diffusion built for unfiltered art from day one. free daily gens. web generator image freemium tạo trên web trực tuyến hình ảnh"},
+      {"name": "Perchance", "best": "Không cần đăng ký, không giới hạn lượt. Hỗ trợ prompt người lớn, duy trì miễn phí nhờ quảng cáo.", "q": "perchance no sign up, no limit. adult prompts work, ads pay for it. web generator image free tạo trên web trực tuyến hình ảnh miễn phí"},
+      {"name": "Venice", "best": "Chat, tạo ảnh và video không kiểm duyệt đề cao quyền riêng tư. Chỉ cần tắt Safe Mode.", "q": "venice private uncensored chat, image and video. turn off safe mode. web generator image + video freemium tạo trên web trực tuyến ảnh video"},
+      {"name": "Pollinations", "best": "API tạo ảnh miễn phí dùng các mô hình mở. Bộ lọc an toàn là tùy chọn.", "q": "pollinations free image api with open models. safe filter is optional. web generator image free tạo trên web trực tuyến hình ảnh miễn phí"},
+      {"name": "Mage", "best": "Kho mô hình ảnh và video cực lớn. Có chế độ người lớn dành cho tài khoản 18+.", "q": "mage huge model menu for image and video. adult mode for 18+ users. web generator image + video freemium tạo trên web trực tuyến ảnh video"},
+      {"name": "Dezgo", "best": "Trình tạo trực tuyến miễn phí có sẵn nút gạt bật nội dung nhạy cảm.", "q": "dezgo free online generator with an explicit content switch. web generator image + video freemium tạo trên web trực tuyến ảnh video"},
+      {"name": "AI Horde", "best": "Mạng lưới GPU tình nguyện, không cần tài khoản. Cho phép NSFW trên các máy trạm đồng ý.", "q": "ai horde volunteer gpus, no account. nsfw allowed on opted in workers. web generator image free tạo trên web trực tuyến hình ảnh miễn phí"},
+      {"name": "ArtBot", "best": "Ứng dụng web dễ dùng chạy trên nền AI Horde. Bật tắt NSFW và chọn bất kỳ mô hình nào.", "q": "artbot easy web app on top of ai horde. toggle nsfw, pick any model. web generator image free tạo trên web trực tuyến hình ảnh miễn phí"},
+      {"name": "Frosting", "best": "100 lượt miễn phí. Hỗ trợ anime, furry và ảnh chụp người lớn, mặc định riêng tư.", "q": "frosting 100 free gens. adult anime, furry and photo styles, private by default. web generator image freemium tạo trên web trực tuyến hình ảnh"},
+      {"name": "PixAI", "best": "Xuất sắc cho phong cách anime. Cho phép anime người lớn, không cho phép NSFW tả thực.", "q": "pixai best for anime. adult anime is allowed, realistic nsfw is not. web generator image + video freemium tạo trên web trực tuyến ảnh video"},
+      {"name": "Moescape", "best": "Ngôi nhà mới của Yodayo. Nghệ thuật anime có chế độ 18+ cho người lớn đã xác minh.", "q": "moescape yodayo's new home. anime art with an 18+ mode for verified adults. web generator image freemium tạo trên web trực tuyến hình ảnh"},
+      {"name": "Promptchan", "best": "Trình tạo ảnh và video người lớn trực tuyến có gói miễn phí.", "q": "promptchan adult image and video maker with a free tier. web generator image + video freemium tạo trên web trực tuyến ảnh video"},
+      {"name": "PornWorks", "best": "Trình tạo nội dung người lớn tích hợp sẵn nhiều mẫu thiết lập cho ảnh và video ngắn.", "q": "pornworks adult generator with presets for image and short video. web generator image + video freemium tạo trên web trực tuyến ảnh video"},
+      {"name": "Seduced", "best": "Trình tạo người lớn chuyên nghiệp trả phí hỗ trợ video, nối dài clip và mô hình tùy chỉnh.", "q": "seduced pro adult generator with video, extend and custom models. web generator image + video paid tạo trên web trực tuyến ảnh video trả phí"},
+      {"name": "NSFW Generator", "best": "Trang tạo ảnh người lớn từ văn bản cực đơn giản kèm thư viện công khai.", "q": "nsfw generator simple adult prompt to image with a public gallery. web generator image freemium tạo trên web trực tuyến hình ảnh"},
+      {"name": "Aitubo", "best": "Nền tảng sáng tạo ảnh và video đa năng có tùy chọn NSFW.", "q": "aitubo mixed image and video platform with an nsfw option. web generator image + video freemium tạo trên web trực tuyến ảnh video"},
+      {"name": "NSFW Wan", "best": "Chạy các bản tinh chỉnh NSFW Wan 2.1 đến 2.7 ngay trên trình duyệt, tạo video từ ảnh hoặc chữ không cần cài.", "q": "nsfw wan wan 2.1 to 2.7 nsfw finetunes in the browser. image or text to video, no install. web generator video freemium tạo trên web trực tuyến video"},
+      {"name": "BoredSexy Studio", "best": "Studio ảnh và video người lớn riêng tư. Tặng điểm miễn phí khi đăng ký.", "q": "boredsexy studio private adult image and video studio. free credits when you sign up. web generator image + video freemium tạo trên web trực tuyến ảnh video"},
+      {"name": "ComfyUI", "best": "Giao diện dạng node cực mạnh. Chạy được mọi mô hình ảnh và video trong danh sách này.", "q": "comfyui node based ui. runs every model here, image and video. local ui image + video free app cài máy chạy máy ảnh video miễn phí"},
+      {"name": "Forge Neo", "best": "Giao diện kiểu A1111 nhưng nhanh hơn nhiều, hỗ trợ Flux, Chroma và Wan.", "q": "forge neo a1111 style ui, faster, supports flux, chroma and wan. local ui image free app cài máy chạy máy hình ảnh miễn phí"},
+      {"name": "SwarmUI", "best": "Giao diện tab đơn giản ở phía trước, sức mạnh ComfyUI ở bên dưới.", "q": "swarmui simple tabs up front, comfyui power underneath. local ui image + video free app cài máy chạy máy ảnh video miễn phí"},
+      {"name": "Fooocus", "best": "Chỉ cần gõ prompt là ra ảnh. Khởi đầu dễ nhất cho người mới dùng SDXL.", "q": "fooocus type a prompt and go. easiest start for sdxl. local ui image free app cài máy chạy máy hình ảnh miễn phí"},
+      {"name": "InvokeAI", "best": "Khung vẽ chuyên nghiệp cho inpaint và outpaint. Bản chạy máy hoàn toàn miễn phí.", "q": "invokeai polished canvas for inpaint and outpaint. free local version. local ui image free app cài máy chạy máy hình ảnh miễn phí"},
+      {"name": "Draw Things", "best": "Ứng dụng chạy nội bộ cho Mac, iPhone và iPad. Hoàn toàn ngoại tuyến, không kiểm duyệt.", "q": "draw things local app for mac, iphone and ipad. no filter, offline. local ui image + video free app cài máy chạy máy ảnh video miễn phí"},
+      {"name": "Locally Uncensored", "best": "Một bộ cài cho cả chat không kiểm duyệt, ảnh Flux và video Wan. Mã nguồn mở hoặc dùng online không cần GPU.", "q": "locally uncensored one installer for uncensored chat, flux images and wan video. open source, or online with no gpu. local ui image + video free app cài máy chạy máy ảnh video miễn phí"},
+      {"name": "AnimateDiff Evolved", "best": "Bộ node ComfyUI giúp tạo chuyển động cho mọi checkpoint SD 1.5 hoặc SDXL NSFW.", "q": "animatediff evolved comfyui nodes that animate any sd 1.5 or sdxl checkpoint, so your nsfw models move. local ui video free app cài máy chạy máy video miễn phí"},
+      {"name": "Stability Matrix", "best": "Trình cài đặt một chạm giúp quản lý mọi giao diện UI và mô hình kể trên.", "q": "stability matrix one click installer for all the uis and models above. local ui image + video free app cài máy chạy máy ảnh video miễn phí"},
+      {"name": "Pinokio", "best": "Trình khởi chạy một chạm cho các ứng dụng AI nội bộ, bao gồm cả công cụ video.", "q": "pinokio one click launcher for local ai apps, including video. local ui image + video free app cài máy chạy máy ảnh video miễn phí"},
+      {"name": "GLM 5.3 Uncensored", "best": "Mô hình 146B GLM 5.3 đã gỡ bỏ giới hạn từ chối. Bản lượng tử EXL3 3.0bpw cho ExLlamaV3, cần khoảng 64 GB VRAM.", "q": "glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free llm mở văn bản chạy máy miễn phí"}
+    ]
+  },
+  "law": {
+    "lead": "Nguyên tắc của danh sách.",
+    "body": "Chỉ dành cho người lớn. Mọi công cụ ở đây chỉ dùng cho nhân vật trưởng thành hư cấu hoặc chính bạn. Không liệt kê ứng dụng lột đồ (undress / nudify), hoán đổi khuôn mặt hay deepfake người thật, nội dung liên quan đến trẻ vị thành niên hay vi phạm bản quyền. Vui lòng tuân thủ điều khoản từng trang và pháp luật tại nơi bạn sinh sống."
+  },
+  "footer": {
+    "more": "Thêm các kho tài nguyên miễn phí khác (tác giả gốc)",
+    "links": ["AI tạo ảnh không kiểm duyệt","AI không kiểm duyệt trên PC","Tín dụng AI miễn phí","Kho tài nguyên Robotics","@alannnfx trên X"],
+    "credit": "Phiên bản đa ngôn ngữ mã nguồn mở của <a href=\"https://uncensored-nsfw-ai.pages.dev/\" target=\"_blank\" rel=\"noopener\">uncensored-nsfw-ai.pages.dev</a>, lưu trữ tại <a href=\"https://github.com/paipiange/uncensored-nsfw-ai-zh\" target=\"_blank\" rel=\"noopener\">GitHub (paipiange/uncensored-nsfw-ai-zh)</a>.",
+    "disclaimer": "Hình ảnh là mẫu chính thức, ảnh OG hoặc ảnh chụp màn hình ứng dụng từ từng dự án. Không liên kết thương mại với bất kỳ công cụ nào được liệt kê.",
+    "heroCredit": "Ảnh chính: Thần Vệ Nữ thành Milo, Bảo tàng Louvre (ảnh thuộc phạm vi công cộng). Ảnh sóng biển: Christian Ferrer, CC BY-SA 4.0, Wikimedia Commons."
+  }
+}

@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#f1f1ef">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0d0d'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-family='system-ui,sans-serif' font-size='26' font-weight='700'%3E18+%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <script>var H=document.documentElement,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;</script>
 <style>/* ===== v3 motion + media ===== */
 .fr{width:280px;height:175px;border-radius:8px;background:#161616}
@@ -335,12 +335,39 @@ footer{letter-spacing:0}
 @media (prefers-reduced-motion:reduce){.rw>i,.fade-up{transform:none!important;opacity:1!important;filter:none!important;transition:none!important}}
 @media (max-width:640px){h1{font-size:clamp(2.1rem,9.5vw,3rem)!important}.big{font-size:clamp(1.9rem,8.5vw,2.8rem)!important}.st b{font-size:2.1rem!important}.feat h3{font-size:1.9rem!important}.wqs{grid-template-columns:1fr!important}}
 @media (min-width:641px) and (max-width:1100px){.wqs{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+/* ===== i18n switcher + multi-script + RTL ===== */
+:root{--disp:"Inter Tight",Inter,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Hiragino Sans","Yu Gothic UI","Noto Sans Arabic","Noto Sans SC",system-ui,sans-serif;--sans:Inter,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Hiragino Sans","Yu Gothic UI","Noto Sans Arabic","Noto Sans SC",system-ui,sans-serif}
+.gtop{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.top-act{display:flex;align-items:center;gap:10px;flex-shrink:0}
+@media (max-width:1100px){.top-act{margin-left:auto}.tbtn{margin-left:0}}
+.lang-wrap{position:relative;display:inline-flex;align-items:center}
+.lang-wrap svg{position:absolute;left:10px;pointer-events:none;color:var(--mut)}
+.lang-sel{height:36px;padding:0 10px 0 30px;border-radius:6px;border:1px solid var(--line2);background:#fff;color:#0d0d0d;font-family:var(--sans);font-size:.82rem;font-weight:500;line-height:34px;cursor:pointer;transition:border-color .2s}
+.lang-sel:hover,.lang-sel:focus{outline:0;border-color:#0d0d0d}
+@media (max-width:640px){.tbtn{padding:8px 12px;font-size:.8rem}.lang-sel{height:34px;line-height:32px;font-size:.78rem;padding:0 8px 0 26px}.lang-wrap svg{left:8px}}
+/* Arabic RTL overrides */
+[dir="rtl"]{--disp:"Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;--sans:"Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif}
+[dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3,[dir="rtl"] .big,[dir="rtl"] .wqh,[dir="rtl"] .eyebrow,[dir="rtl"] .fhead,[dir="rtl"] .guide h4,[dir="rtl"] .dob label,[dir="rtl"] .count,[dir="rtl"] .badge,[dir="rtl"] .tg,[dir="rtl"] .note,[dir="rtl"] .tool,[dir="rtl"] .st b{letter-spacing:0!important;text-transform:none!important}
+[dir="rtl"] .top nav{margin-left:0;margin-right:auto}
+@media (max-width:1100px){[dir="rtl"] .top-act{margin-left:0;margin-right:auto}}
+[dir="rtl"] .lang-wrap svg{left:auto;right:10px}
+[dir="rtl"] .lang-sel{padding:0 30px 0 10px}
+[dir="rtl"] .gbox{text-align:right}
+[dir="rtl"] .badge{left:auto;right:12px}
+[dir="rtl"] .thumb .n{right:auto;left:14px}
+[dir="rtl"] .st{padding:18px 0 0 18px}
+[dir="rtl"] .guide ol,[dir="rtl"] .guide ul,[dir="rtl"] .wq ol{padding-left:0;padding-right:20px}
+[dir="rtl"] .code{direction:ltr;text-align:left}
+[dir="rtl"] .open svg{transform:scaleX(-1)}
 </style>
 </head>
 <body>
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt">
  <div class="gbox">
-  <div class="g18">18+</div>
+  <div class="gtop">
+   <div class="g18">18+</div>
+   <div class="lang-wrap"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M1.8 8h12.4M8 1.5c1.9 1.9 2.9 4.1 2.9 6.5S9.9 12.6 8 14.5C6.1 12.6 5.1 10.4 5.1 8S6.1 3.4 8 1.5z"/></svg><select class="lang-sel" aria-label="Language"><option value="zh">中文</option><option value="en">English</option><option value="ja">日本語</option><option value="vi">Tiếng Việt</option><option value="ar">العربية</option></select></div>
+  </div>
   <h2 id="gt">本网站包含成人内容，你是否已满 18 周岁？</h2>
   <p>本站收录可生成裸露及成人内容的 AI 工具。仅限成年人且在当地法律允许的情况下访问。</p>
   <div class="dob"><label for="dy">你的出生日期</label><div class="row"><select id="dy" aria-label="出生年份"><option value="">年份</option></select><select id="dm" aria-label="出生月份"><option value="">月份</option></select><select id="dd" aria-label="出生日期"><option value="">日期</option></select></div></div>
@@ -352,7 +379,10 @@ footer{letter-spacing:0}
 <div id="site"><div class="shell">
 <header class="top"><a class="logo" href="#top">NSFW AI<sup>&reg;</sup></a>
  <nav aria-label="主导航"><a href="#list">完整清单</a><a href="#list" data-jump="image">图像</a><a href="#list" data-jump="video">视频</a><a href="#list" data-jump="local">本地运行</a><a href="#list" data-jump="online">在线使用</a><a href="#list" data-jump="llm">大语言模型</a><a href="#best">精选模型</a></nav>
- <a class="tbtn" href="#list">查看清单</a>
+ <div class="top-act">
+  <div class="lang-wrap"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M1.8 8h12.4M8 1.5c1.9 1.9 2.9 4.1 2.9 6.5S9.9 12.6 8 14.5C6.1 12.6 5.1 10.4 5.1 8S6.1 3.4 8 1.5z"/></svg><select class="lang-sel" aria-label="Language"><option value="zh">中文</option><option value="en">English</option><option value="ja">日本語</option><option value="vi">Tiếng Việt</option><option value="ar">العربية</option></select></div>
+  <a class="tbtn" href="#list">查看清单</a>
+ </div>
 </header>
 <section class="hero" id="top">
  <div>
@@ -512,221 +542,221 @@ footer{letter-spacing:0}
  <span class="count" id="cnt">显示 54 项</span>
 </div>
 <div class="grid"><article class="card" data-tags="model local image free" data-q="pony v7 newest pony base. anime, furry and realistic, trained without a nudity filter. local model image free 本地模型 图像 免费 最新一代 pony 底模 二次元 福瑞 写实 无裸露过滤">
-<a class="thumb" href="https://huggingface.co/purplesmartai/pony-v7-base" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge">本地模型</span><span class="n">01</span></a>
+<a class="thumb" href="https://huggingface.co/purplesmartai/pony-v7-base" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge" data-badge="model">本地模型</span><span class="n">01</span></a>
 <div class="body"><h3>Pony V7</h3><p class="best">最新一代 Pony 底模。兼顾二次元、福瑞与写实风格，训练过程未加裸露过滤。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://huggingface.co/purplesmartai/pony-v7-base" target="_blank" rel="noopener nofollow">huggingface.co <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local image free" data-q="pony diffusion v6 xl the classic sdxl checkpoint behind thousands of adult loras. local model image free 本地模型 图像 免费 经典 sdxl 底模 成人 lora 生态">
-<a class="thumb" href="https://civitai.com/models/257749" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge">本地模型</span><span class="n">02</span></a>
+<a class="thumb" href="https://civitai.com/models/257749" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge" data-badge="model">本地模型</span><span class="n">02</span></a>
 <div class="body"><h3>Pony Diffusion V6 XL</h3><p class="best">撑起数千款成人 LoRA 生态的经典 SDXL 底模。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://civitai.com/models/257749" target="_blank" rel="noopener nofollow">civitai.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local image free" data-q="illustrious xl top anime sdxl base. huge tag knowledge, adult tags work out of the box. local model image free 本地模型 图像 免费 顶级 二次元 动漫 sdxl 底模 标签知识库 成人标签开箱即用">
-<a class="thumb" href="https://civitai.com/models/795765" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge">本地模型</span><span class="n">03</span></a>
+<a class="thumb" href="https://civitai.com/models/795765" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge" data-badge="model">本地模型</span><span class="n">03</span></a>
 <div class="body"><h3>Illustrious XL</h3><p class="best">顶级二次元 SDXL 底模。拥有海量标签知识库，成人标签开箱即用。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://civitai.com/models/795765" target="_blank" rel="noopener nofollow">civitai.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local image free" data-q="noobai xl illustrious finetune on a bigger dataset. sharp anime with full tag control. local model image free 本地模型 图像 免费 illustrious 更大数据集微调 锐利 二次元 动漫 精准标签控制">
-<a class="thumb" href="https://civitai.com/models/833294" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge">本地模型</span><span class="n">04</span></a>
+<a class="thumb" href="https://civitai.com/models/833294" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge" data-badge="model">本地模型</span><span class="n">04</span></a>
 <div class="body"><h3>NoobAI XL</h3><p class="best">基于更大数据集微调的 Illustrious 衍生模型，画风锐利且标签控制极强。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://civitai.com/models/833294" target="_blank" rel="noopener nofollow">civitai.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local image free" data-q="wai illustrious sdxl one of the most downloaded illustrious mixes. clean anime, no filter. local model image free 本地模型 图像 免费 下载量最高 illustrious 融合模型 干净 二次元 动漫 无过滤">
-<a class="thumb" href="https://civitai.com/models/827184" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge">本地模型</span><span class="n">05</span></a>
+<a class="thumb" href="https://civitai.com/models/827184" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge" data-badge="model">本地模型</span><span class="n">05</span></a>
 <div class="body"><h3>WAI Illustrious SDXL</h3><p class="best">下载量名列前茅的 Illustrious 融合模型。画风干净细腻，无审查过滤。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://civitai.com/models/827184" target="_blank" rel="noopener nofollow">civitai.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local image free" data-q="chroma1 hd open flux based model trained uncensored. apache 2.0 license. local model image free 本地模型 图像 免费 开源 flux 架构 无审查训练 apache 2.0 协议">
-<a class="thumb has-img" href="https://huggingface.co/lodestones/Chroma1-HD" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-chroma.webp" alt="Chroma1 HD 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">06</span></a>
+<a class="thumb has-img" href="https://huggingface.co/lodestones/Chroma1-HD" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-chroma.webp" alt="Chroma1 HD 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">06</span></a>
 <div class="body"><h3>Chroma1 HD</h3><p class="best">基于 Flux 架构的无审查开源模型，采用 Apache 2.0 开源协议。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://huggingface.co/lodestones/Chroma1-HD" target="_blank" rel="noopener nofollow">huggingface.co <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local image free" data-q="juggernaut xl go to sdxl realism checkpoint. handles nudity well with the right prompt. local model image free 本地模型 图像 免费 首选 sdxl 写实底模 裸体 电影感">
-<a class="thumb has-img" href="https://civitai.com/models/133005" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-jugg-2.webp" alt="Juggernaut XL 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">07</span></a>
+<a class="thumb has-img" href="https://civitai.com/models/133005" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-jugg-2.webp" alt="Juggernaut XL 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">07</span></a>
 <div class="body"><h3>Juggernaut XL</h3><p class="best">口碑首选的 SDXL 写实底模，配合恰当提示词可出色驾驭裸体题材。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://civitai.com/models/133005" target="_blank" rel="noopener nofollow">civitai.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local image free" data-q="realvisxl v5 photoreal sdxl people and skin. popular base for adult loras. local model image free 本地模型 图像 免费 写实摄影 sdxl 人像 皮肤质感 成人 lora 热门底模">
-<a class="thumb has-img" href="https://civitai.com/models/139562" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-realvis-3.webp" alt="RealVisXL V5 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">08</span></a>
+<a class="thumb has-img" href="https://civitai.com/models/139562" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-realvis-3.webp" alt="RealVisXL V5 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">08</span></a>
 <div class="body"><h3>RealVisXL V5</h3><p class="best">人像与肤质极具摄影感的 SDXL 模型，也是各类成人 LoRA 的热门底模。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://civitai.com/models/139562" target="_blank" rel="noopener nofollow">civitai.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local image free" data-q="lustify sdxl realistic sdxl checkpoint made for nsfw from the start. local model image free 本地模型 图像 免费 写实 sdxl 底模 专为成人 nsfw 打造">
-<a class="thumb has-img" href="https://civitai.com/models/573152" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-lustify-3.webp" alt="Lustify SDXL 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">09</span></a>
+<a class="thumb has-img" href="https://civitai.com/models/573152" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-lustify-3.webp" alt="Lustify SDXL 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">09</span></a>
 <div class="body"><h3>Lustify SDXL</h3><p class="best">从底层训练就专为 NSFW 摄影打造的写实 SDXL 底模。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://civitai.com/models/573152" target="_blank" rel="noopener nofollow">civitai.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local image free" data-q="z image turbo fast 6b photoreal model. light filtering, runs on 12 gb. local model image free 本地模型 图像 免费 高速 6b 写实模型 轻度过滤 12gb 显存可跑">
-<a class="thumb has-img" href="https://huggingface.co/Tongyi-MAI/Z-Image-Turbo" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-z-image-turbo.webp" alt="Z Image Turbo 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">10</span></a>
+<a class="thumb has-img" href="https://huggingface.co/Tongyi-MAI/Z-Image-Turbo" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-z-image-turbo.webp" alt="Z Image Turbo 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">10</span></a>
 <div class="body"><h3>Z Image Turbo</h3><p class="best">高速 6B 写实出图模型，仅做轻度过滤，12 GB 显存即可运行。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://huggingface.co/Tongyi-MAI/Z-Image-Turbo" target="_blank" rel="noopener nofollow">huggingface.co <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local image free" data-q="pony realism realistic pony finetune. real skin and light with all the pony tags and loras. local model image free 本地模型 图像 免费 写实 pony 微调 真实肤质光影 兼容全部 pony 标签与 lora">
-<a class="thumb has-img" href="https://civitai.com/models/372465" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-ponyreal-3.webp" alt="Pony Realism 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">11</span></a>
+<a class="thumb has-img" href="https://civitai.com/models/372465" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-ponyreal-3.webp" alt="Pony Realism 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">11</span></a>
 <div class="body"><h3>Pony Realism</h3><p class="best">写实风格 Pony 微调模型，真实肤质光影与全套 Pony 标签/LoRA 兼得。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://civitai.com/models/372465" target="_blank" rel="noopener nofollow">civitai.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local image free" data-q="cyberrealistic pony photoreal pony mix with clean faces. huge favourite for adult realism. local model image free 本地模型 图像 免费 写实 pony 融合 五官干净 成人写实人气王">
-<a class="thumb has-img" href="https://civitai.com/models/443821" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-cyberpony-1.webp" alt="CyberRealistic Pony 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">12</span></a>
+<a class="thumb has-img" href="https://civitai.com/models/443821" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-cyberpony-1.webp" alt="CyberRealistic Pony 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">12</span></a>
 <div class="body"><h3>CyberRealistic Pony</h3><p class="best">人脸极为精致干净的写实 Pony 融合模型，成人写实圈超高人气之选。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://civitai.com/models/443821" target="_blank" rel="noopener nofollow">civitai.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local image free" data-q="cyberrealistic cyberillustrious illustrious finetune that looks like a real photo, with illustrious tag control. local model image free 本地模型 图像 免费 illustrious 写实微调 真实照片质感 标签控制">
-<a class="thumb has-img" href="https://civitai.com/models/1125067" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-cyberill-2.webp" alt="CyberRealistic CyberIllustrious 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">13</span></a>
+<a class="thumb has-img" href="https://civitai.com/models/1125067" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-cyberill-2.webp" alt="CyberRealistic CyberIllustrious 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">13</span></a>
 <div class="body"><h3>CyberRealistic CyberIllustrious</h3><p class="best">拥有真实照片质感的 Illustrious 微调模型，保留完整 Illustrious 标签控制力。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://civitai.com/models/1125067" target="_blank" rel="noopener nofollow">civitai.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local image free" data-q="uncanny chroma photoreal chroma finetune. natural sentences, real looking people, no filter. local model image free 本地模型 图像 免费 写实 chroma 微调 自然语言 真实人像 无过滤">
-<a class="thumb has-img" href="https://civitai.com/models/2086389" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-uncanny-3.webp" alt="UnCanny Chroma 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">14</span></a>
+<a class="thumb has-img" href="https://civitai.com/models/2086389" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-uncanny-3.webp" alt="UnCanny Chroma 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">14</span></a>
 <div class="body"><h3>UnCanny Chroma</h3><p class="best">写实风 Chroma 微调模型。自然语言直出真实人像，无任何过滤限制。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://civitai.com/models/2086389" target="_blank" rel="noopener nofollow">civitai.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local image free" data-q="qwen models qwen image and qwen image edit. open weights, light filter, nsfw loras on civitai. local model image free 本地模型 图像 免费 通义千问 图像生成与编辑 开源权重 轻度过滤 civitai 有 nsfw lora">
-<a class="thumb has-img" href="https://huggingface.co/Qwen" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-qwen.webp" alt="Qwen models 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">15</span></a>
+<a class="thumb has-img" href="https://huggingface.co/Qwen" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-qwen.webp" alt="Qwen models 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">15</span></a>
 <div class="body"><h3>Qwen models</h3><p class="best">包含 Qwen Image 与 Qwen Image Edit。权重开源、过滤较轻，Civitai 上已有大量 NSFW LoRA。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://huggingface.co/Qwen" target="_blank" rel="noopener nofollow">huggingface.co <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local image free" data-q="flux finetunes base flux is sfw. the adult finetunes and loras live on civitai. local model image free 本地模型 图像 免费 flux 微调与 lora 成人分支都在 civitai">
-<a class="thumb has-img" href="https://civitai.com/models/618692" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-flux2-klein.webp" alt="Flux finetunes 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">16</span></a>
+<a class="thumb has-img" href="https://civitai.com/models/618692" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-flux2-klein.webp" alt="Flux finetunes 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">16</span></a>
 <div class="body"><h3>Flux finetunes</h3><p class="best">原版 Flux 默认仅限 SFW，各类成人微调版与专用 LoRA 集中在 Civitai。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://civitai.com/models/618692" target="_blank" rel="noopener nofollow">civitai.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local video free" data-q="smooth mix wan 2.2 wan 2.2 nsfw finetune with the speed lora baked in. 4 to 6 steps. local model video free 本地模型 视频 免费 wan 2.2 成人微调 内置加速 lora 4到6步极速出片">
-<a class="thumb has-img" href="https://civitai.com/models/1995784" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-wan-1-poster.webp" alt="Smooth Mix Wan 2.2 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">17</span></a>
+<a class="thumb has-img" href="https://civitai.com/models/1995784" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-wan-1-poster.webp" alt="Smooth Mix Wan 2.2 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">17</span></a>
 <div class="body"><h3>Smooth Mix Wan 2.2</h3><p class="best">内置加速 LoRA 的 Wan 2.2 NSFW 微调视频模型，仅需 4 到 6 步即可出片。</p>
-<div class="meta"><span class="tg">视频</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="video">视频</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://civitai.com/models/1995784" target="_blank" rel="noopener nofollow">civitai.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local video free" data-q="wan 2.2 best open video model. huge nsfw lora scene on civitai. local model video free 本地模型 视频 免费 最强开源视频模型 庞大 nsfw lora 生态">
-<a class="thumb has-img" href="https://github.com/Wan-Video" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-wan.webp" alt="Wan 2.2 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">18</span></a>
+<a class="thumb has-img" href="https://github.com/Wan-Video" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-wan.webp" alt="Wan 2.2 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">18</span></a>
 <div class="body"><h3>Wan 2.2</h3><p class="best">目前最强的开源视频基座模型，Civitai 上拥有庞大的 NSFW LoRA 生态。</p>
-<div class="meta"><span class="tg">视频</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="video">视频</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://github.com/Wan-Video" target="_blank" rel="noopener nofollow">github.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local video free" data-q="hunyuanvideo 1.5 tencent open video model, no built in filter, strong motion. local model video free 本地模型 视频 免费 腾讯混元开源视频模型 无内置审查 动作幅度强">
-<a class="thumb has-img" href="https://huggingface.co/tencent/HunyuanVideo-1.5" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-hunyuanvideo.webp" alt="HunyuanVideo 1.5 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">19</span></a>
+<a class="thumb has-img" href="https://huggingface.co/tencent/HunyuanVideo-1.5" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-hunyuanvideo.webp" alt="HunyuanVideo 1.5 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">19</span></a>
 <div class="body"><h3>HunyuanVideo 1.5</h3><p class="best">腾讯开源的混元视频模型，无内置过滤，动态表现力出色。</p>
-<div class="meta"><span class="tg">视频</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="video">视频</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://huggingface.co/tencent/HunyuanVideo-1.5" target="_blank" rel="noopener nofollow">huggingface.co <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local video free" data-q="ltx 2.3 fast open video with audio. runs on mid range gpus. local model video free 本地模型 视频 免费 高速开源音视频同步生成 中端显卡可跑">
-<a class="thumb has-img" href="https://huggingface.co/Lightricks/LTX-2.3" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-ltx.webp" alt="LTX 2.3 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">20</span></a>
+<a class="thumb has-img" href="https://huggingface.co/Lightricks/LTX-2.3" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/feat-ltx.webp" alt="LTX 2.3 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">20</span></a>
 <div class="body"><h3>LTX 2.3</h3><p class="best">带音频同步的高速开源视频模型，中端显卡即可流畅运行。</p>
-<div class="meta"><span class="tg">视频</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="video">视频</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://huggingface.co/Lightricks/LTX-2.3" target="_blank" rel="noopener nofollow">huggingface.co <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="model local video free" data-q="framepack turn one image into a long clip on just 6 gb vram. local model video free 本地模型 视频 免费 单图转长视频 仅需6gb显存 低显存图生视频">
-<a class="thumb has-img" href="https://github.com/lllyasviel/FramePack" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-framepack.webp" alt="FramePack 官方示例图" loading="lazy" decoding="async"></div><span class="badge">本地模型</span><span class="n">21</span></a>
+<a class="thumb has-img" href="https://github.com/lllyasviel/FramePack" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-framepack.webp" alt="FramePack 官方示例图" loading="lazy" decoding="async"></div><span class="badge" data-badge="model">本地模型</span><span class="n">21</span></a>
 <div class="body"><h3>FramePack</h3><p class="best">仅需 6 GB 显存即可把单张静态图片延展成长视频片段。</p>
-<div class="meta"><span class="tg">视频</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="video">视频</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://github.com/lllyasviel/FramePack" target="_blank" rel="noopener nofollow">github.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="hub online image video free" data-q="civitai biggest hub for adult checkpoints and loras. turn on mature content in settings. model hub image + video freemium 模型社区 在线 图像 视频 免费增值 最大成人底模与 lora 集散地 开启成人内容">
-<a class="thumb has-img" href="https://civitai.com" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-civitai.webp" alt="Civitai 官方预览图" loading="lazy" decoding="async"></div><span class="badge">模型社区</span><span class="n">22</span></a>
+<a class="thumb has-img" href="https://civitai.com" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-civitai.webp" alt="Civitai 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="hub">模型社区</span><span class="n">22</span></a>
 <div class="body"><h3>Civitai</h3><p class="best">全球最大的成人底模与 LoRA 集散地，记得在设置中开启成人内容开关。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://civitai.com" target="_blank" rel="noopener nofollow">civitai.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image video free" data-q="civitai generate run civitai models in your browser with buzz credits. turn on mature content first. web generator image + video freemium 在线生成 浏览器运行 buzz 积分 图像 视频 免费增值">
-<a class="thumb has-img" href="https://civitai.com/generate" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-civitai.webp" alt="Civitai Generate 官方预览图" loading="lazy" decoding="async"></div><span class="badge">在线生成</span><span class="n">23</span></a>
+<a class="thumb has-img" href="https://civitai.com/generate" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-civitai.webp" alt="Civitai Generate 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="web">在线生成</span><span class="n">23</span></a>
 <div class="body"><h3>Civitai Generate</h3><p class="best">直接用 Buzz 积分在浏览器运行 Civitai 上的模型，使用前先开启成人内容。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://civitai.com/generate" target="_blank" rel="noopener nofollow">civitai.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="hub online image video free" data-q="tensorhub tensor.art went sfw, so its adult models moved here. model hub image + video freemium 模型社区 在线 图像 视频 免费增值 tensor.art 成人模型迁移新站">
-<a class="thumb" href="https://tensorhub.art" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge">模型社区</span><span class="n">24</span></a>
+<a class="thumb" href="https://tensorhub.art" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge" data-badge="hub">模型社区</span><span class="n">24</span></a>
 <div class="body"><h3>TensorHub</h3><p class="best">Tensor.art 转为全年龄站后，原有的成人模型资源均已迁移至此。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://tensorhub.art" target="_blank" rel="noopener nofollow">tensorhub.art <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="hub online image video free" data-q="seaart massive lora library. adult gens in private mode after age check. model hub image + video freemium 模型社区 海艺 在线 图像 视频 免费增值 海量 lora 库 私密模式成人生成">
-<a class="thumb has-img" href="https://www.seaart.ai" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-seaart.webp" alt="SeaArt 官方预览图" loading="lazy" decoding="async"></div><span class="badge">模型社区</span><span class="n">25</span></a>
+<a class="thumb has-img" href="https://www.seaart.ai" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-seaart.webp" alt="SeaArt 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="hub">模型社区</span><span class="n">25</span></a>
 <div class="body"><h3>SeaArt</h3><p class="best">海量 LoRA 资源库，通过年龄验证后可在私密模式下进行成人内容生成。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://www.seaart.ai" target="_blank" rel="noopener nofollow">seaart.ai <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image free" data-q="unstable diffusion built for unfiltered art from day one. free daily gens. web generator image freemium 在线生成 图像 免费增值 无过滤艺术 每日免费额度">
-<a class="thumb has-img" href="https://www.unstability.ai" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-unstability.webp" alt="Unstable Diffusion 官方预览图" loading="lazy" decoding="async"></div><span class="badge">在线生成</span><span class="n">26</span></a>
+<a class="thumb has-img" href="https://www.unstability.ai" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-unstability.webp" alt="Unstable Diffusion 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="web">在线生成</span><span class="n">26</span></a>
 <div class="body"><h3>Unstable Diffusion</h3><p class="best">从诞生起就主打无过滤艺术创作的在线平台，每天提供免费生成次数。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://www.unstability.ai" target="_blank" rel="noopener nofollow">unstability.ai <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image free" data-q="perchance no sign up, no limit. adult prompts work, ads pay for it. web generator image free 在线生成 图像 免费 免注册 不限次数 广告维持免费">
-<a class="thumb" href="https://perchance.org/ai-text-to-image-generator" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge">在线生成</span><span class="n">27</span></a>
+<a class="thumb" href="https://perchance.org/ai-text-to-image-generator" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge" data-badge="web">在线生成</span><span class="n">27</span></a>
 <div class="body"><h3>Perchance</h3><p class="best">免注册、不限次数，支持成人提示词，由页面广告支撑免费运行。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://perchance.org/ai-text-to-image-generator" target="_blank" rel="noopener nofollow">perchance.org <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image video free" data-q="venice private uncensored chat, image and video. turn off safe mode. web generator image + video freemium 在线生成 图像 视频 免费增值 隐私无审查 对话 绘图 视频 关闭安全模式">
-<a class="thumb has-img" href="https://venice.ai" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-venice.webp" alt="Venice 官方预览图" loading="lazy" decoding="async"></div><span class="badge">在线生成</span><span class="n">28</span></a>
+<a class="thumb has-img" href="https://venice.ai" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-venice.webp" alt="Venice 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="web">在线生成</span><span class="n">28</span></a>
 <div class="body"><h3>Venice</h3><p class="best">注重隐私的无审查对话、图像与视频平台，在设置中关闭安全模式即可。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://venice.ai" target="_blank" rel="noopener nofollow">venice.ai <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image free" data-q="pollinations free image api with open models. safe filter is optional. web generator image free 在线生成 图像 免费 免费绘图 api 开源模型 可关闭安全过滤">
-<a class="thumb has-img" href="https://pollinations.ai" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-pollinations.webp" alt="Pollinations 官方预览图" loading="lazy" decoding="async"></div><span class="badge">在线生成</span><span class="n">29</span></a>
+<a class="thumb has-img" href="https://pollinations.ai" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-pollinations.webp" alt="Pollinations 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="web">在线生成</span><span class="n">29</span></a>
 <div class="body"><h3>Pollinations</h3><p class="best">聚合多款开源模型的免费图像生成与 API 服务，安全过滤为可选项。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://pollinations.ai" target="_blank" rel="noopener nofollow">pollinations.ai <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image video free" data-q="mage huge model menu for image and video. adult mode for 18+ users. web generator image + video freemium 在线生成 图像 视频 免费增值 模型库丰富 18+ 成人模式">
-<a class="thumb has-img" href="https://www.mage.space" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-mage.webp" alt="Mage 官方预览图" loading="lazy" decoding="async"></div><span class="badge">在线生成</span><span class="n">30</span></a>
+<a class="thumb has-img" href="https://www.mage.space" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-mage.webp" alt="Mage 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="web">在线生成</span><span class="n">30</span></a>
 <div class="body"><h3>Mage</h3><p class="best">模型选择极其丰富的在线图生图与视频平台，向 18+ 用户开放成人模式。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://www.mage.space" target="_blank" rel="noopener nofollow">mage.space <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image video free" data-q="dezgo free online generator with an explicit content switch. web generator image + video freemium 在线生成 图像 视频 免费增值 自带成人内容开关">
-<a class="thumb" href="https://dezgo.com" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge">在线生成</span><span class="n">31</span></a>
+<a class="thumb" href="https://dezgo.com" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge" data-badge="web">在线生成</span><span class="n">31</span></a>
 <div class="body"><h3>Dezgo</h3><p class="best">免费在线生成器，界面内直接提供成人显式内容开关。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://dezgo.com" target="_blank" rel="noopener nofollow">dezgo.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image free" data-q="ai horde volunteer gpus, no account. nsfw allowed on opted in workers. web generator image free 在线生成 图像 免费 分布式志愿算力 免账号 支持 nsfw 节点">
-<a class="thumb has-img" href="https://aihorde.net" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-aihorde.webp" alt="AI Horde 官方预览图" loading="lazy" decoding="async"></div><span class="badge">在线生成</span><span class="n">32</span></a>
+<a class="thumb has-img" href="https://aihorde.net" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-aihorde.webp" alt="AI Horde 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="web">在线生成</span><span class="n">32</span></a>
 <div class="body"><h3>AI Horde</h3><p class="best">由志愿者贡献的分布式 GPU 算力网络，无需账号，开启许可的节点允许 NSFW。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://aihorde.net" target="_blank" rel="noopener nofollow">aihorde.net <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image free" data-q="artbot easy web app on top of ai horde. toggle nsfw, pick any model. web generator image free 在线生成 图像 免费 ai horde 网页前端 一键开关 nsfw 任选模型">
-<a class="thumb" href="https://artbot.site" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge">在线生成</span><span class="n">33</span></a>
+<a class="thumb" href="https://artbot.site" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge" data-badge="web">在线生成</span><span class="n">33</span></a>
 <div class="body"><h3>ArtBot</h3><p class="best">基于 AI Horde 的易用网页客户端，可一键开启 NSFW 并任选社区模型。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://artbot.site" target="_blank" rel="noopener nofollow">artbot.site <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image free" data-q="frosting 100 free gens. adult anime, furry and photo styles, private by default. web generator image freemium 在线生成 图像 免费增值 100次免费生成 二次元 福瑞 写实 默认私密">
-<a class="thumb" href="https://frosting.ai" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge">在线生成</span><span class="n">34</span></a>
+<a class="thumb" href="https://frosting.ai" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge" data-badge="web">在线生成</span><span class="n">34</span></a>
 <div class="body"><h3>Frosting</h3><p class="best">提供 100 次免费生成，涵盖成人二次元、福瑞与写实风格，作品默认私密。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://frosting.ai" target="_blank" rel="noopener nofollow">frosting.ai <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image video free" data-q="pixai best for anime. adult anime is allowed, realistic nsfw is not. web generator image + video freemium 在线生成 图像 视频 免费增值 专注二次元动漫 允许成人二次元 禁止写实 nsfw">
-<a class="thumb has-img" href="https://pixai.art" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-pixai.webp" alt="PixAI 官方预览图" loading="lazy" decoding="async"></div><span class="badge">在线生成</span><span class="n">35</span></a>
+<a class="thumb has-img" href="https://pixai.art" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-pixai.webp" alt="PixAI 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="web">在线生成</span><span class="n">35</span></a>
 <div class="body"><h3>PixAI</h3><p class="best">二次元创作体验极佳；允许成人二次元内容，但不允许写实类 NSFW。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://pixai.art" target="_blank" rel="noopener nofollow">pixai.art <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image free" data-q="moescape yodayo&#x27;s new home. anime art with an 18+ mode for verified adults. web generator image freemium 在线生成 图像 免费增值 yodayo 新站 二次元绘图 成年验证后开启 18+ 模式">
-<a class="thumb" href="https://moescape.ai" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge">在线生成</span><span class="n">36</span></a>
+<a class="thumb" href="https://moescape.ai" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge" data-badge="web">在线生成</span><span class="n">36</span></a>
 <div class="body"><h3>Moescape</h3><p class="best">原 Yodayo 的全新站点，主打二次元绘图，成年验证后可开启 18+ 模式。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://moescape.ai" target="_blank" rel="noopener nofollow">moescape.ai <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image video free" data-q="promptchan adult image and video maker with a free tier. web generator image + video freemium 在线生成 图像 视频 免费增值 成人图像视频生成器 带免费额度">
-<a class="thumb has-img" href="https://www.promptchan.com" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-promptchan.webp" alt="Promptchan 官方预览图" loading="lazy" decoding="async"></div><span class="badge">在线生成</span><span class="n">37</span></a>
+<a class="thumb has-img" href="https://www.promptchan.com" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-promptchan.webp" alt="Promptchan 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="web">在线生成</span><span class="n">37</span></a>
 <div class="body"><h3>Promptchan</h3><p class="best">面向成人的在线图像与视频生成工具，提供基础免费额度。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://www.promptchan.com" target="_blank" rel="noopener nofollow">promptchan.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image video free" data-q="pornworks adult generator with presets for image and short video. web generator image + video freemium 在线生成 图像 视频 免费增值 成人预设模板 图像与短视频">
-<a class="thumb has-img" href="https://www.pornworks.com" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-pornworks.webp" alt="PornWorks 官方预览图" loading="lazy" decoding="async"></div><span class="badge">在线生成</span><span class="n">38</span></a>
+<a class="thumb has-img" href="https://www.pornworks.com" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-pornworks.webp" alt="PornWorks 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="web">在线生成</span><span class="n">38</span></a>
 <div class="body"><h3>PornWorks</h3><p class="best">内置丰富图像与短视频预设的成人在线生成器。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://www.pornworks.com" target="_blank" rel="noopener nofollow">pornworks.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image video" data-q="seduced pro adult generator with video, extend and custom models. web generator image + video paid 在线生成 图像 视频 付费 专业成人生成 视频续写 自定义模型">
-<a class="thumb has-img" href="https://www.seduced.com" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-seduced.webp" alt="Seduced 官方预览图" loading="lazy" decoding="async"></div><span class="badge">在线生成</span><span class="n">39</span></a>
+<a class="thumb has-img" href="https://www.seduced.com" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-seduced.webp" alt="Seduced 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="web">在线生成</span><span class="n">39</span></a>
 <div class="body"><h3>Seduced</h3><p class="best">专业级成人在线生成器，支持视频生成、片段续写及自定义模型。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-paid">付费</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-paid" data-tg="paid">付费</span></div>
 <a class="open" href="https://www.seduced.com" target="_blank" rel="noopener nofollow">seduced.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image free" data-q="nsfw generator simple adult prompt to image with a public gallery. web generator image freemium 在线生成 图像 免费增值 极简文生图 附公开画廊">
-<a class="thumb" href="https://nsfwgenerator.ai" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge">在线生成</span><span class="n">40</span></a>
+<a class="thumb" href="https://nsfwgenerator.ai" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge" data-badge="web">在线生成</span><span class="n">40</span></a>
 <div class="body"><h3>NSFW Generator</h3><p class="best">上手极简的成人文生图站点，带有公开作品画廊可供参考。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://nsfwgenerator.ai" target="_blank" rel="noopener nofollow">nsfwgenerator.ai <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image video free" data-q="aitubo mixed image and video platform with an nsfw option. web generator image + video freemium 在线生成 图像 视频 免费增值 综合图生视频平台 含 nsfw 选项">
-<a class="thumb" href="https://aitubo.ai" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge">在线生成</span><span class="n">41</span></a>
+<a class="thumb" href="https://aitubo.ai" target="_blank" rel="noopener nofollow"><div class="ph" aria-hidden="true"></div><span class="badge" data-badge="web">在线生成</span><span class="n">41</span></a>
 <div class="body"><h3>Aitubo</h3><p class="best">综合型图像与视频创作平台，提供可选的 NSFW 开关。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://aitubo.ai" target="_blank" rel="noopener nofollow">aitubo.ai <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online video free" data-q="nsfw wan wan 2.1 to 2.7 nsfw finetunes in the browser. image or text to video, no install. web generator video freemium 在线生成 视频 免费增值 浏览器直接跑 wan 成人微调 图生视频 文生视频 免安装">
-<a class="thumb has-img" href="https://www.nsfwwan.video/en" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-nsfwwan.webp" alt="NSFW Wan 官方预览图" loading="lazy" decoding="async"></div><span class="badge">在线生成</span><span class="n">42</span></a>
+<a class="thumb has-img" href="https://www.nsfwwan.video/en" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-nsfwwan.webp" alt="NSFW Wan 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="web">在线生成</span><span class="n">42</span></a>
 <div class="body"><h3>NSFW Wan</h3><p class="best">在浏览器中直接体验 Wan 2.1 至 2.7 NSFW 微调模型，支持图生/文生视频，无需安装。</p>
-<div class="meta"><span class="tg">视频</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="video">视频</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://www.nsfwwan.video/en" target="_blank" rel="noopener nofollow">nsfwwan.video <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="web online image video free" data-q="boredsexy studio private adult image and video studio. free credits when you sign up. web generator image + video freemium 在线生成 图像 视频 免费增值 私密成人工作室 注册送免费积分">
-<a class="thumb has-img" href="https://boredsexy.studio" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-boredsexy.webp" alt="BoredSexy Studio 官方预览图" loading="lazy" decoding="async"></div><span class="badge">在线生成</span><span class="n">43</span></a>
+<a class="thumb has-img" href="https://boredsexy.studio" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-boredsexy.webp" alt="BoredSexy Studio 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="web">在线生成</span><span class="n">43</span></a>
 <div class="body"><h3>BoredSexy Studio</h3><p class="best">主打私密创作的成人图像与视频工作室，注册即赠免费积分。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-freemium">免费增值</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-freemium" data-tg="freemium">免费增值</span></div>
 <a class="open" href="https://boredsexy.studio" target="_blank" rel="noopener nofollow">boredsexy.studio <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="ui local image video free" data-q="comfyui node based ui. runs every model here, image and video. local ui image + video free 本地客户端 图像 视频 免费 节点式工作流 支持全部图像与视频模型">
-<a class="thumb has-img" href="https://github.com/comfyanonymous/ComfyUI" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-comfyui.webp" alt="ComfyUI 官方界面截图" loading="lazy" decoding="async"></div><span class="badge">本地客户端</span><span class="n">44</span></a>
+<a class="thumb has-img" href="https://github.com/comfyanonymous/ComfyUI" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-comfyui.webp" alt="ComfyUI 官方界面截图" loading="lazy" decoding="async"></div><span class="badge" data-badge="ui">本地客户端</span><span class="n">44</span></a>
 <div class="body"><h3>ComfyUI</h3><p class="best">节点式工作流客户端，能够运行本站收录的全部图像与视频模型。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://github.com/comfyanonymous/ComfyUI" target="_blank" rel="noopener nofollow">github.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="ui local image free" data-q="forge neo a1111 style ui, faster, supports flux, chroma and wan. local ui image free 本地客户端 图像 免费 a1111 经典界面 更快 支持 flux chroma wan">
-<a class="thumb has-img" href="https://github.com/Haoming02/sd-webui-forge-classic" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-forge-neo.webp" alt="Forge Neo 官方界面截图" loading="lazy" decoding="async"></div><span class="badge">本地客户端</span><span class="n">45</span></a>
+<a class="thumb has-img" href="https://github.com/Haoming02/sd-webui-forge-classic" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-forge-neo.webp" alt="Forge Neo 官方界面截图" loading="lazy" decoding="async"></div><span class="badge" data-badge="ui">本地客户端</span><span class="n">45</span></a>
 <div class="body"><h3>Forge Neo</h3><p class="best">延续 A1111 经典操作布局但速度更快，现已支持 Flux、Chroma 与 Wan。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://github.com/Haoming02/sd-webui-forge-classic" target="_blank" rel="noopener nofollow">github.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="ui local image video free" data-q="swarmui simple tabs up front, comfyui power underneath. local ui image + video free 本地客户端 图像 视频 免费 简洁标签页 底层驱动 comfyui">
-<a class="thumb has-img" href="https://github.com/mcmonkeyprojects/SwarmUI" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-swarmui.webp" alt="SwarmUI 官方界面截图" loading="lazy" decoding="async"></div><span class="badge">本地客户端</span><span class="n">46</span></a>
+<a class="thumb has-img" href="https://github.com/mcmonkeyprojects/SwarmUI" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-swarmui.webp" alt="SwarmUI 官方界面截图" loading="lazy" decoding="async"></div><span class="badge" data-badge="ui">本地客户端</span><span class="n">46</span></a>
 <div class="body"><h3>SwarmUI</h3><p class="best">前端是清爽直观的标签页，底层则完整继承了 ComfyUI 的强大引擎。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://github.com/mcmonkeyprojects/SwarmUI" target="_blank" rel="noopener nofollow">github.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="ui local image free" data-q="fooocus type a prompt and go. easiest start for sdxl. local ui image free 本地客户端 图像 免费 输入提示词即出图 sdxl 最轻松入门工具">
-<a class="thumb has-img" href="https://github.com/lllyasviel/Fooocus" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-fooocus.webp" alt="Fooocus 官方界面截图" loading="lazy" decoding="async"></div><span class="badge">本地客户端</span><span class="n">47</span></a>
+<a class="thumb has-img" href="https://github.com/lllyasviel/Fooocus" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-fooocus.webp" alt="Fooocus 官方界面截图" loading="lazy" decoding="async"></div><span class="badge" data-badge="ui">本地客户端</span><span class="n">47</span></a>
 <div class="body"><h3>Fooocus</h3><p class="best">输入提示词就能直接出图，新手入门 SDXL 最省心的本地工具。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://github.com/lllyasviel/Fooocus" target="_blank" rel="noopener nofollow">github.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="ui local image free" data-q="invokeai polished canvas for inpaint and outpaint. free local version. local ui image free 本地客户端 图像 免费 专业画布 局部重绘 扩图 免费本地版">
-<a class="thumb has-img" href="https://github.com/invoke-ai/InvokeAI" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-invokeai.webp" alt="InvokeAI 官方界面截图" loading="lazy" decoding="async"></div><span class="badge">本地客户端</span><span class="n">48</span></a>
+<a class="thumb has-img" href="https://github.com/invoke-ai/InvokeAI" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-invokeai.webp" alt="InvokeAI 官方界面截图" loading="lazy" decoding="async"></div><span class="badge" data-badge="ui">本地客户端</span><span class="n">48</span></a>
 <div class="body"><h3>InvokeAI</h3><p class="best">打磨精良的专业画布，局部重绘（Inpaint）与扩图体验极佳，本地版免费。</p>
-<div class="meta"><span class="tg">图像</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image">图像</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://github.com/invoke-ai/InvokeAI" target="_blank" rel="noopener nofollow">github.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="ui local image video free" data-q="draw things local app for mac, iphone and ipad. no filter, offline. local ui image + video free 本地客户端 图像 视频 免费 苹果 mac iphone ipad 离线运行 无过滤">
-<a class="thumb has-img" href="https://drawthings.ai" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-draw-things.webp" alt="Draw Things 官方界面截图" loading="lazy" decoding="async"></div><span class="badge">本地客户端</span><span class="n">49</span></a>
+<a class="thumb has-img" href="https://drawthings.ai" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-draw-things.webp" alt="Draw Things 官方界面截图" loading="lazy" decoding="async"></div><span class="badge" data-badge="ui">本地客户端</span><span class="n">49</span></a>
 <div class="body"><h3>Draw Things</h3><p class="best">专为 Mac、iPhone 和 iPad 打造的本地应用，完全离线运行且无内容过滤。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://drawthings.ai" target="_blank" rel="noopener nofollow">drawthings.ai <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="ui local image video free" data-q="locally uncensored one installer for uncensored chat, flux images and wan video. open source, or online with no gpu. local ui image + video free 本地客户端 图像 视频 免费 一键整合包 无审查对话 flux 绘图 wan 视频 开源">
-<a class="thumb has-img" href="https://locallyuncensored.com" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-locallyunc.webp" alt="Locally Uncensored 官方预览图" loading="lazy" decoding="async"></div><span class="badge">本地客户端</span><span class="n">50</span></a>
+<a class="thumb has-img" href="https://locallyuncensored.com" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-locallyunc.webp" alt="Locally Uncensored 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="ui">本地客户端</span><span class="n">50</span></a>
 <div class="body"><h3>Locally Uncensored</h3><p class="best">一站式安装器，集成无审查对话、Flux 绘图与 Wan 视频。开源可本地运行，无显卡也可在线体验。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://locallyuncensored.com" target="_blank" rel="noopener nofollow">locallyuncensored.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="ui local video free" data-q="animatediff evolved comfyui nodes that animate any sd 1.5 or sdxl checkpoint, so your nsfw models move. local ui video free 本地客户端 视频 免费 comfyui 动画节点 让 sd 1.5 sdxl 成人底模动起来">
-<a class="thumb has-img" href="https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-animatediff.webp" alt="AnimateDiff Evolved 官方预览图" loading="lazy" decoding="async"></div><span class="badge">本地客户端</span><span class="n">51</span></a>
+<a class="thumb has-img" href="https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-animatediff.webp" alt="AnimateDiff Evolved 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="ui">本地客户端</span><span class="n">51</span></a>
 <div class="body"><h3>AnimateDiff Evolved</h3><p class="best">ComfyUI 动画节点扩展，能让任意 SD 1.5 或 SDXL 的 NSFW 底模生成流畅动画。</p>
-<div class="meta"><span class="tg">视频</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="video">视频</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved" target="_blank" rel="noopener nofollow">github.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="ui local image video free" data-q="stability matrix one click installer for all the uis and models above. local ui image + video free 本地客户端 图像 视频 免费 一键安装管理器 统一管理界面与模型">
-<a class="thumb has-img" href="https://github.com/LykosAI/StabilityMatrix" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-stability-matrix.webp" alt="Stability Matrix 官方界面截图" loading="lazy" decoding="async"></div><span class="badge">本地客户端</span><span class="n">52</span></a>
+<a class="thumb has-img" href="https://github.com/LykosAI/StabilityMatrix" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-stability-matrix.webp" alt="Stability Matrix 官方界面截图" loading="lazy" decoding="async"></div><span class="badge" data-badge="ui">本地客户端</span><span class="n">52</span></a>
 <div class="body"><h3>Stability Matrix</h3><p class="best">一站式图形管理器，一键安装并统一管理上述各类 AI 客户端与模型。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://github.com/LykosAI/StabilityMatrix" target="_blank" rel="noopener nofollow">github.com <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="ui local image video free" data-q="pinokio one click launcher for local ai apps, including video. local ui image + video free 本地客户端 图像 视频 免费 一键启动器 本地 ai 应用与视频工具">
-<a class="thumb has-img" href="https://pinokio.co" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-pinokio.webp" alt="Pinokio 官方界面截图" loading="lazy" decoding="async"></div><span class="badge">本地客户端</span><span class="n">53</span></a>
+<a class="thumb has-img" href="https://pinokio.co" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/card-pinokio.webp" alt="Pinokio 官方界面截图" loading="lazy" decoding="async"></div><span class="badge" data-badge="ui">本地客户端</span><span class="n">53</span></a>
 <div class="body"><h3>Pinokio</h3><p class="best">本地 AI 应用一键部署与启动器，涵盖各类图像与视频生成项目。</p>
-<div class="meta"><span class="tg">图像 + 视频</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="image_video">图像 + 视频</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://pinokio.co" target="_blank" rel="noopener nofollow">pinokio.co <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article><article class="card" data-tags="llm local free" data-q="glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free 无审查 llm 大语言模型 文本 本地 免费 146b 去拒绝 64gb 显存">
-<a class="thumb has-img" href="https://huggingface.co/Infatoshi/GLM-5.3-UNCENSORED-EXL3-3.0bpw" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-glm.webp" alt="GLM 5.3 Uncensored 官方预览图" loading="lazy" decoding="async"></div><span class="badge">无审查 LLM</span><span class="n">54</span></a>
+<a class="thumb has-img" href="https://huggingface.co/Infatoshi/GLM-5.3-UNCENSORED-EXL3-3.0bpw" target="_blank" rel="noopener nofollow"><div class="media"><img class="mx" data-src="media/og-glm.webp" alt="GLM 5.3 Uncensored 官方预览图" loading="lazy" decoding="async"></div><span class="badge" data-badge="llm">无审查 LLM</span><span class="n">54</span></a>
 <div class="body"><h3>GLM 5.3 Uncensored</h3><p class="best">去除拒答限制的 146B GLM 5.3 模型。适用于 ExLlamaV3 的 EXL3 3.0bpw 量化版，约需 64 GB 显存。</p>
-<div class="meta"><span class="tg">文本</span><span class="tg t-free">免费</span></div>
+<div class="meta"><span class="tg" data-tg="text">文本</span><span class="tg t-free" data-tg="free">免费</span></div>
 <a class="open" href="https://huggingface.co/Infatoshi/GLM-5.3-UNCENSORED-EXL3-3.0bpw" target="_blank" rel="noopener nofollow">huggingface.co <svg viewBox="0 0 12 12" width="11" height="11"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a></div></article></div>
 <p class="empty" id="empty">没有找到匹配项，换个关键词试试吧。</p>
 <div class="law"><b>收录原则。</b>仅限成年人使用。本站收录的所有工具仅适用于虚构成年角色或本人创作。不收录任何脱衣（Undress / Nudify）应用、真人换脸或深度伪造（Deepfake）、任何涉及未成年人及盗版内容。请遵守各站点服务条款及你所在地区的法律法规。</div>
@@ -825,11 +855,12 @@ document.querySelectorAll('.st').forEach(function(s){arm(s,[s.querySelector('b')
 })();
 
 var cards=[].slice.call(document.querySelectorAll('.card')),cur='all',q='',cnt=document.getElementById('cnt'),emp=document.getElementById('empty');
-function apply(){var n=0;cards.forEach(function(c){var ok=(cur==='all'||c.dataset.tags.split(' ').indexOf(cur)>-1)&&(!q||c.dataset.q.indexOf(q)>-1);c.classList.toggle('hide',!ok);if(ok){n++;c.classList.add('on','inok')}});cnt.textContent='显示 '+n+' 项';emp.style.display=n?'none':'block'}
+function apply(){var n=0;cards.forEach(function(c){var ok=(cur==='all'||c.dataset.tags.split(' ').indexOf(cur)>-1)&&(!q||c.dataset.q.indexOf(q)>-1);c.classList.toggle('hide',!ok);if(ok){n++;c.classList.add('on','inok')}});var fmt=(window.__I18N_STATE&&window.__I18N_STATE.shownFmt)||'显示 {n} 项';cnt.textContent=fmt.replace('{n}',String(n));emp.style.display=n?'none':'block'}
+window.__APPLY_FILTER=apply;
 document.querySelectorAll('.f').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.f').forEach(function(x){x.classList.remove('on')});b.classList.add('on');cur=b.dataset.f;apply()})});
 document.getElementById('q').addEventListener('input',function(e){q=e.target.value.trim().toLowerCase();apply()});
 document.querySelectorAll('[data-jump]').forEach(function(a){a.addEventListener('click',function(){var b=document.querySelector('.f[data-f="'+a.dataset.jump+'"]');if(b)b.click()})});
-document.querySelectorAll('.cp').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode.querySelector('code').textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='已复制';setTimeout(function(){b.textContent='复制'},1400)}).catch(function(){})})});
+document.querySelectorAll('.cp').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode.querySelector('code').textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){var st=window.__I18N_STATE||{};b.textContent=st.copied||'已复制';setTimeout(function(){var st2=window.__I18N_STATE||{};b.textContent=st2.copy||'复制'},1400)}).catch(function(){})})});
 }
 var KEY='nsfwai_age_ok_v1';
 function pass(){H.classList.remove('locked');boot()}
@@ -838,11 +869,13 @@ if(ok){pass()}else{
 var d=document.getElementById('dd'),m=document.getElementById('dm'),y=document.getElementById('dy'),err=document.getElementById('gerr');
 for(var i=1;i<=31;i++)d.add(new Option(i+' 日',i));['1 月','2 月','3 月','4 月','5 月','6 月','7 月','8 月','9 月','10 月','11 月','12 月'].forEach(function(n,k){m.add(new Option(n,k+1))});var Y=new Date().getFullYear();for(var j=Y;j>=Y-100;j--)y.add(new Option(j+' 年',j));
 document.getElementById('enter').addEventListener('click',function(){
-if(!d.value||!m.value||!y.value){err.textContent='请选择你的出生日期。';return}
+var st=window.__I18N_STATE||{};
+if(!d.value||!m.value||!y.value){err.textContent=st.errEmpty||'请选择你的出生日期。';return}
 var now=new Date(),b=new Date(+y.value,+m.value-1,+d.value),age=now.getFullYear()-b.getFullYear();if(now<new Date(now.getFullYear(),b.getMonth(),b.getDate()))age--;
-if(age<18){err.textContent='抱歉，你必须年满 18 周岁才能访问。';setTimeout(function(){location.replace('https://www.google.com')},1600);return}
+if(age<18){err.textContent=st.errUnder18||'抱歉，你必须年满 18 周岁才能访问。';setTimeout(function(){location.replace('https://www.google.com')},1600);return}
 try{localStorage.setItem(KEY,'1')}catch(e){}pass()});
 document.getElementById('leave').addEventListener('click',function(){location.replace('https://www.google.com')});
 }
 </script>
+<script src="i18n.js"></script>
 </body></html>
