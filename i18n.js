@@ -1,7 +1,7 @@
 (function () {
-  var SUPPORTED = ['zh', 'en', 'ja', 'ko', 'fr', 'vi', 'ar'];
+  var SUPPORTED = ['zh', 'en', 'es', 'ja', 'ko', 'fr', 'vi', 'ar'];
   var LANG_KEY = 'nsfwai_lang_v1';
-  var HTML_LANG = { zh: 'zh-CN', en: 'en', ja: 'ja', ko: 'ko', fr: 'fr', vi: 'vi', ar: 'ar' };
+  var HTML_LANG = { zh: 'zh-CN', en: 'en', es: 'es', ja: 'ja', ko: 'ko', fr: 'fr', vi: 'vi', ar: 'ar' };
   var CACHE = {};
   var state = window.__I18N_STATE || (window.__I18N_STATE = {
     lang: 'zh',
