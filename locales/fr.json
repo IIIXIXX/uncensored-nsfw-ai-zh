@@ -1,0 +1,384 @@
+{
+  "lang": "fr",
+  "dir": "ltr",
+  "meta": {
+    "title": "IA NSFW sans censure : 54 outils image et vidéo (18+)",
+    "description": "Réservé aux adultes (18+). 54 modèles IA d'image et vidéo sans censure, plateformes, générateurs web et logiciels locaux autorisant le NSFW. Offres gratuites indiquées."
+  },
+  "gate": {
+    "heading": "Ce site contient du contenu pour adultes. Avez-vous 18 ans ou plus ?",
+    "desc": "Il recense des outils d'IA capables de générer de la nudité et du contenu sexuel. N'entrez que si vous êtes majeur et que cela est légal dans votre pays.",
+    "dobLabel": "Votre date de naissance",
+    "yearPlaceholder": "Année",
+    "monthPlaceholder": "Mois",
+    "dayPlaceholder": "Jour",
+    "yearAria": "Année de naissance",
+    "monthAria": "Mois de naissance",
+    "dayAria": "Jour de naissance",
+    "dobOrder": "dmy",
+    "months": ["Janvier","Février","Mars","Avril","Mai","Juin","Juillet","Août","Septembre","Octobre","Novembre","Décembre"],
+    "yearSuffix": "",
+    "daySuffix": "",
+    "enterBtn": "Entrer (j'ai 18+ ans)",
+    "leaveBtn": "Quitter",
+    "small": "Aucun outil impliquant des mineurs, des personnes réelles sans consentement ou des applications de déshabillage (undress) n'est référencé ici.",
+    "errEmpty": "Veuillez sélectionner votre date de naissance.",
+    "errUnder18": "Désolé, vous devez avoir 18 ans ou plus pour entrer."
+  },
+  "nav": {
+    "ariaLabel": "Navigation principale",
+    "items": ["La liste","Image","Vidéo","Local","En ligne","LLM","Meilleurs modèles"],
+    "cta": "Voir la liste"
+  },
+  "hero": {
+    "eyebrow": "18+ uniquement / image et vidéo / offres gratuites",
+    "h1Highlight": "Sans censure",
+    "h1Mid": " IA ",
+    "h1Muted": "pour images et vidéos adultes",
+    "lede": "54 modèles, hubs, générateurs web et logiciels locaux permettant aux adultes de créer de l'art NSFW. Ce que fait chaque outil et s'il est gratuit.",
+    "btnAll": "Voir les 54 outils",
+    "btnFree": "Gratuits uniquement",
+    "note": "Liens vérifiés le 25 nov. 2026"
+  },
+  "built": {
+    "label": "Compatible avec les outils déjà utilisés par la communauté"
+  },
+  "band": {
+    "b1": "54 outils.",
+    "span": "36 gratuits.",
+    "b2": "26 font de la vidéo.",
+    "cta": "Voir la liste",
+    "stats": ["Outils dans la liste","Tournent sur votre PC","Peuvent créer de la vidéo","Entièrement gratuits"]
+  },
+  "best": {
+    "h2Main": "Meilleurs modèles",
+    "h2Muted": "et guide d'utilisation",
+    "desc": "Les 8 modèles par lesquels nous recommandons de commencer. Exemples officiels issus de chaque page modèle, avec un guide complet étape par étape.",
+    "fullGuide": "Guide complet",
+    "hInstall": "Installation et chargement",
+    "hSettings": "Meilleurs réglages",
+    "hSample": "Exemple de prompt (en anglais, prêt à copier)",
+    "hNeg": "Prompt négatif",
+    "hTips": "Conseils pratiques",
+    "copy": "Copier",
+    "copied": "Copié",
+    "factHardware": "Matériel",
+    "factUseWith": "Utiliser avec",
+    "factDownload": "Télécharger",
+    "models": {
+      "m-lustify": {
+        "kind": "Image · Photoréaliste",
+        "what": "Un checkpoint SDXL photoréaliste conçu dès le premier jour pour la photo adulte. La peau, la lumière et les corps ressemblent à de vraies photos avec très peu d'effort sur le prompt, tout en gérant aussi le SFW.",
+        "hardware": "Version SDXL (ZENITH V9) : 8 Go de VRAM confortables, 6 Go fonctionnent dans Forge. La v10 plus récente (Krea 2) est plus lourde : Q4 GGUF pour 8 Go, fp8 pour 12 Go, version complète pour 24 Go.",
+        "useWith": "Forge Neo ou ComfyUI pour le fichier SDXL. ComfyUI pour les fichiers v10 Krea 2.",
+        "steps": [
+          "Installez Forge Neo ou ComfyUI (liens dans la liste des interfaces locales ci-dessous).",
+          "Sur la page Civitai, choisissez la version ZENITH (V9) SDXL et téléchargez <code>lustify_v9_finalsdxl_.safetensors</code> (env. 6,8 Go). Un compte Civitai gratuit avec le contenu adulte activé est requis.",
+          "Forge : placez-le dans <code>models/Stable-diffusion</code>. ComfyUI : dans <code>models/checkpoints</code>.",
+          "Redémarrez ou cliquez sur actualiser, puis choisissez Lustify dans le menu des checkpoints.",
+          "Appliquez les réglages ci-dessous, saisissez votre prompt et lancez la génération."
+        ],
+        "settings": [
+          ["Échantillonneur (Sampler)", "DPM++ 2M SDE, Karras"],
+          ["Étapes (Steps)", "30"],
+          ["CFG", "3 à 5"],
+          ["Taille", "832 x 1216 portrait, 1024 x 1024 carré"],
+          ["VAE", "Intégré, rien à ajouter"],
+          ["Tags", "Aucun requis, écrivez comme une légende photo"]
+        ],
+        "tips": [
+          "Indiquez toujours un âge adulte dans le prompt et gardez <code>child, teen</code> dans le négatif.",
+          "Des termes comme <code>amateur photo</code>, <code>phone photo</code> ou <code>film grain</code> renforcent le réalisme.",
+          "Pour des images plus grandes, activez Hires fix à 1.5x avec un denoise de 0.3."
+        ],
+        "alt": "Exemple officiel Lustify SDXL"
+      },
+      "m-juggernaut": {
+        "kind": "Image · Photoréaliste",
+        "what": "Le modèle réaliste SDXL le plus célèbre. L'édition finale Ragnarok intègre un jeu de données NSFW (dont une part de Lustify) pour gérer la nudité avec naturel, excellent pour les plans cinématographiques.",
+        "hardware": "8 Go de VRAM en usage normal. 6 Go fonctionnent dans Forge en mode basse VRAM.",
+        "useWith": "Forge Neo (le plus simple) ou ComfyUI",
+        "steps": [
+          "Installez Forge Neo ou ComfyUI.",
+          "Téléchargez <code>JuggernautXL_Ragnarok_ByRunDiffusion.safetensors</code> (env. 6,9 Go) depuis Civitai.",
+          "Forge : <code>models/Stable-diffusion</code>. ComfyUI : <code>models/checkpoints</code>.",
+          "Actualisez la liste des checkpoints et sélectionnez-le.",
+          "Appliquez les paramètres ci-dessous et générez."
+        ],
+        "settings": [
+          ["Échantillonneur", "DPM++ 2M SDE"],
+          ["Étapes (Steps)", "30 à 40"],
+          ["CFG", "3 à 6 (plus bas = plus réaliste)"],
+          ["Taille", "832 x 1216"],
+          ["VAE", "Intégré"],
+          ["Négatif", "Commencez vide, n'ajoutez que ce que vous voulez éviter"]
+        ],
+        "tips": [
+          "Le créateur conseille de partir sans prompt négatif et d'ajouter des termes uniquement au besoin.",
+          "Hires fix conseillé : 1.5x, 15 étapes, denoise 0.3 avec <code>4x NMKD Siax</code>.",
+          "Une version rapide Lightning existe aussi : DPM++ SDE, 4 à 6 étapes, CFG 1 à 2."
+        ],
+        "alt": "Exemple officiel Juggernaut XL Ragnarok"
+      },
+      "m-realvis": {
+        "kind": "Image · Photoréaliste",
+        "what": "Une fusion SDXL photoréaliste conçue pour produire du SFW et du NSFW de haute qualité. Visages et peaux très propres, avec une variante Lightning rapide pour les GPU modestes.",
+        "hardware": "8 Go de VRAM. La version Lightning reste rapide même avec 6 Go.",
+        "useWith": "Forge Neo (le plus simple) ou ComfyUI",
+        "steps": [
+          "Installez Forge Neo ou ComfyUI.",
+          "Téléchargez <code>RealVisXL_V5.0_fp16.safetensors</code> (6,8 Go). Prenez bien le fp16 : le fp32 pèse le double sans gain visible.",
+          "Forge : <code>models/Stable-diffusion</code>. ComfyUI : <code>models/checkpoints</code>.",
+          "Sélectionnez-le dans le menu des checkpoints.",
+          "Collez les réglages et le négatif du créateur ci-dessous, puis générez."
+        ],
+        "settings": [
+          ["Échantillonneur", "DPM++ SDE Karras (30+ étapes) ou DPM++ 2M Karras (50+ étapes)"],
+          ["CFG", "4 à 7"],
+          ["Taille", "896 x 1152 ou 832 x 1216"],
+          ["Version Lightning", "DPM++ SDE Karras, 4 à 6 étapes, CFG 1 à 2"],
+          ["Hires fix", "1.1 à 1.5x, denoise 0.1 à 0.3, 4x UltraSharp"]
+        ],
+        "tips": [
+          "Le négatif ci-dessus est celui du créateur, avec seulement <code>child, teen</code> ajouté.",
+          "Commencez le prompt par <code>RAW photo</code> ou <code>film photo</code> pour le rendu le plus naturel.",
+          "Utilisez Lightning pour tester vite, puis passez à V5 complet pour le rendu final."
+        ],
+        "alt": "Exemple officiel RealVisXL V5"
+      },
+      "m-ponyreal": {
+        "kind": "Image · Pony réaliste",
+        "what": "Un fine-tune de Pony Diffusion V6 poussé vers la photographie réelle. Vous conservez tous les tags, poses et LoRA Pony, mais la peau, la lumière et les corps paraissent réels. Un des modèles adultes les plus téléchargés sur Civitai.",
+        "hardware": "8 Go de VRAM, comme tout modèle SDXL classique.",
+        "useWith": "Forge Neo (le plus simple) ou ComfyUI",
+        "steps": [
+          "Installez Forge Neo ou ComfyUI.",
+          "Téléchargez la dernière version principale (ex. <code>PonyRealism_v2.2_VAE.safetensors</code>, env. 6,9 Go). Le VAE est déjà inclus.",
+          "Forge : <code>models/Stable-diffusion</code>. ComfyUI : <code>models/checkpoints</code>.",
+          "Sélectionnez-le et réglez <code>Clip skip</code> sur 2.",
+          "Commencez votre prompt par les tags de score ci-dessous et générez."
+        ],
+        "settings": [
+          ["Échantillonneur", "DPM++ 2M SDE Karras ou Euler a"],
+          ["Étapes (Steps)", "30 ou plus"],
+          ["CFG", "6 à 7"],
+          ["Clip skip", "2"],
+          ["Taille", "Au-dessus de 1024 px, ex. 896 x 1152 ou 832 x 1216"],
+          ["Tags", "score_9, score_8_up, score_7_up, BREAK au début"],
+          ["Tags négatifs", "score_4, score_5, score_6"]
+        ],
+        "tips": [
+          "Le créateur recommande d'utiliser <code>female</code> et <code>male</code> plutôt que <code>woman</code> et <code>man</code>.",
+          "Gardez le poids de chaque terme à 1.5 ou moins.",
+          "Ajoutez <code>mature female</code> ou un âge adulte dans chaque prompt."
+        ],
+        "alt": "Exemple officiel Pony Realism"
+      },
+      "m-cyberpony": {
+        "kind": "Image · Pony réaliste",
+        "what": "Le mélange Pony photoréaliste de Cyberdelia, réputé pour ses visages et peaux très nets. Compatible avec les LoRA Pony, et il fonctionne même sans les tags de score Pony comme un modèle photo classique.",
+        "hardware": "8 Go de VRAM.",
+        "useWith": "Forge Neo (le plus simple) ou ComfyUI",
+        "steps": [
+          "Installez Forge Neo ou ComfyUI.",
+          "Téléchargez <code>CyberRealisticPony_V18.0_F16.safetensors</code> (6,8 Go). Ignorez le F32, deux fois plus lourd.",
+          "Forge : <code>models/Stable-diffusion</code>. ComfyUI : <code>models/checkpoints</code>.",
+          "Sélectionnez-le et mettez <code>Clip skip</code> sur 2.",
+          "Utilisez le prompt et le négatif ci-dessous. Pour des visages plus nets, activez ADetailer avec <code>face_yolov9c.pt</code>."
+        ],
+        "settings": [
+          ["Échantillonneur", "DPM++ SDE Karras, DPM++ 2M Karras ou Euler a"],
+          ["Étapes (Steps)", "30 ou plus"],
+          ["CFG", "5"],
+          ["Clip skip", "2"],
+          ["Taille", "896 x 1152 ou 832 x 1216"],
+          ["Tags", "score_9, score_8_up, score_7_up puis votre sujet"]
+        ],
+        "tips": [
+          "Vous pouvez retirer les tags de score tout en gardant d'excellents résultats.",
+          "ADetailer corrige très bien les petits visages sur les plans en pied.",
+          "Associez-le à n'importe quel LoRA NSFW Pony en commençant à un poids de 0.6."
+        ],
+        "alt": "Exemple officiel CyberRealistic Pony"
+      },
+      "m-cyberill": {
+        "kind": "Image · Illustrious réaliste",
+        "what": "Un fine-tune d'Illustrious XL qui transforme son immense connaissance de tags en photos réalistes. Idéal pour des clichés glamour, éditoriaux ou fantastiques au rendu photographique.",
+        "hardware": "8 Go de VRAM.",
+        "useWith": "Forge Neo (le plus simple) ou ComfyUI",
+        "steps": [
+          "Installez Forge Neo ou ComfyUI.",
+          "Téléchargez <code>CyberIllustrious_V12_FP16.safetensors</code> (6,8 Go), VAE intégré.",
+          "Forge : <code>models/Stable-diffusion</code>. ComfyUI : <code>models/checkpoints</code>.",
+          "Sélectionnez-le dans le menu des checkpoints.",
+          "Écrivez des tags ou de courtes phrases avec les réglages ci-dessous."
+        ],
+        "settings": [
+          ["Échantillonneur", "DPM++ SDE Karras, DPM++ 2M Karras ou Euler a"],
+          ["Étapes (Steps)", "30 ou plus"],
+          ["CFG", "4 à 5"],
+          ["Taille", "896 x 1152 ou 832 x 1216"],
+          ["Version rapide", "L'édition DMD2 demande nettement moins d'étapes"]
+        ],
+        "tips": [
+          "Les tags Illustrious fonctionnent ici aussi : combinez-les avec du vocabulaire photo.",
+          "Ajoutez <code>mature female</code> et gardez <code>child, loli, petite</code> en négatif.",
+          "Essayez la version DMD2 pour vos tests rapides."
+        ],
+        "alt": "Exemple officiel CyberRealistic CyberIllustrious"
+      },
+      "m-uncanny": {
+        "kind": "Image · Chroma réaliste",
+        "what": "Un fine-tune photoréaliste de Chroma1 HD, le modèle ouvert entraîné sans censure. Il conserve la richesse conceptuelle de Chroma tout en donnant aux visages et décors un aspect de vraie photo.",
+        "hardware": "Fichier fp8 : 12 Go. bf16 : 24 Go. Les versions GGUF sur Hugging Face tournent sur 8 Go.",
+        "useWith": "ComfyUI",
+        "steps": [
+          "Installez et mettez à jour ComfyUI.",
+          "Téléchargez <code>UnCanny_v1.3</code> (fp8 8,7 Go ou bf16 17,4 Go) dans <code>models/diffusion_models</code>.",
+          "Placez aussi l'encodeur texte <code>t5xxl_fp8_e4m3fn.safetensors</code> dans <code>models/text_encoders</code> et <code>ae.safetensors</code> dans <code>models/vae</code>.",
+          "Ouvrez le workflow Chroma par défaut dans les Templates de ComfyUI et sélectionnez UnCanny dans le chargeur de modèle.",
+          "Rédigez une phrase naturelle simple et lancez la file."
+        ],
+        "settings": [
+          ["Étapes (Steps)", "30 à 40 (version Flash : 15 à 17)"],
+          ["CFG", "Environ 3.5 (Flash : 1)"],
+          ["Échantillonneur", "res_2m, dpmpp_sde ou exp_heun_2_x0_sde"],
+          ["Planificateur (Scheduler)", "bong_tangent, beta ou beta57"],
+          ["Taille", "1024 x 1024 ou 896 x 1152"]
+        ],
+        "tips": [
+          "Les phrases simples et naturelles donnent les meilleurs résultats, comme les exemples du créateur.",
+          "Les prompts négatifs ne s'appliquent qu'au-dessus de CFG 1 ; utilisez la version de base si vous en avez besoin.",
+          "La version Flash est environ deux fois plus rapide."
+        ],
+        "alt": "Exemple officiel UnCanny Chroma"
+      },
+      "m-smoothwan": {
+        "kind": "Vidéo · Fine-tune Wan 2.2",
+        "what": "Un fine-tune Wan 2.2 14B spécialisé dans le mouvement adulte, avec le LoRA de vitesse Lightx2v intégré. Styles réaliste ou anime, texte-vers-vidéo et image-vers-vidéo en seulement 4 à 6 étapes. Modèles Wan de base : github.com/Wan-Video.",
+        "hardware": "16 Go ou plus pour les fichiers fp16. Des versions GGUF sont proposées sur la page pour 8 à 12 Go.",
+        "useWith": "ComfyUI",
+        "steps": [
+          "Installez et mettez à jour ComfyUI.",
+          "Téléchargez les deux fichiers : <code>SmoothMix_T2V_High_v4</code> et <code>SmoothMix_T2V_Low_v4</code> (ou la paire I2V) dans <code>models/diffusion_models</code>.",
+          "Placez l'encodeur texte Wan 2.2 (<code>umt5 xxl</code>) dans <code>models/text_encoders</code> et le Wan VAE dans <code>models/vae</code> (indiqués dans le template Wan 2.2 de ComfyUI).",
+          "Chargez le Smooth Workflow de la page modèle ou le template Wan 2.2 14B, puis remplacez par les fichiers High et Low.",
+          "Ajoutez <code>smoothmixrealism</code> ou <code>realistic style</code> au prompt et lancez."
+        ],
+        "settings": [
+          ["Étapes (Steps)", "4 ou 6"],
+          ["CFG", "1"],
+          ["Échantillonneur", "Euler a avec Normal, ou UniPC avec Simple"],
+          ["Taille", "480 x 720 pour PC moyen, 560 x 940 pour haut de gamme"],
+          ["Mots déclencheurs", "smoothmixrealism, realistic style, smoothmixanime, anime style"],
+          ["LoRA", "Commencez entre 0.3 et 0.5"]
+        ],
+        "tips": [
+          "Testez d'abord sans LoRA supplémentaire : les vidéos de démonstration n'en utilisent aucun.",
+          "Partez d'une image Lustify ou CyberRealistic avec la version I2V pour une anatomie plus stable.",
+          "Limitez les séquences à environ 5 secondes puis assemblez-les au montage."
+        ],
+        "alt": "Vidéo officielle Smooth Mix Wan 2.2"
+      }
+    }
+  },
+  "webq": {
+    "onlineMain": "En ligne, sans installation",
+    "onlineMuted": "en 3 étapes",
+    "localMain": "Sur votre PC",
+    "localMuted": "démarrage rapide",
+    "items": [
+      {"name": "Venice", "steps": ["Rendez-vous sur venice.ai et créez un compte gratuit.", "Ouvrez Settings et désactivez Safe Mode (confirmez avoir 18+).", "Choisissez un modèle d'image, tapez votre prompt et générez."]},
+      {"name": "Perchance", "steps": ["Ouvrez le générateur d'images IA Perchance, sans inscription.", "Tapez votre prompt et choisissez un style.", "Cliquez sur Generate. Les prompts adultes fonctionnent et rien n'est conservé sauf sauvegarde manuelle."]},
+      {"name": "Unstable Diffusion", "steps": ["Allez sur unstability.ai et inscrivez-vous gratuitement.", "Choisissez un style (photo, anime, etc.) et saisissez votre prompt.", "Générez avec vos crédits gratuits quotidiens."]},
+      {"name": "ArtBot (AI Horde)", "steps": ["Ouvrez artbot.site, aucun compte requis.", "Autorisez le NSFW dans les réglages puis choisissez un modèle comme Pony ou Juggernaut.", "Saisissez votre prompt et lancez. Le rendu repose sur des GPU bénévoles, patientez un instant."]},
+      {"name": "Frosting", "steps": ["Allez sur frosting.ai et inscrivez-vous avec votre date de naissance.", "Choisissez le style anime, furry ou photo.", "Saisissez votre prompt et profitez des 100 générations gratuites. Vos images restent privées."]},
+      {"name": "Civitai Generate", "steps": ["Connectez-vous sur civitai.com et activez le contenu adulte dans les paramètres.", "Ouvrez Generate et sélectionnez un checkpoint comme Pony Realism ou Lustify.", "Tapez votre prompt et utilisez vos Buzz gratuits quotidiens."]},
+      {"name": "NSFW Wan", "steps": ["Ouvrez nsfwwan.video et confirmez avoir 18+.", "Importez une image d'un personnage IA adulte ou saisissez un prompt.", "Choisissez un modèle Wan pour générer une courte vidéo."]},
+      {"name": "BoredSexy Studio", "steps": ["Ouvrez boredsexy.studio, confirmez 18+ et inscrivez-vous pour obtenir des crédits gratuits.", "Choisissez un modèle prédéfini ou rédigez votre propre prompt.", "Sélectionnez un modèle IA en vedette puis générez image ou vidéo."]},
+      {"name": "Locally Uncensored", "steps": ["Téléchargez l'installateur pour Windows, Linux ou Mac depuis le site.", "Lancez-le : il détecte Ollama ou LM Studio et configure ComfyUI automatiquement.", "Choisissez un modèle pour le chat, l'image ou la vidéo et démarrez."]},
+      {"name": "GLM 5.3 Uncensored", "steps": ["Installez TabbyAPI ou text-generation-webui avec le chargeur ExLlamaV3.", "Téléchargez le dossier EXL3 3.0bpw depuis Hugging Face (environ 55 Go).", "Chargez-le avec ExLlamaV3 sur une configuration 64 Go+ de VRAM et discutez."]},
+      {"name": "AnimateDiff Evolved", "steps": ["Dans ComfyUI ouvrez Manager, cherchez AnimateDiff Evolved et installez-le.", "Placez un module de mouvement (ex. <code>mm_sd_v15_v2</code> ou SDXL) dans son dossier models.", "Chargez le workflow d'exemple, choisissez votre checkpoint NSFW et lancez le rendu."]},
+      {"name": "Qwen Image", "steps": ["Mettez ComfyUI à jour et ouvrez Templates.", "Choisissez Qwen Image ou Qwen Image Edit et téléchargez les fichiers demandés.", "Ajoutez un LoRA Qwen NSFW depuis Civitai dans <code>models/loras</code> et générez."]}
+    ]
+  },
+  "list": {
+    "title": "La liste complète",
+    "desc": "Chaque lien a été vérifié le 25 nov. 2026. Les modèles locaux restent gratuits à vie ; les sites en ligne changent parfois leurs règles, vérifiez leurs conditions.",
+    "searchPlaceholder": "Rechercher parmi 54 outils (FR / EN)",
+    "searchAria": "Rechercher des outils",
+    "filterAria": "Filtrer",
+    "filters": {"all": "Tous", "image": "Image", "video": "Vidéo", "local": "Local", "online": "En ligne", "free": "Gratuit", "llm": "LLM"},
+    "shownFmt": "{n} AFFICHÉS",
+    "empty": "Aucun résultat trouvé. Essayez un autre mot-clé.",
+    "badges": {"model": "Modèle local", "hub": "Hub modèles", "web": "Générateur web", "ui": "Interface locale", "llm": "LLM sans censure"},
+    "tags": {"image": "Image", "video": "Vidéo", "image_video": "Image + vidéo", "text": "Texte", "free": "Gratuit", "freemium": "Freemium", "paid": "Payant"},
+    "cards": [
+      {"name": "Pony V7", "best": "Nouvelle base Pony : anime, furry et réaliste, entraînée sans filtre de nudité.", "q": "pony v7 newest pony base. anime, furry and realistic, trained without a nudity filter. local model image free modèle local image gratuit réaliste"},
+      {"name": "Pony Diffusion V6 XL", "best": "Le checkpoint SDXL classique à la base de milliers de LoRA pour adultes.", "q": "pony diffusion v6 xl the classic sdxl checkpoint behind thousands of adult loras. local model image free modèle local image gratuit"},
+      {"name": "Illustrious XL", "best": "Base SDXL anime de référence : immense vocabulaire de tags, tags adultes prêts à l'emploi.", "q": "illustrious xl top anime sdxl base. huge tag knowledge, adult tags work out of the box. local model image free modèle local image gratuit"},
+      {"name": "NoobAI XL", "best": "Fine-tune d'Illustrious sur un jeu de données plus vaste. Anime net avec contrôle précis des tags.", "q": "noobai xl illustrious finetune on a bigger dataset. sharp anime with full tag control. local model image free modèle local image gratuit"},
+      {"name": "WAI Illustrious SDXL", "best": "L'une des fusions Illustrious les plus téléchargées. Rendu anime propre, sans filtre.", "q": "wai illustrious sdxl one of the most downloaded illustrious mixes. clean anime, no filter. local model image free modèle local image gratuit"},
+      {"name": "Chroma1 HD", "best": "Modèle ouvert basé sur Flux entraîné sans censure. Licence Apache 2.0.", "q": "chroma1 hd open flux based model trained uncensored. apache 2.0 license. local model image free modèle local image gratuit sans censure"},
+      {"name": "Juggernaut XL", "best": "Checkpoint SDXL réaliste incontournable, gère très bien la nudité avec le bon prompt.", "q": "juggernaut xl go to sdxl realism checkpoint. handles nudity well with the right prompt. local model image free modèle local image gratuit réaliste"},
+      {"name": "RealVisXL V5", "best": "Visages et peaux SDXL photoréalistes. Base très populaire pour les LoRA adultes.", "q": "realvisxl v5 photoreal sdxl people and skin. popular base for adult loras. local model image free modèle local image gratuit réaliste"},
+      {"name": "Lustify SDXL", "best": "Checkpoint SDXL réaliste conçu dès l'origine pour le NSFW.", "q": "lustify sdxl realistic sdxl checkpoint made for nsfw from the start. local model image free modèle local image gratuit réaliste"},
+      {"name": "Z Image Turbo", "best": "Modèle photoréaliste rapide de 6B, filtrage léger, tourne sur 12 Go de VRAM.", "q": "z image turbo fast 6b photoreal model. light filtering, runs on 12 gb. local model image free modèle local image gratuit"},
+      {"name": "Pony Realism", "best": "Fine-tune réaliste de Pony : peau et lumière naturelles avec tous les tags et LoRA Pony.", "q": "pony realism realistic pony finetune. real skin and light with all the pony tags and loras. local model image free modèle local image gratuit réaliste"},
+      {"name": "CyberRealistic Pony", "best": "Fusion Pony photoréaliste aux visages très nets. Grand favori du réalisme adulte.", "q": "cyberrealistic pony photoreal pony mix with clean faces. huge favourite for adult realism. local model image free modèle local image gratuit réaliste"},
+      {"name": "CyberRealistic CyberIllustrious", "best": "Fine-tune Illustrious au rendu photographique réel, avec tout le contrôle des tags Illustrious.", "q": "cyberrealistic cyberillustrious illustrious finetune that looks like a real photo, with illustrious tag control. local model image free modèle local image gratuit réaliste"},
+      {"name": "UnCanny Chroma", "best": "Fine-tune Chroma photoréaliste : phrases naturelles, personnes réalistes, sans filtre.", "q": "uncanny chroma photoreal chroma finetune. natural sentences, real looking people, no filter. local model image free modèle local image gratuit réaliste"},
+      {"name": "Qwen models", "best": "Qwen Image et Qwen Image Edit. Poids ouverts, filtrage léger et nombreux LoRA NSFW sur Civitai.", "q": "qwen models qwen image and qwen image edit. open weights, light filter, nsfw loras on civitai. local model image free modèle local image gratuit"},
+      {"name": "Flux finetunes", "best": "Flux de base est SFW ; les fine-tunes et LoRA adultes se trouvent sur Civitai.", "q": "flux finetunes base flux is sfw. the adult finetunes and loras live on civitai. local model image free modèle local image gratuit"},
+      {"name": "Smooth Mix Wan 2.2", "best": "Fine-tune NSFW de Wan 2.2 avec LoRA de vitesse intégré : génération en 4 à 6 étapes.", "q": "smooth mix wan 2.2 wan 2.2 nsfw finetune with the speed lora baked in. 4 to 6 steps. local model video free modèle local vidéo gratuit"},
+      {"name": "Wan 2.2", "best": "Meilleur modèle vidéo open source, avec une immense scène LoRA NSFW sur Civitai.", "q": "wan 2.2 best open video model. huge nsfw lora scene on civitai. local model video free modèle local vidéo gratuit"},
+      {"name": "HunyuanVideo 1.5", "best": "Modèle vidéo ouvert de Tencent, sans filtre intégré, mouvements très dynamiques.", "q": "hunyuanvideo 1.5 tencent open video model, no built in filter, strong motion. local model video free modèle local vidéo gratuit"},
+      {"name": "LTX 2.3", "best": "Vidéo ouverte rapide avec audio intégré. Tourne sur des GPU milieu de gamme.", "q": "ltx 2.3 fast open video with audio. runs on mid range gpus. local model video free modèle local vidéo gratuit audio"},
+      {"name": "FramePack", "best": "Transforme une seule image en long clip vidéo avec seulement 6 Go de VRAM.", "q": "framepack turn one image into a long clip on just 6 gb vram. local model video free modèle local vidéo gratuit"},
+      {"name": "Civitai", "best": "Plus grand hub de checkpoints et LoRA adultes. Activez le contenu mature dans les paramètres.", "q": "civitai biggest hub for adult checkpoints and loras. turn on mature content in settings. model hub image + video freemium hub modèles en ligne image vidéo"},
+      {"name": "Civitai Generate", "best": "Exécutez les modèles Civitai dans votre navigateur avec des crédits Buzz (activez le contenu mature).", "q": "civitai generate run civitai models in your browser with buzz credits. turn on mature content first. web generator image + video freemium générateur web en ligne image vidéo"},
+      {"name": "TensorHub", "best": "Tensor.art étant passé en SFW, ses modèles adultes ont migré ici.", "q": "tensorhub tensor.art went sfw, so its adult models moved here. model hub image + video freemium hub modèles en ligne image vidéo"},
+      {"name": "SeaArt", "best": "Immense bibliothèque de LoRA. Générations adultes en mode privé après vérification d'âge.", "q": "seaart massive lora library. adult gens in private mode after age check. model hub image + video freemium hub modèles en ligne image vidéo"},
+      {"name": "Unstable Diffusion", "best": "Conçu pour l'art sans filtre dès le départ, avec des générations gratuites chaque jour.", "q": "unstable diffusion built for unfiltered art from day one. free daily gens. web generator image freemium générateur web en ligne image"},
+      {"name": "Perchance", "best": "Sans inscription et sans limite. Accepte les prompts adultes, financé par la publicité.", "q": "perchance no sign up, no limit. adult prompts work, ads pay for it. web generator image free générateur web en ligne image gratuit"},
+      {"name": "Venice", "best": "Chat, image et vidéo privés sans censure. Il suffit de désactiver Safe Mode.", "q": "venice private uncensored chat, image and video. turn off safe mode. web generator image + video freemium générateur web en ligne image vidéo"},
+      {"name": "Pollinations", "best": "API d'images gratuite basée sur des modèles ouverts. Le filtre de sécurité est optionnel.", "q": "pollinations free image api with open models. safe filter is optional. web generator image free générateur web en ligne image gratuit"},
+      {"name": "Mage", "best": "Catalogue géant de modèles image et vidéo avec mode adulte réservé aux 18+.", "q": "mage huge model menu for image and video. adult mode for 18+ users. web generator image + video freemium générateur web en ligne image vidéo"},
+      {"name": "Dezgo", "best": "Générateur en ligne gratuit équipé d'un interrupteur pour le contenu explicite.", "q": "dezgo free online generator with an explicit content switch. web generator image + video freemium générateur web en ligne image vidéo"},
+      {"name": "AI Horde", "best": "Réseau de GPU bénévoles sans compte. NSFW autorisé sur les nœuds volontaires.", "q": "ai horde volunteer gpus, no account. nsfw allowed on opted in workers. web generator image free générateur web en ligne image gratuit"},
+      {"name": "ArtBot", "best": "Application web simple au-dessus d'AI Horde : activez le NSFW et choisissez n'importe quel modèle.", "q": "artbot easy web app on top of ai horde. toggle nsfw, pick any model. web generator image free générateur web en ligne image gratuit"},
+      {"name": "Frosting", "best": "100 générations gratuites. Styles anime, furry et photo adultes, privés par défaut.", "q": "frosting 100 free gens. adult anime, furry and photo styles, private by default. web generator image freemium générateur web en ligne image"},
+      {"name": "PixAI", "best": "Excellent pour l'anime. L'anime adulte est autorisé, mais pas le NSFW réaliste.", "q": "pixai best for anime. adult anime is allowed, realistic nsfw is not. web generator image + video freemium générateur web en ligne image vidéo"},
+      {"name": "Moescape", "best": "Nouvelle maison de Yodayo. Art anime avec mode 18+ pour adultes vérifiés.", "q": "moescape yodayo's new home. anime art with an 18+ mode for verified adults. web generator image freemium générateur web en ligne image"},
+      {"name": "Promptchan", "best": "Créateur d'images et de vidéos adultes en ligne avec formule gratuite.", "q": "promptchan adult image and video maker with a free tier. web generator image + video freemium générateur web en ligne image vidéo"},
+      {"name": "PornWorks", "best": "Générateur adulte avec préréglages pour l'image et la courte vidéo.", "q": "pornworks adult generator with presets for image and short video. web generator image + video freemium générateur web en ligne image vidéo"},
+      {"name": "Seduced", "best": "Générateur adulte pro payant avec vidéo, extension de clips et modèles personnalisés.", "q": "seduced pro adult generator with video, extend and custom models. web generator image + video paid générateur web en ligne image vidéo payant"},
+      {"name": "NSFW Generator", "best": "Outil simple texte-vers-image pour adultes accompagné d'une galerie publique.", "q": "nsfw generator simple adult prompt to image with a public gallery. web generator image freemium générateur web en ligne image"},
+      {"name": "Aitubo", "best": "Plateforme mixte image et vidéo proposant une option NSFW.", "q": "aitubo mixed image and video platform with an nsfw option. web generator image + video freemium générateur web en ligne image vidéo"},
+      {"name": "NSFW Wan", "best": "Fine-tunes NSFW Wan 2.1 à 2.7 dans le navigateur : image ou texte vers vidéo sans installation.", "q": "nsfw wan wan 2.1 to 2.7 nsfw finetunes in the browser. image or text to video, no install. web generator video freemium générateur web en ligne vidéo"},
+      {"name": "BoredSexy Studio", "best": "Studio privé d'images et vidéos adultes. Crédits offerts à l'inscription.", "q": "boredsexy studio private adult image and video studio. free credits when you sign up. web generator image + video freemium générateur web en ligne image vidéo"},
+      {"name": "ComfyUI", "best": "Interface nodale ultra-complète qui exécute tous les modèles image et vidéo listés ici.", "q": "comfyui node based ui. runs every model here, image and video. local ui image + video free interface locale local image vidéo gratuit"},
+      {"name": "Forge Neo", "best": "Interface façon A1111 plus rapide, compatible Flux, Chroma et Wan.", "q": "forge neo a1111 style ui, faster, supports flux, chroma and wan. local ui image free interface locale local image gratuit"},
+      {"name": "SwarmUI", "best": "Onglets simples en façade, toute la puissance de ComfyUI sous le capot.", "q": "swarmui simple tabs up front, comfyui power underneath. local ui image + video free interface locale local image vidéo gratuit"},
+      {"name": "Fooocus", "best": "Tapez un prompt et générez : le point de départ le plus simple pour SDXL.", "q": "fooocus type a prompt and go. easiest start for sdxl. local ui image free interface locale local image gratuit"},
+      {"name": "InvokeAI", "best": "Canevas soigné idéal pour l'inpaint et l'outpaint. Version locale gratuite.", "q": "invokeai polished canvas for inpaint and outpaint. free local version. local ui image free interface locale local image gratuit"},
+      {"name": "Draw Things", "best": "Application locale pour Mac, iPhone et iPad. Hors ligne et sans filtre.", "q": "draw things local app for mac, iphone and ipad. no filter, offline. local ui image + video free interface locale local image vidéo gratuit"},
+      {"name": "Locally Uncensored", "best": "Un seul installateur pour le chat sans censure, les images Flux et la vidéo Wan. Open source ou en ligne sans GPU.", "q": "locally uncensored one installer for uncensored chat, flux images and wan video. open source, or online with no gpu. local ui image + video free interface locale local image vidéo gratuit"},
+      {"name": "AnimateDiff Evolved", "best": "Nœuds ComfyUI pour animer n'importe quel checkpoint SD 1.5 ou SDXL NSFW.", "q": "animatediff evolved comfyui nodes that animate any sd 1.5 or sdxl checkpoint, so your nsfw models move. local ui video free interface locale local vidéo gratuit"},
+      {"name": "Stability Matrix", "best": "Installateur en un clic pour gérer toutes les interfaces et modèles ci-dessus.", "q": "stability matrix one click installer for all the uis and models above. local ui image + video free interface locale local image vidéo gratuit"},
+      {"name": "Pinokio", "best": "Lanceur en un clic pour les applications d'IA locales, vidéo incluse.", "q": "pinokio one click launcher for local ai apps, including video. local ui image + video free interface locale local image vidéo gratuit"},
+      {"name": "GLM 5.3 Uncensored", "best": "GLM 5.3 146B sans refus. Quantization EXL3 3.0bpw pour ExLlamaV3, nécessite environ 64 Go de VRAM.", "q": "glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free llm sans censure texte local gratuit"}
+    ]
+  },
+  "law": {
+    "lead": "Règles de cette liste.",
+    "body": "Réservé aux adultes. Tout ici concerne uniquement des personnages adultes fictifs ou vous-même. Pas d'applications de déshabillage (undress / nudify), pas d'échange de visage ni de deepfakes de personnes réelles, rien concernant des mineurs et pas de piratage. Respectez les conditions de chaque site et les lois de votre pays."
+  },
+  "footer": {
+    "more": "Autres mines d'or gratuites (auteur original)",
+    "links": ["IA image sans censure","IA sans censure sur votre PC","Crédits IA gratuits","Ressources robotique","@alannnfx sur X"],
+    "credit": "Miroir open source multilingue de <a href=\"https://uncensored-nsfw-ai.pages.dev/\" target=\"_blank\" rel=\"noopener\">uncensored-nsfw-ai.pages.dev</a>, hébergé sur <a href=\"https://github.com/paipiange/uncensored-nsfw-ai-zh\" target=\"_blank\" rel=\"noopener\">GitHub (paipiange/uncensored-nsfw-ai-zh)</a>.",
+    "disclaimer": "Les images sont des exemples officiels, des aperçus OG ou des captures d'écran de chaque projet. Aucune affiliation avec les outils listés.",
+    "heroCredit": "Visuel principal : Vénus de Milo, musée du Louvre (photo du domaine public). Vagues : Christian Ferrer, CC BY-SA 4.0, Wikimedia Commons."
+  }
+}

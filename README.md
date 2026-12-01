@@ -1,14 +1,14 @@
 # 无审查 NSFW AI 工具导航（多语言开源版）
 
-> **仅限成年人（18+）**：本项目为 [uncensored-nsfw-ai.pages.dev](https://uncensored-nsfw-ai.pages.dev/) 的多语言开源版本，默认简体中文，并支持 **中文 / English / 日本語 / Tiếng Việt / العربية（完整 RTL 布局）** 实时一键切换。收录 54 款支持成人内容创作的 AI 图像、视频与大语言模型工具，并附带 8 款主流开源模型的实测示例与分步上手指南。
+> **仅限成年人（18+）**：本项目为 [uncensored-nsfw-ai.pages.dev](https://uncensored-nsfw-ai.pages.dev/) 的多语言开源版本，默认简体中文，并支持 **中文 / English / 日本語 / 한국어 / Français / Tiếng Việt / العربية（完整 RTL 布局）** 七语实时一键切换。收录 54 款支持成人内容创作的 AI 图像、视频与大语言模型工具，并附带 8 款主流开源模型的实测示例与分步上手指南。
 
 - **在线预览（GitHub Pages）**：https://paipiange.github.io/uncensored-nsfw-ai-zh/
-  - 支持 URL 直达语言参数：`?lang=zh` / `?lang=en` / `?lang=ja` / `?lang=vi` / `?lang=ar`
+  - 支持 URL 直达语言参数：`?lang=zh` / `?lang=en` / `?lang=ja` / `?lang=ko` / `?lang=fr` / `?lang=vi` / `?lang=ar`
 - **英文原站**：https://uncensored-nsfw-ai.pages.dev/（原作者：[@alannnfx](https://x.com/alannnfx)）
 
 ## 特性与适配内容
 
-- **五语实时无缝切换**：年龄验证弹窗与顶部导航栏均提供语言选择器，自动记忆所选语言；按需加载 `locales/{zh,en,ja,vi,ar}.json`，默认中文首屏零闪烁。
+- **七语实时无缝切换**：年龄验证弹窗与顶部导航栏均提供语言选择器，自动记忆所选语言；按需加载 `locales/{zh,en,ja,ko,fr,vi,ar}.json`，默认中文首屏零闪烁。
 - **阿拉伯语完整 RTL 支持**：切换至 العربية 时自动切换 `dir="rtl"`、翻转导航/角标/箭头与列表方向、清零字距以保持阿拉伯语连写，并强制保持英文提示词代码块为 LTR。
 - **提示词原词保留**：模型教程中的正/负向示例提示词保留英文原文，可直接点击复制粘贴到 Forge Neo / ComfyUI 中复现效果。
 - **多语 + 英文混合搜索**：每张工具卡片的检索索引在切换语言时同步更新，支持使用当前界面语言或英文原名混合检索。
@@ -29,8 +29,8 @@ python -m http.server 18080
 ```text
 .
 ├── index.html          # 单页静态站点（默认简体中文，内联 CSS 与核心 JS）
-├── i18n.js             # 五语实时切换与 RTL 引擎
-├── locales/            # 五语完整翻译包（zh / en / ja / vi / ar）
+├── i18n.js             # 七语实时切换与 RTL 引擎
+├── locales/            # 七语完整翻译包（zh / en / ja / ko / fr / vi / ar）
 ├── media/              # 60 个静态图像与示例视频资源
 ├── .nojekyll           # 禁用 GitHub Pages 的 Jekyll 构建
 └── README.md

@@ -1,0 +1,384 @@
+{
+  "lang": "ko",
+  "dir": "ltr",
+  "meta": {
+    "title": "무검열 NSFW AI 가이드: 성인용 이미지·비디오 도구 54선 (18+)",
+    "description": "성인 전용(18+). NSFW 생성을 지원하는 무검열 AI 이미지·비디오 모델, 모델 허브, 웹 생성기 및 로컬 앱 54종을 정리했습니다. 무료 플랜 여부 표시."
+  },
+  "gate": {
+    "heading": "이 사이트에는 성인용 콘텐츠가 포함되어 있습니다. 만 18세 이상입니까?",
+    "desc": "누드 및 성인 콘텐츠를 생성할 수 있는 AI 도구 목록을 제공합니다. 성인이며 거주 지역의 법률상 허용되는 경우에만 입장하세요.",
+    "dobLabel": "생년월일",
+    "yearPlaceholder": "년",
+    "monthPlaceholder": "월",
+    "dayPlaceholder": "일",
+    "yearAria": "출생 연도",
+    "monthAria": "출생 월",
+    "dayAria": "출생 일",
+    "dobOrder": "ymd",
+    "months": ["1월","2월","3월","4월","5월","6월","7월","8월","9월","10월","11월","12월"],
+    "yearSuffix": "년",
+    "daySuffix": "일",
+    "enterBtn": "입장하기 (만 18세 이상)",
+    "leaveBtn": "나가기",
+    "small": "미성년자 관련 콘텐츠, 동의 없는 실존 인물, 옷 벗기기(Undress) 앱은 일절 등록하지 않습니다.",
+    "errEmpty": "생년월일을 선택해 주세요.",
+    "errUnder18": "죄송합니다. 만 18세 이상만 입장할 수 있습니다."
+  },
+  "nav": {
+    "ariaLabel": "주요 탐색",
+    "items": ["전체 목록","이미지","비디오","로컬","온라인","LLM","추천 모델"],
+    "cta": "목록 보기"
+  },
+  "hero": {
+    "eyebrow": "18+ 전용 / 이미지·비디오 / 무료 플랜 표기",
+    "h1Highlight": "무검열",
+    "h1Mid": " AI ",
+    "h1Muted": "성인 이미지·비디오 도구",
+    "lede": "성인이 NSFW 작품을 제작할 수 있는 모델, 허브, 웹 생성기, 로컬 앱 54종. 각 도구의 특징과 무료 여부를 한눈에 정리했습니다.",
+    "btnAll": "54종 전체 보기",
+    "btnFree": "무료 도구만 보기",
+    "note": "링크 확인일: 2026년 11월 25일"
+  },
+  "built": {
+    "label": "이미 널리 쓰이는 핵심 생태계와 완벽 호환"
+  },
+  "band": {
+    "b1": "54개 도구.",
+    "span": "36개 무료.",
+    "b2": "26개 비디오 지원.",
+    "cta": "목록 보기",
+    "stats": ["등록된 전체 도구","내 PC에서 로컬 실행","비디오 생성 지원","완전 무료"]
+  },
+  "best": {
+    "h2Main": "추천 모델",
+    "h2Muted": "및 사용 가이드",
+    "desc": "가장 먼저 시작해 볼 만한 핵심 모델 8종. 공식 모델 페이지의 실제 샘플과 단계별 설치·설정 가이드를 함께 담았습니다.",
+    "fullGuide": "전체 가이드 보기",
+    "hInstall": "설치 및 불러오기",
+    "hSettings": "권장 설정",
+    "hSample": "예시 프롬프트 (영문 원문, 그대로 복사해 사용)",
+    "hNeg": "네거티브 프롬프트",
+    "hTips": "활용 팁",
+    "copy": "복사",
+    "copied": "복사됨",
+    "factHardware": "권장 사양",
+    "factUseWith": "지원 도구",
+    "factDownload": "다운로드",
+    "models": {
+      "m-lustify": {
+        "kind": "이미지 · 실사",
+        "what": "처음부터 성인 실사 화보에 맞춰 제작된 포토리얼 SDXL 체크포인트입니다. 피부 질감, 조명, 인체 비율이 실제 사진처럼 자연스럽고 프롬프트 부담이 적으며 일반 SFW 사진도 훌륭하게 뽑습니다.",
+        "hardware": "SDXL 버전(ZENITH V9): 8 GB VRAM이면 쾌적하며 Forge에서는 6 GB도 동작합니다. 최신 v10(Krea 2)은 용량이 커서 8 GB는 Q4 GGUF, 12 GB는 fp8, 24 GB에서 풀 버전을 사용합니다.",
+        "useWith": "SDXL 파일은 Forge Neo 또는 ComfyUI, v10 Krea 2 파일은 ComfyUI.",
+        "steps": [
+          "Forge Neo 또는 ComfyUI를 설치합니다(아래 로컬 UI 목록에 링크 있음).",
+          "Civitai 페이지에서 ZENITH (V9) SDXL 버전을 선택해 <code>lustify_v9_finalsdxl_.safetensors</code>(약 6.8 GB)를 다운로드합니다. 무료 Civitai 계정에 성인 콘텐츠 표시를 켜야 합니다.",
+          "Forge는 <code>models/Stable-diffusion</code>, ComfyUI는 <code>models/checkpoints</code> 폴더에 넣습니다.",
+          "재시작하거나 새로고침한 뒤 체크포인트 메뉴에서 Lustify를 선택합니다.",
+          "아래 권장 설정을 입력하고 프롬프트를 작성해 생성합니다."
+        ],
+        "settings": [
+          ["샘플러", "DPM++ 2M SDE, Karras"],
+          ["스텝(Steps)", "30"],
+          ["CFG", "3 ~ 5"],
+          ["해상도", "세로 832 x 1216, 정사각형 1024 x 1024"],
+          ["VAE", "내장됨 (별도 불필요)"],
+          ["태그", "특수 태그 불필요, 사진 캡션처럼 서술"]
+        ],
+        "tips": [
+          "프롬프트에 항상 성인 연령을 명시하고 네거티브에 <code>child, teen</code>을 유지하세요.",
+          "<code>amateur photo</code>, <code>phone photo</code>, <code>film grain</code> 같은 키워드를 넣으면 훨씬 실사 같습니다.",
+          "고해상도가 필요하면 Hires fix를 1.5배, denoise 0.3으로 적용하세요."
+        ],
+        "alt": "Lustify SDXL 공식 샘플 이미지"
+      },
+      "m-juggernaut": {
+        "kind": "이미지 · 실사",
+        "what": "가장 유명한 SDXL 실사 모델입니다. 최종판 Ragnarok에 NSFW 데이터셋(일부 Lustify 포함)이 병합되어 누드 표현이 자연스럽고 영화 같은 분위기 연출에 특히 강합니다.",
+        "hardware": "일반 사용 시 8 GB VRAM. Forge 저VRAM 모드로 6 GB에서도 실행 가능합니다.",
+        "useWith": "Forge Neo (가장 쉬움) 또는 ComfyUI",
+        "steps": [
+          "Forge Neo 또는 ComfyUI를 설치합니다.",
+          "Civitai 페이지에서 <code>JuggernautXL_Ragnarok_ByRunDiffusion.safetensors</code>(약 6.9 GB)를 다운로드합니다.",
+          "Forge는 <code>models/Stable-diffusion</code>, ComfyUI는 <code>models/checkpoints</code>에 넣습니다.",
+          "체크포인트 목록을 새로고침하고 선택합니다.",
+          "아래 권장 설정을 적용해 생성합니다."
+        ],
+        "settings": [
+          ["샘플러", "DPM++ 2M SDE"],
+          ["스텝(Steps)", "30 ~ 40"],
+          ["CFG", "3 ~ 6 (낮을수록 실사 느낌)"],
+          ["해상도", "832 x 1216"],
+          ["VAE", "내장됨"],
+          ["네거티브", "비워 두고 시작해 원치 않는 요소만 추가"]
+        ],
+        "tips": [
+          "제작자는 네거티브 프롬프트 없이 시작하고 필요할 때만 추가하길 권장합니다.",
+          "Hires fix 권장값: 1.5배, 15스텝, denoise 0.3, 업스케일러 <code>4x NMKD Siax</code>.",
+          "고속 Lightning 버전도 있음: DPM++ SDE, 4 ~ 6스텝, CFG 1 ~ 2."
+        ],
+        "alt": "Juggernaut XL Ragnarok 공식 샘플 이미지"
+      },
+      "m-realvis": {
+        "kind": "이미지 · 실사",
+        "what": "제작자가 SFW와 NSFW 모두 고품질로 생성된다고 밝힌 실사 SDXL 병합 모델입니다. 얼굴과 피부가 매우 깔끔하며 저사양 GPU용 고속 Lightning 버전도 제공합니다.",
+        "hardware": "8 GB VRAM. Lightning 버전은 6 GB에서도 빠르게 동작합니다.",
+        "useWith": "Forge Neo (가장 쉬움) 또는 ComfyUI",
+        "steps": [
+          "Forge Neo 또는 ComfyUI를 설치합니다.",
+          "<code>RealVisXL_V5.0_fp16.safetensors</code>(6.8 GB)를 다운로드하세요. fp32는 용량만 2배이고 화질 이점이 없습니다.",
+          "Forge는 <code>models/Stable-diffusion</code>, ComfyUI는 <code>models/checkpoints</code>에 배치합니다.",
+          "체크포인트 메뉴에서 모델을 선택합니다.",
+          "아래 설정과 제작자 네거티브를 붙여넣고 생성합니다."
+        ],
+        "settings": [
+          ["샘플러", "DPM++ SDE Karras(30+ 스텝) 또는 DPM++ 2M Karras(50+ 스텝)"],
+          ["CFG", "4 ~ 7"],
+          ["해상도", "896 x 1152 또는 832 x 1216"],
+          ["Lightning 버전", "DPM++ SDE Karras, 4 ~ 6스텝, CFG 1 ~ 2"],
+          ["Hires fix", "1.1 ~ 1.5배, denoise 0.1 ~ 0.3, 4x UltraSharp"]
+        ],
+        "tips": [
+          "위 네거티브는 제작자 공식 설정에 <code>child, teen</code>만 추가한 것입니다.",
+          "프롬프트 맨 앞에 <code>RAW photo</code>나 <code>film photo</code>를 넣으면 가장 사진답게 나옵니다.",
+          "빠른 테스트는 Lightning으로 진행하고 최종본만 풀 V5로 뽑는 것이 효율적입니다."
+        ],
+        "alt": "RealVisXL V5 공식 샘플 이미지"
+      },
+      "m-ponyreal": {
+        "kind": "이미지 · 실사 Pony",
+        "what": "Pony Diffusion V6를 실사 사진 스타일로 미세 조정한 모델입니다. Pony의 방대한 태그·포즈·LoRA 호환성을 그대로 누리면서도 피부와 빛이 실제 사진처럼 표현됩니다. Civitai 최상위 다운로드 성인 모델 중 하나입니다.",
+        "hardware": "8 GB VRAM (일반 SDXL 모델과 동일).",
+        "useWith": "Forge Neo (가장 쉬움) 또는 ComfyUI",
+        "steps": [
+          "Forge Neo 또는 ComfyUI를 설치합니다.",
+          "최신 메인 버전(예: <code>PonyRealism_v2.2_VAE.safetensors</code>, 약 6.9 GB)을 다운로드합니다. VAE가 내장되어 있습니다.",
+          "Forge는 <code>models/Stable-diffusion</code>, ComfyUI는 <code>models/checkpoints</code>에 넣습니다.",
+          "모델을 선택하고 <code>Clip skip</code>을 2로 설정합니다.",
+          "프롬프트 시작 부분에 아래 스코어 태그를 붙여 생성합니다."
+        ],
+        "settings": [
+          ["샘플러", "DPM++ 2M SDE Karras 또는 Euler a"],
+          ["스텝(Steps)", "30 이상"],
+          ["CFG", "6 ~ 7"],
+          ["Clip skip", "2"],
+          ["해상도", "1024 px 이상 (예: 896 x 1152, 832 x 1216)"],
+          ["시작 태그", "score_9, score_8_up, score_7_up, BREAK"],
+          ["네거티브 태그", "score_4, score_5, score_6"]
+        ],
+        "tips": [
+          "제작자는 <code>woman</code>/<code>man</code> 대신 <code>female</code>/<code>male</code> 사용을 권장합니다.",
+          "단일 키워드 가중치는 1.5 이하로 유지하세요.",
+          "모든 프롬프트에 <code>mature female</code> 또는 성인 연령을 포함하세요."
+        ],
+        "alt": "Pony Realism 공식 샘플 이미지"
+      },
+      "m-cyberpony": {
+        "kind": "이미지 · 실사 Pony",
+        "what": "Cyberdelia가 제작한 깔끔한 얼굴·피부 표현의 포토리얼 Pony 믹스입니다. Pony LoRA와 호환되며, 스코어 태그를 빼고 일반 사진 모델처럼 프롬프트를 써도 잘 동작합니다.",
+        "hardware": "8 GB VRAM.",
+        "useWith": "Forge Neo (가장 쉬움) 또는 ComfyUI",
+        "steps": [
+          "Forge Neo 또는 ComfyUI를 설치합니다.",
+          "<code>CyberRealisticPony_V18.0_F16.safetensors</code>(6.8 GB)를 받으세요. 용량이 2배인 F32는 건너뛰어도 됩니다.",
+          "Forge는 <code>models/Stable-diffusion</code>, ComfyUI는 <code>models/checkpoints</code>에 넣습니다.",
+          "모델을 선택하고 <code>Clip skip</code>을 2로 맞춥니다.",
+          "아래 프롬프트와 네거티브를 사용하세요. 얼굴을 더 또렷하게 하려면 ADetailer에 <code>face_yolov9c.pt</code>를 함께 씁니다."
+        ],
+        "settings": [
+          ["샘플러", "DPM++ SDE Karras, DPM++ 2M Karras 또는 Euler a"],
+          ["스텝(Steps)", "30 이상"],
+          ["CFG", "5"],
+          ["Clip skip", "2"],
+          ["해상도", "896 x 1152 또는 832 x 1216"],
+          ["태그", "score_9, score_8_up, score_7_up 뒤에 피사체 서술"]
+        ],
+        "tips": [
+          "스코어 태그를 빼고 작성해도 뛰어난 결과를 얻을 수 있습니다.",
+          "전신 샷에서 작아진 얼굴은 ADetailer로 깔끔하게 보정됩니다.",
+          "각종 Pony NSFW LoRA와 잘 어울리며 강도는 0.6부터 시작해 보세요."
+        ],
+        "alt": "CyberRealistic Pony 공식 샘플 이미지"
+      },
+      "m-cyberill": {
+        "kind": "이미지 · 실사 Illustrious",
+        "what": "Illustrious XL의 방대한 태그 이해력을 실사 사진으로 풀어낸 파인튜닝 모델입니다. 화보·에디토리얼·판타지 콘셉트를 실제 카메라로 찍은 듯한 질감으로 잘 뽑아냅니다.",
+        "hardware": "8 GB VRAM.",
+        "useWith": "Forge Neo (가장 쉬움) 또는 ComfyUI",
+        "steps": [
+          "Forge Neo 또는 ComfyUI를 설치합니다.",
+          "<code>CyberIllustrious_V12_FP16.safetensors</code>(6.8 GB, VAE 내장)를 다운로드합니다.",
+          "Forge는 <code>models/Stable-diffusion</code>, ComfyUI는 <code>models/checkpoints</code>에 넣습니다.",
+          "체크포인트 메뉴에서 선택합니다.",
+          "태그나 짧은 영문 문장을 쓰고 아래 설정으로 생성합니다."
+        ],
+        "settings": [
+          ["샘플러", "DPM++ SDE Karras, DPM++ 2M Karras 또는 Euler a"],
+          ["스텝(Steps)", "30 이상"],
+          ["CFG", "4 ~ 5"],
+          ["해상도", "896 x 1152 또는 832 x 1216"],
+          ["고속 버전", "DMD2 에디션은 훨씬 적은 스텝으로 생성 가능"]
+        ],
+        "tips": [
+          "Illustrious 태그가 그대로 통하므로 사진 관련 키워드와 섞어 써 보세요.",
+          "<code>mature female</code>을 넣고 네거티브에 <code>child, loli, petite</code>를 유지하세요.",
+          "빠른 테스트가 필요할 때는 DMD2 버전을 써 보세요."
+        ],
+        "alt": "CyberRealistic CyberIllustrious 공식 샘플 이미지"
+      },
+      "m-uncanny": {
+        "kind": "이미지 · 실사 Chroma",
+        "what": "검열 없이 학습된 오픈 모델 Chroma1 HD의 포토리얼 파인튜닝 버전입니다. Chroma의 폭넓은 개념 이해력을 유지하면서 인물과 배경을 실제 사진처럼 묘사합니다.",
+        "hardware": "fp8 파일 12 GB, bf16 24 GB. Hugging Face의 GGUF 양자화 파일은 8 GB에서도 실행됩니다.",
+        "useWith": "ComfyUI",
+        "steps": [
+          "ComfyUI를 설치하고 최신 버전으로 업데이트합니다.",
+          "<code>UnCanny_v1.3</code>(fp8 8.7 GB 또는 bf16 17.4 GB)을 받아 <code>models/diffusion_models</code>에 넣습니다.",
+          "Chroma 텍스트 인코더 <code>t5xxl_fp8_e4m3fn.safetensors</code>를 <code>models/text_encoders</code>에, <code>ae.safetensors</code>를 <code>models/vae</code>에 배치합니다.",
+          "ComfyUI Templates에서 기본 Chroma 워크플로를 열고 모델 로더에서 UnCanny를 선택합니다.",
+          "간단한 자연어 문장을 입력해 실행합니다."
+        ],
+        "settings": [
+          ["스텝(Steps)", "30 ~ 40 (Flash 버전: 15 ~ 17)"],
+          ["CFG", "약 3.5 (Flash: 1)"],
+          ["샘플러", "res_2m, dpmpp_sde 또는 exp_heun_2_x0_sde"],
+          ["스케줄러", "bong_tangent, beta 또는 beta57"],
+          ["해상도", "1024 x 1024 또는 896 x 1152"]
+        ],
+        "tips": [
+          "제작자 예시처럼 간결하고 자연스러운 영문 문장이 가장 잘 먹힙니다.",
+          "네거티브 프롬프트는 CFG가 1 초과일 때만 작동하므로 필요하면 기본 버전을 사용하세요.",
+          "Flash 버전은 생성 속도가 약 2배 빠릅니다."
+        ],
+        "alt": "UnCanny Chroma 공식 샘플 이미지"
+      },
+      "m-smoothwan": {
+        "kind": "비디오 · Wan 2.2 파인튜닝",
+        "what": "성인 모션에 특화된 Wan 2.2 14B 파인튜닝 모델로 Lightx2v 가속 LoRA가 내장되어 있습니다. 실사·애니 스타일 모두 지원하며 T2V/I2V를 단 4~6스텝 만에 생성합니다. 기본 Wan 저장소: github.com/Wan-Video.",
+        "hardware": "fp16 파일은 16 GB VRAM 이상. 8~12 GB용 GGUF 버전도 모델 페이지에서 제공합니다.",
+        "useWith": "ComfyUI",
+        "steps": [
+          "ComfyUI를 설치하고 최신 버전으로 업데이트합니다.",
+          "두 파일을 모두 다운로드하세요: <code>SmoothMix_T2V_High_v4</code> 및 <code>SmoothMix_T2V_Low_v4</code>(또는 I2V 쌍)를 <code>models/diffusion_models</code>에 넣습니다.",
+          "Wan 2.2 텍스트 인코더(<code>umt5 xxl</code>)를 <code>models/text_encoders</code>에, Wan VAE를 <code>models/vae</code>에 배치합니다(ComfyUI Wan 2.2 템플릿 참고).",
+          "모델 페이지의 Smooth Workflow 또는 Wan 2.2 14B 템플릿을 불러와 High/Low 모델을 교체합니다.",
+          "프롬프트에 <code>smoothmixrealism</code> 또는 <code>realistic style</code>을 넣어 실행합니다."
+        ],
+        "settings": [
+          ["스텝(Steps)", "4 또는 6"],
+          ["CFG", "1"],
+          ["샘플러", "Euler a (Normal) 또는 UniPC (Simple)"],
+          ["해상도", "중급 PC 480 x 720, 고사양 560 x 940"],
+          ["트리거", "smoothmixrealism, realistic style, smoothmixanime, anime style"],
+          ["LoRA 강도", "0.3 ~ 0.5에서 시작"]
+        ],
+        "tips": [
+          "먼저 추가 LoRA 없이 시도해 보세요. 공식 쇼케이스 영상도 별도 LoRA 없이 제작되었습니다.",
+          "Lustify나 CyberRealistic으로 만든 이미지를 I2V 버전에 넣으면 인체 안정성이 훨씬 높습니다.",
+          "클립은 5초 내외로 뽑고 나중에 이어 붙이는 것이 좋습니다."
+        ],
+        "alt": "Smooth Mix Wan 2.2 공식 샘플 비디오"
+      }
+    }
+  },
+  "webq": {
+    "onlineMain": "설치 없이 온라인으로",
+    "onlineMuted": "3단계 시작",
+    "localMain": "내 PC에서 바로 실행",
+    "localMuted": "빠른 시작",
+    "items": [
+      {"name": "Venice", "steps": ["venice.ai에 접속해 무료 계정을 만듭니다.", "설정(Settings)에서 Safe Mode를 끄고 만 18세 이상을 확인합니다.", "이미지 모델을 고르고 프롬프트를 입력해 생성합니다."]},
+      {"name": "Perchance", "steps": ["Perchance AI 이미지 페이지에 접속합니다(가입 불필요).", "프롬프트를 입력하고 스타일을 선택합니다.", "Generate를 누릅니다. 성인 프롬프트가 동작하며 직접 저장하지 않으면 남지 않습니다."]},
+      {"name": "Unstable Diffusion", "steps": ["unstability.ai에서 무료 회원가입을 합니다.", "실사·애니 등의 스타일을 고르고 프롬프트를 입력합니다.", "매일 지급되는 무료 크레딧으로 생성합니다."]},
+      {"name": "ArtBot (AI Horde)", "steps": ["artbot.site에 접속합니다(계정 불필요).", "설정에서 NSFW를 허용하고 Pony나 Juggernaut 같은 모델을 선택합니다.", "프롬프트를 입력해 생성합니다. 자원봉사자 GPU로 처리되므로 잠시 기다립니다."]},
+      {"name": "Frosting", "steps": ["frosting.ai에서 생년월일을 입력해 가입합니다.", "애니, 퍼리(Furry), 실사 중 원하는 스타일을 고릅니다.", "프롬프트를 입력해 무료 100회로 생성합니다. 이미지는 기본 비공개입니다."]},
+      {"name": "Civitai Generate", "steps": ["civitai.com에 로그인하고 설정에서 성인 콘텐츠(Mature content)를 켭니다.", "Generate 메뉴에서 Pony Realism이나 Lustify 같은 체크포인트를 고릅니다.", "프롬프트를 입력하고 매일 받는 무료 Buzz로 생성합니다."]},
+      {"name": "NSFW Wan", "steps": ["nsfwwan.video를 열고 18+ 성인 확인을 완료합니다.", "AI 성인 캐릭터 이미지를 올리거나 텍스트 프롬프트를 입력합니다.", "Wan 모델을 선택해 짧은 동영상을 생성합니다."]},
+      {"name": "BoredSexy Studio", "steps": ["boredsexy.studio를 열고 18+ 확인 후 가입해 무료 크레딧을 받습니다.", "판타지 템플릿을 선택하거나 직접 프롬프트를 작성합니다.", "AI 모델을 주인공으로 지정한 뒤 이미지나 비디오를 생성합니다."]},
+      {"name": "Locally Uncensored", "steps": ["공식 사이트에서 Windows, Linux, Mac용 설치 프로그램을 다운로드합니다.", "실행하면 Ollama나 LM Studio를 감지하고 ComfyUI까지 자동으로 세팅합니다.", "채팅·이미지·비디오 중 원하는 모델을 선택해 시작합니다."]},
+      {"name": "GLM 5.3 Uncensored", "steps": ["ExLlamaV3 로더가 포함된 TabbyAPI 또는 text-generation-webui를 설치합니다.", "Hugging Face에서 EXL3 3.0bpw 폴더(약 55 GB)를 다운로드합니다.", "64 GB+ VRAM 환경에서 ExLlamaV3 로더로 불러와 대화합니다."]},
+      {"name": "AnimateDiff Evolved", "steps": ["ComfyUI에서 Manager를 열고 AnimateDiff Evolved를 검색해 설치합니다.", "모션 모듈(예: <code>mm_sd_v15_v2</code> 또는 SDXL용)을 해당 models 폴더에 넣습니다.", "예제 워크플로를 불러와 보유한 NSFW 체크포인트로 렌더링합니다."]},
+      {"name": "Qwen Image", "steps": ["ComfyUI를 최신화하고 Templates를 엽니다.", "Qwen Image 또는 Qwen Image Edit를 선택해 안내되는 필수 파일을 다운로드합니다.", "Civitai의 Qwen NSFW LoRA를 <code>models/loras</code>에 추가하고 생성합니다."]}
+    ]
+  },
+  "list": {
+    "title": "전체 목록",
+    "desc": "모든 링크는 2026년 11월 25일에 접속 확인을 마쳤습니다. 로컬 모델은 영구 무료이며, 온라인 사이트는 정책이 바뀔 수 있으니 이용 약관을 확인하세요.",
+    "searchPlaceholder": "54개 도구 검색 (한국어 / English)",
+    "searchAria": "도구 검색",
+    "filterAria": "필터",
+    "filters": {"all": "전체", "image": "이미지", "video": "비디오", "local": "로컬", "online": "온라인", "free": "무료", "llm": "LLM"},
+    "shownFmt": "{n}개 표시 중",
+    "empty": "일치하는 도구가 없습니다. 다른 검색어를 입력해 보세요.",
+    "badges": {"model": "로컬 모델", "hub": "모델 허브", "web": "웹 생성기", "ui": "로컬 UI", "llm": "무검열 LLM"},
+    "tags": {"image": "이미지", "video": "비디오", "image_video": "이미지 + 비디오", "text": "텍스트", "free": "무료", "freemium": "부분 유료", "paid": "유료"},
+    "cards": [
+      {"name": "Pony V7", "best": "최신 Pony 베이스 모델. 애니·퍼리·실사를 지원하며 누드 필터 없이 학습되었습니다.", "q": "pony v7 newest pony base. anime, furry and realistic, trained without a nudity filter. local model image free 로컬 모델 이미지 무료 애니 실사"},
+      {"name": "Pony Diffusion V6 XL", "best": "수천 개 성인용 LoRA 생태계의 기반이 된 클래식 SDXL 체크포인트.", "q": "pony diffusion v6 xl the classic sdxl checkpoint behind thousands of adult loras. local model image free 로컬 모델 이미지 무료"},
+      {"name": "Illustrious XL", "best": "최상급 애니 SDXL 베이스. 방대한 태그 지식 덕분에 성인 태그도 바로 동작합니다.", "q": "illustrious xl top anime sdxl base. huge tag knowledge, adult tags work out of the box. local model image free 로컬 모델 이미지 무료 애니"},
+      {"name": "NoobAI XL", "best": "더 큰 데이터셋으로 미세 조정한 Illustrious 파생. 선명한 애니 화풍과 정교한 태그 제어.", "q": "noobai xl illustrious finetune on a bigger dataset. sharp anime with full tag control. local model image free 로컬 모델 이미지 무료 애니"},
+      {"name": "WAI Illustrious SDXL", "best": "가장 많이 다운로드된 Illustrious 믹스 중 하나. 깔끔한 애니 화풍, 무검열.", "q": "wai illustrious sdxl one of the most downloaded illustrious mixes. clean anime, no filter. local model image free 로컬 모델 이미지 무료 애니"},
+      {"name": "Chroma1 HD", "best": "무검열로 학습된 Flux 기반 오픈 모델. Apache 2.0 라이선스.", "q": "chroma1 hd open flux based model trained uncensored. apache 2.0 license. local model image free 로컬 모델 이미지 무료 무검열"},
+      {"name": "Juggernaut XL", "best": "대표적인 SDXL 실사 체크포인트. 적절한 프롬프트로 누드도 자연스럽게 표현합니다.", "q": "juggernaut xl go to sdxl realism checkpoint. handles nudity well with the right prompt. local model image free 로컬 모델 이미지 무료 실사"},
+      {"name": "RealVisXL V5", "best": "인물과 피부 표현이 뛰어난 포토리얼 SDXL. 성인용 LoRA의 인기 베이스 모델.", "q": "realvisxl v5 photoreal sdxl people and skin. popular base for adult loras. local model image free 로컬 모델 이미지 무료 실사"},
+      {"name": "Lustify SDXL", "best": "처음부터 NSFW 실사 용도로 설계된 리얼리스틱 SDXL 체크포인트.", "q": "lustify sdxl realistic sdxl checkpoint made for nsfw from the start. local model image free 로컬 모델 이미지 무료 실사"},
+      {"name": "Z Image Turbo", "best": "빠른 6B 실사 모델. 필터링이 가볍고 12 GB VRAM에서 실행됩니다.", "q": "z image turbo fast 6b photoreal model. light filtering, runs on 12 gb. local model image free 로컬 모델 이미지 무료 실사"},
+      {"name": "Pony Realism", "best": "실사 특화 Pony 파인튜닝. Pony 태그와 LoRA를 모두 쓰면서 실제 피부·광원을 구현.", "q": "pony realism realistic pony finetune. real skin and light with all the pony tags and loras. local model image free 로컬 모델 이미지 무료 실사"},
+      {"name": "CyberRealistic Pony", "best": "깨끗한 얼굴 묘사로 유명한 실사 Pony 믹스. 성인 실사 분야의 초인기 모델.", "q": "cyberrealistic pony photoreal pony mix with clean faces. huge favourite for adult realism. local model image free 로컬 모델 이미지 무료 실사"},
+      {"name": "CyberRealistic CyberIllustrious", "best": "Illustrious 태그 제어력을 유지하면서 실제 사진처럼 출력되는 파인튜닝.", "q": "cyberrealistic cyberillustrious illustrious finetune that looks like a real photo, with illustrious tag control. local model image free 로컬 모델 이미지 무료 실사"},
+      {"name": "UnCanny Chroma", "best": "포토리얼 Chroma 파인튜닝. 자연스러운 문장으로 실사 인물을 무검열 생성.", "q": "uncanny chroma photoreal chroma finetune. natural sentences, real looking people, no filter. local model image free 로컬 모델 이미지 무료 실사"},
+      {"name": "Qwen models", "best": "Qwen Image와 Qwen Image Edit. 오픈 가중치, 가벼운 필터, Civitai에 NSFW LoRA 다수 보유.", "q": "qwen models qwen image and qwen image edit. open weights, light filter, nsfw loras on civitai. local model image free 로컬 모델 이미지 무료"},
+      {"name": "Flux finetunes", "best": "기본 Flux는 SFW이지만 성인 파인튜닝과 LoRA가 Civitai에 모여 있습니다.", "q": "flux finetunes base flux is sfw. the adult finetunes and loras live on civitai. local model image free 로컬 모델 이미지 무료"},
+      {"name": "Smooth Mix Wan 2.2", "best": "고속 LoRA가 내장된 Wan 2.2 NSFW 파인튜닝. 4~6스텝 만에 비디오 생성.", "q": "smooth mix wan 2.2 wan 2.2 nsfw finetune with the speed lora baked in. 4 to 6 steps. local model video free 로컬 모델 비디오 무료 동영상"},
+      {"name": "Wan 2.2", "best": "최강의 오픈 비디오 모델. Civitai에 거대한 NSFW LoRA 생태계가 형성되어 있습니다.", "q": "wan 2.2 best open video model. huge nsfw lora scene on civitai. local model video free 로컬 모델 비디오 무료 동영상"},
+      {"name": "HunyuanVideo 1.5", "best": "텐센트 오픈 비디오 모델. 내장 필터가 없고 움직임 표현력이 뛰어납니다.", "q": "hunyuanvideo 1.5 tencent open video model, no built in filter, strong motion. local model video free 로컬 모델 비디오 무료 동영상"},
+      {"name": "LTX 2.3", "best": "오디오를 함께 생성하는 고속 오픈 비디오 모델. 중급 GPU에서도 구동됩니다.", "q": "ltx 2.3 fast open video with audio. runs on mid range gpus. local model video free 로컬 모델 비디오 무료 동영상 오디오"},
+      {"name": "FramePack", "best": "단 6 GB VRAM만으로 이미지 한 장을 긴 영상 클립으로 변환합니다.", "q": "framepack turn one image into a long clip on just 6 gb vram. local model video free 로컬 모델 비디오 무료 동영상"},
+      {"name": "Civitai", "best": "성인 체크포인트와 LoRA 최대 허브. 설정에서 성인 콘텐츠(Mature content)를 켜세요.", "q": "civitai biggest hub for adult checkpoints and loras. turn on mature content in settings. model hub image + video freemium 모델 허브 온라인 이미지 비디오"},
+      {"name": "Civitai Generate", "best": "Buzz 크레딧으로 브라우저에서 Civitai 모델을 바로 실행. 먼저 성인 콘텐츠를 켜세요.", "q": "civitai generate run civitai models in your browser with buzz credits. turn on mature content first. web generator image + video freemium 웹 생성기 온라인 이미지 비디오"},
+      {"name": "TensorHub", "best": "Tensor.art가 SFW로 전환되면서 성인용 모델들이 이곳으로 이전했습니다.", "q": "tensorhub tensor.art went sfw, so its adult models moved here. model hub image + video freemium 모델 허브 온라인 이미지 비디오"},
+      {"name": "SeaArt", "best": "방대한 LoRA 라이브러리. 성인 인증 후 프라이빗 모드에서 성인 생성을 지원합니다.", "q": "seaart massive lora library. adult gens in private mode after age check. model hub image + video freemium 모델 허브 온라인 이미지 비디오"},
+      {"name": "Unstable Diffusion", "best": "초기부터 무검열 아트를 목표로 만든 생성기. 매일 무료 생성 횟수를 제공합니다.", "q": "unstable diffusion built for unfiltered art from day one. free daily gens. web generator image freemium 웹 생성기 온라인 이미지"},
+      {"name": "Perchance", "best": "가입 불필요, 횟수 무제한. 광고 수익으로 무료 운영되며 성인 프롬프트를 지원합니다.", "q": "perchance no sign up, no limit. adult prompts work, ads pay for it. web generator image free 웹 생성기 온라인 이미지 무료"},
+      {"name": "Venice", "best": "프라이버시 중심의 무검열 채팅·이미지·비디오 플랫폼. Safe Mode만 끄면 됩니다.", "q": "venice private uncensored chat, image and video. turn off safe mode. web generator image + video freemium 웹 생성기 온라인 이미지 비디오"},
+      {"name": "Pollinations", "best": "오픈 모델 기반 무료 이미지 API. 세이프 필터는 선택적으로 끌 수 있습니다.", "q": "pollinations free image api with open models. safe filter is optional. web generator image free 웹 생성기 온라인 이미지 무료"},
+      {"name": "Mage", "best": "풍부한 이미지·비디오 모델 메뉴를 갖추고 18+ 사용자용 성인 모드를 제공합니다.", "q": "mage huge model menu for image and video. adult mode for 18+ users. web generator image + video freemium 웹 생성기 온라인 이미지 비디오"},
+      {"name": "Dezgo", "best": "성인용 명시적 콘텐츠 토글 스위치가 있는 무료 온라인 생성기.", "q": "dezgo free online generator with an explicit content switch. web generator image + video freemium 웹 생성기 온라인 이미지 비디오"},
+      {"name": "AI Horde", "best": "계정 없이 쓰는 자원봉사자 GPU 네트워크. 허용된 워커에서 NSFW 생성을 지원합니다.", "q": "ai horde volunteer gpus, no account. nsfw allowed on opted in workers. web generator image free 웹 생성기 온라인 이미지 무료"},
+      {"name": "ArtBot", "best": "AI Horde 위에서 돌아가는 간편한 웹 앱. NSFW 토글과 자유로운 모델 선택 지원.", "q": "artbot easy web app on top of ai horde. toggle nsfw, pick any model. web generator image free 웹 생성기 온라인 이미지 무료"},
+      {"name": "Frosting", "best": "100회 무료 생성. 성인 애니·퍼리·실사 스타일을 지원하며 기본 비공개로 저장됩니다.", "q": "frosting 100 free gens. adult anime, furry and photo styles, private by default. web generator image freemium 웹 생성기 온라인 이미지"},
+      {"name": "PixAI", "best": "애니메이션 스타일에 최적화된 플랫폼. 성인 애니는 허용하며 실사 NSFW는 금지합니다.", "q": "pixai best for anime. adult anime is allowed, realistic nsfw is not. web generator image + video freemium 웹 생성기 온라인 이미지 비디오 애니"},
+      {"name": "Moescape", "best": "구 Yodayo의 새 플랫폼. 성인 인증 시 18+ 모드를 지원하는 애니 아트 사이트.", "q": "moescape yodayo's new home. anime art with an 18+ mode for verified adults. web generator image freemium 웹 생성기 온라인 이미지 애니"},
+      {"name": "Promptchan", "best": "무료 플랜을 제공하는 성인용 이미지·비디오 온라인 제작기.", "q": "promptchan adult image and video maker with a free tier. web generator image + video freemium 웹 생성기 온라인 이미지 비디오"},
+      {"name": "PornWorks", "best": "이미지와 짧은 비디오용 프리셋이 잘 갖춰진 성인용 생성기.", "q": "pornworks adult generator with presets for image and short video. web generator image + video freemium 웹 생성기 온라인 이미지 비디오"},
+      {"name": "Seduced", "best": "비디오, 클립 연장, 커스텀 모델을 지원하는 유료 프로급 성인 생성기.", "q": "seduced pro adult generator with video, extend and custom models. web generator image + video paid 웹 생성기 온라인 이미지 비디오 유료"},
+      {"name": "NSFW Generator", "best": "공개 갤러리를 함께 제공하는 간편한 성인 텍스트-투-이미지 사이트.", "q": "nsfw generator simple adult prompt to image with a public gallery. web generator image freemium 웹 생성기 온라인 이미지"},
+      {"name": "Aitubo", "best": "NSFW 옵션을 지원하는 통합형 이미지·비디오 제작 플랫폼.", "q": "aitubo mixed image and video platform with an nsfw option. web generator image + video freemium 웹 생성기 온라인 이미지 비디오"},
+      {"name": "NSFW Wan", "best": "Wan 2.1~2.7 NSFW 파인튜닝을 브라우저에서 바로 실행. 설치 없이 이미지·텍스트로 비디오 생성.", "q": "nsfw wan wan 2.1 to 2.7 nsfw finetunes in the browser. image or text to video, no install. web generator video freemium 웹 생성기 온라인 비디오 동영상"},
+      {"name": "BoredSexy Studio", "best": "프라이빗 성인 이미지·비디오 스튜디오. 회원가입 시 무료 크레딧 지급.", "q": "boredsexy studio private adult image and video studio. free credits when you sign up. web generator image + video freemium 웹 생성기 온라인 이미지 비디오"},
+      {"name": "ComfyUI", "best": "노드 기반 로컬 UI. 이 목록의 모든 이미지·비디오 모델을 실행할 수 있습니다.", "q": "comfyui node based ui. runs every model here, image and video. local ui image + video free 로컬 ui 로컬 이미지 비디오 무료"},
+      {"name": "Forge Neo", "best": "더 빨라진 A1111 스타일 UI로 Flux, Chroma, Wan까지 지원합니다.", "q": "forge neo a1111 style ui, faster, supports flux, chroma and wan. local ui image free 로컬 ui 로컬 이미지 무료"},
+      {"name": "SwarmUI", "best": "앞단은 깔끔한 탭 인터페이스, 내부 엔진은 강력한 ComfyUI로 동작합니다.", "q": "swarmui simple tabs up front, comfyui power underneath. local ui image + video free 로컬 ui 로컬 이미지 비디오 무료"},
+      {"name": "Fooocus", "best": "프롬프트만 입력하면 바로 생성되는 가장 쉬운 SDXL 입문용 UI.", "q": "fooocus type a prompt and go. easiest start for sdxl. local ui image free 로컬 ui 로컬 이미지 무료"},
+      {"name": "InvokeAI", "best": "인페인트·아웃페인트에 특화된 완성도 높은 캔버스 UI. 로컬 버전 무료.", "q": "invokeai polished canvas for inpaint and outpaint. free local version. local ui image free 로컬 ui 로컬 이미지 무료"},
+      {"name": "Draw Things", "best": "Mac, iPhone, iPad용 로컬 앱. 완전 오프라인이며 검열 필터가 없습니다.", "q": "draw things local app for mac, iphone and ipad. no filter, offline. local ui image + video free 로컬 ui 로컬 이미지 비디오 무료"},
+      {"name": "Locally Uncensored", "best": "무검열 채팅·Flux 이미지·Wan 비디오를 한 번에 설치하는 올인원 패키지. 오픈소스이며 GPU 없이 온라인 실행도 지원.", "q": "locally uncensored one installer for uncensored chat, flux images and wan video. open source, or online with no gpu. local ui image + video free 로컬 ui 로컬 이미지 비디오 무료"},
+      {"name": "AnimateDiff Evolved", "best": "모든 SD 1.5 / SDXL NSFW 체크포인트에 움직임을 입히는 ComfyUI 노드.", "q": "animatediff evolved comfyui nodes that animate any sd 1.5 or sdxl checkpoint, so your nsfw models move. local ui video free 로컬 ui 로컬 비디오 동영상 무료"},
+      {"name": "Stability Matrix", "best": "위에서 소개한 각종 로컬 UI와 모델을 원클릭으로 설치·관리하는 매니저.", "q": "stability matrix one click installer for all the uis and models above. local ui image + video free 로컬 ui 로컬 이미지 비디오 무료"},
+      {"name": "Pinokio", "best": "비디오 도구를 포함한 각종 로컬 AI 앱을 원클릭으로 실행하는 런처.", "q": "pinokio one click launcher for local ai apps, including video. local ui image + video free 로컬 ui 로컬 이미지 비디오 무료"},
+      {"name": "GLM 5.3 Uncensored", "best": "거부 응답을 제거한 146B GLM 5.3. ExLlamaV3용 EXL3 3.0bpw 양자화 버전이며 약 64 GB VRAM 필요.", "q": "glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free 무검열 llm 텍스트 로컬 무료"}
+    ]
+  },
+  "law": {
+    "lead": "목록 수록 원칙.",
+    "body": "성인 전용입니다. 여기 소개된 모든 도구는 가상의 성인 캐릭터 또는 본인 창작물 용도로만 사용하세요. 옷 벗기기(Undress / Nudify) 앱, 실존 인물 얼굴 합성 및 딥페이크, 미성년자 관련 콘텐츠, 불법 복제물은 수록하지 않습니다. 각 사이트의 이용 약관과 거주 지역의 법률을 준수하세요."
+  },
+  "footer": {
+    "more": "더 많은 무료 리소스 모음 (원작자 시리즈)",
+    "links": ["무검열 이미지 AI","PC용 무검열 AI","무료 AI 크레딧","로보틱스 가이드","@alannnfx (X)"],
+    "credit": "이 페이지는 <a href=\"https://uncensored-nsfw-ai.pages.dev/\" target=\"_blank\" rel=\"noopener\">uncensored-nsfw-ai.pages.dev</a>의 다국어 오픈소스 미러이며 <a href=\"https://github.com/paipiange/uncensored-nsfw-ai-zh\" target=\"_blank\" rel=\"noopener\">GitHub (paipiange/uncensored-nsfw-ai-zh)</a>에 호스팅됩니다.",
+    "disclaimer": "이미지는 각 프로젝트의 공식 샘플, OG 이미지 또는 앱 스크린샷입니다. 수록된 도구와 상업적 제휴 관계가 없습니다.",
+    "heroCredit": "히어로 이미지: 밀로의 비너스(루브르 박물관, 퍼블릭 도메인 사진). 파도 배경: Christian Ferrer, CC BY-SA 4.0, Wikimedia Commons."
+  }
+}
