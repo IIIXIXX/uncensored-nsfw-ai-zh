@@ -106,3 +106,13 @@ python -m http.server 18080
 - 页面展示图片与视频均为各开源/在线项目的官方示例图、OG 预览图或应用截图，本项目与所列工具无商业关联。
 - 主视觉素材：米洛的维纳斯（卢浮宫，公有领域照片）；波浪背景图：Christian Ferrer，CC BY-SA 4.0，Wikimedia Commons。
 - 特别致谢 **[LINUX DO](https://linux.do/)** 社区。
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=paipiange%2Funcensored-nsfw-ai-zh&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=paipiange/uncensored-nsfw-ai-zh&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=paipiange/uncensored-nsfw-ai-zh&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=paipiange/uncensored-nsfw-ai-zh&type=date&legend=top-left" />
+ </picture>
+</a>
