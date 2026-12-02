@@ -16,7 +16,20 @@
     "monthAria": "شهر الميلاد",
     "dayAria": "يوم الميلاد",
     "dobOrder": "dmy",
-    "months": ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"],
+    "months": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو",
+      "يونيو",
+      "يوليو",
+      "أغسطس",
+      "سبتمبر",
+      "أكتوبر",
+      "نوفمبر",
+      "ديسمبر"
+    ],
     "yearSuffix": "",
     "daySuffix": "",
     "enterBtn": "دخول (عمري +18)",
@@ -27,7 +40,15 @@
   },
   "nav": {
     "ariaLabel": "التنقل الرئيسي",
-    "items": ["القائمة","صور","فيديو","محلي","عبر الويب","نماذج لغوية","أفضل النماذج"],
+    "items": [
+      "القائمة",
+      "صور",
+      "فيديو",
+      "محلي",
+      "عبر الويب",
+      "نماذج لغوية",
+      "أفضل النماذج"
+    ],
     "cta": "عرض القائمة"
   },
   "hero": {
@@ -48,7 +69,12 @@
     "span": "36 مجانية.",
     "b2": "26 تنشئ فيديو.",
     "cta": "تصفح القائمة",
-    "stats": ["أداة في القائمة","تعمل على حاسوبك","تدعم إنشاء الفيديو","مجانية بالكامل"]
+    "stats": [
+      "أداة في القائمة",
+      "تعمل على حاسوبك",
+      "تدعم إنشاء الفيديو",
+      "مجانية بالكامل"
+    ]
   },
   "best": {
     "h2Main": "أفضل النماذج",
@@ -79,12 +105,30 @@
           "اضبط الإعدادات أدناه واكتب الموجه ثم اضغط Generate."
         ],
         "settings": [
-          ["المُعيّن (Sampler)", "DPM++ 2M SDE, Karras"],
-          ["الخطوات (Steps)", "30"],
-          ["CFG", "من 3 إلى 5"],
-          ["المقاس", "832 x 1216 طولي، 1024 x 1024 مربع"],
-          ["VAE", "مدمج داخليًا ولا يحتاج ملفًا إضافيًا"],
-          ["الوسوم", "لا حاجة لوسوم خاصة، اكتبه كوصف لصورة"]
+          [
+            "المُعيّن (Sampler)",
+            "DPM++ 2M SDE, Karras"
+          ],
+          [
+            "الخطوات (Steps)",
+            "30"
+          ],
+          [
+            "CFG",
+            "من 3 إلى 5"
+          ],
+          [
+            "المقاس",
+            "832 x 1216 طولي، 1024 x 1024 مربع"
+          ],
+          [
+            "VAE",
+            "مدمج داخليًا ولا يحتاج ملفًا إضافيًا"
+          ],
+          [
+            "الوسوم",
+            "لا حاجة لوسوم خاصة، اكتبه كوصف لصورة"
+          ]
         ],
         "tips": [
           "اذكر دائمًا عمرًا لبالغ في الموجه، وأبقِ <code>child, teen</code> في الموجه السلبي.",
@@ -106,12 +150,30 @@
           "طبّق الإعدادات أدناه وابدأ التوليد."
         ],
         "settings": [
-          ["المُعيّن (Sampler)", "DPM++ 2M SDE"],
-          ["الخطوات (Steps)", "من 30 إلى 40"],
-          ["CFG", "من 3 إلى 6 (الأقل يبدو أكثر واقعية)"],
-          ["المقاس", "832 x 1216"],
-          ["VAE", "مدمج داخليًا"],
-          ["الموجه السلبي", "ابدأ به فارغًا وأضف فقط ما لا تريده"]
+          [
+            "المُعيّن (Sampler)",
+            "DPM++ 2M SDE"
+          ],
+          [
+            "الخطوات (Steps)",
+            "من 30 إلى 40"
+          ],
+          [
+            "CFG",
+            "من 3 إلى 6 (الأقل يبدو أكثر واقعية)"
+          ],
+          [
+            "المقاس",
+            "832 x 1216"
+          ],
+          [
+            "VAE",
+            "مدمج داخليًا"
+          ],
+          [
+            "الموجه السلبي",
+            "ابدأ به فارغًا وأضف فقط ما لا تريده"
+          ]
         ],
         "tips": [
           "ينصح المطور بالبدء دون موجه سلبي ثم إضافة الكلمات عند الحاجة فقط.",
@@ -133,11 +195,26 @@
           "انسخ الإعدادات والموجه السلبي الموصى به أدناه وابدأ التوليد."
         ],
         "settings": [
-          ["المُعيّن (Sampler)", "DPM++ SDE Karras (30+ خطوة) أو DPM++ 2M Karras (50+ خطوة)"],
-          ["CFG", "من 4 إلى 7"],
-          ["المقاس", "896 x 1152 أو 832 x 1216"],
-          ["نسخة Lightning", "DPM++ SDE Karras، 4 إلى 6 خطوات، CFG 1 إلى 2"],
-          ["Hires fix", "1.1 إلى 1.5x، denoise 0.1 إلى 0.3، 4x UltraSharp"]
+          [
+            "المُعيّن (Sampler)",
+            "DPM++ SDE Karras (30+ خطوة) أو DPM++ 2M Karras (50+ خطوة)"
+          ],
+          [
+            "CFG",
+            "من 4 إلى 7"
+          ],
+          [
+            "المقاس",
+            "896 x 1152 أو 832 x 1216"
+          ],
+          [
+            "نسخة Lightning",
+            "DPM++ SDE Karras، 4 إلى 6 خطوات، CFG 1 إلى 2"
+          ],
+          [
+            "Hires fix",
+            "1.1 إلى 1.5x، denoise 0.1 إلى 0.3، 4x UltraSharp"
+          ]
         ],
         "tips": [
           "الموجه السلبي أعلاه هو موجه المطور نفسه مع إضافة <code>child, teen</code> فقط.",
@@ -159,13 +236,34 @@
           "ابدأ الموجه بوسوم التقييم أدناه ثم اضغط توليد."
         ],
         "settings": [
-          ["المُعيّن (Sampler)", "DPM++ 2M SDE Karras أو Euler a"],
-          ["الخطوات (Steps)", "30 فأكثر"],
-          ["CFG", "من 6 إلى 7"],
-          ["Clip skip", "2"],
-          ["المقاس", "أكثر من 1024 بكسل مثل 896 x 1152 أو 832 x 1216"],
-          ["وسوم البداية", "score_9, score_8_up, score_7_up, BREAK"],
-          ["الوسوم السلبية", "score_4, score_5, score_6"]
+          [
+            "المُعيّن (Sampler)",
+            "DPM++ 2M SDE Karras أو Euler a"
+          ],
+          [
+            "الخطوات (Steps)",
+            "30 فأكثر"
+          ],
+          [
+            "CFG",
+            "من 6 إلى 7"
+          ],
+          [
+            "Clip skip",
+            "2"
+          ],
+          [
+            "المقاس",
+            "أكثر من 1024 بكسل مثل 896 x 1152 أو 832 x 1216"
+          ],
+          [
+            "وسوم البداية",
+            "score_9, score_8_up, score_7_up, BREAK"
+          ],
+          [
+            "الوسوم السلبية",
+            "score_4, score_5, score_6"
+          ]
         ],
         "tips": [
           "ينصح المطور باستخدام <code>female</code> و<code>male</code> بدلًا من <code>woman</code> و<code>man</code>.",
@@ -187,12 +285,30 @@
           "استخدم الموجه والموجه السلبي أدناه، ولوجوه أوضح أضف ADetailer مع <code>face_yolov9c.pt</code>."
         ],
         "settings": [
-          ["المُعيّن (Sampler)", "DPM++ SDE Karras أو DPM++ 2M Karras أو Euler a"],
-          ["الخطوات (Steps)", "30 فأكثر"],
-          ["CFG", "5"],
-          ["Clip skip", "2"],
-          ["المقاس", "896 x 1152 أو 832 x 1216"],
-          ["الوسوم", "score_9, score_8_up, score_7_up ثم وصف المشهد"]
+          [
+            "المُعيّن (Sampler)",
+            "DPM++ SDE Karras أو DPM++ 2M Karras أو Euler a"
+          ],
+          [
+            "الخطوات (Steps)",
+            "30 فأكثر"
+          ],
+          [
+            "CFG",
+            "5"
+          ],
+          [
+            "Clip skip",
+            "2"
+          ],
+          [
+            "المقاس",
+            "896 x 1152 أو 832 x 1216"
+          ],
+          [
+            "الوسوم",
+            "score_9, score_8_up, score_7_up ثم وصف المشهد"
+          ]
         ],
         "tips": [
           "يمكنك الاستغناء عن وسوم score وستظل تحصل على نتائج ممتازة.",
@@ -214,11 +330,26 @@
           "اكتب وسومًا أو جملًا قصيرة مع الإعدادات أدناه."
         ],
         "settings": [
-          ["المُعيّن (Sampler)", "DPM++ SDE Karras أو DPM++ 2M Karras أو Euler a"],
-          ["الخطوات (Steps)", "30 فأكثر"],
-          ["CFG", "من 4 إلى 5"],
-          ["المقاس", "896 x 1152 أو 832 x 1216"],
-          ["النسخة السريعة", "إصدار DMD2 يحتاج عدد خطوات أقل بكثير"]
+          [
+            "المُعيّن (Sampler)",
+            "DPM++ SDE Karras أو DPM++ 2M Karras أو Euler a"
+          ],
+          [
+            "الخطوات (Steps)",
+            "30 فأكثر"
+          ],
+          [
+            "CFG",
+            "من 4 إلى 5"
+          ],
+          [
+            "المقاس",
+            "896 x 1152 أو 832 x 1216"
+          ],
+          [
+            "النسخة السريعة",
+            "إصدار DMD2 يحتاج عدد خطوات أقل بكثير"
+          ]
         ],
         "tips": [
           "وسوم Illustrious تعمل هنا أيضًا، امزجها مع مصطلحات التصوير الفوتوغرافي.",
@@ -240,11 +371,26 @@
           "اكتب جملة طبيعية بسيطة وابدأ التشغيل."
         ],
         "settings": [
-          ["الخطوات (Steps)", "30 إلى 40 (نسخة Flash: من 15 إلى 17)"],
-          ["CFG", "حوالي 3.5 (نسخة Flash: 1)"],
-          ["المُعيّن (Sampler)", "res_2m أو dpmpp_sde أو exp_heun_2_x0_sde"],
-          ["المُجدوِل (Scheduler)", "bong_tangent أو beta أو beta57"],
-          ["المقاس", "1024 x 1024 أو 896 x 1152"]
+          [
+            "الخطوات (Steps)",
+            "30 إلى 40 (نسخة Flash: من 15 إلى 17)"
+          ],
+          [
+            "CFG",
+            "حوالي 3.5 (نسخة Flash: 1)"
+          ],
+          [
+            "المُعيّن (Sampler)",
+            "res_2m أو dpmpp_sde أو exp_heun_2_x0_sde"
+          ],
+          [
+            "المُجدوِل (Scheduler)",
+            "bong_tangent أو beta أو beta57"
+          ],
+          [
+            "المقاس",
+            "1024 x 1024 أو 896 x 1152"
+          ]
         ],
         "tips": [
           "الجمل الطبيعية البسيطة تعطي أفضل النتائج تمامًا كأمثلة المطور.",
@@ -266,12 +412,30 @@
           "أضف <code>smoothmixrealism</code> أو <code>realistic style</code> إلى الموجه وشغّل التوليد."
         ],
         "settings": [
-          ["الخطوات (Steps)", "4 أو 6"],
-          ["CFG", "1"],
-          ["المُعيّن (Sampler)", "Euler a مع Normal، أو UniPC مع Simple"],
-          ["المقاس", "480 x 720 للأجهزة المتوسطة، 560 x 940 للأجهزة القوية"],
-          ["كلمات التفعيل", "smoothmixrealism, realistic style, smoothmixanime, anime style"],
-          ["وزن LoRA", "ابدأ من 0.3 إلى 0.5"]
+          [
+            "الخطوات (Steps)",
+            "4 أو 6"
+          ],
+          [
+            "CFG",
+            "1"
+          ],
+          [
+            "المُعيّن (Sampler)",
+            "Euler a مع Normal، أو UniPC مع Simple"
+          ],
+          [
+            "المقاس",
+            "480 x 720 للأجهزة المتوسطة، 560 x 940 للأجهزة القوية"
+          ],
+          [
+            "كلمات التفعيل",
+            "smoothmixrealism, realistic style, smoothmixanime, anime style"
+          ],
+          [
+            "وزن LoRA",
+            "ابدأ من 0.3 إلى 0.5"
+          ]
         ],
         "tips": [
           "جرّبه أولًا دون إضافات LoRA، فمقاطع العرض الرسمية لم تستخدم أي LoRA إضافية.",
@@ -288,18 +452,102 @@
     "localMain": "على حاسوبك الشخصي",
     "localMuted": "بداية سريعة",
     "items": [
-      {"name": "Venice", "steps": ["انتقل إلى venice.ai وأنشئ حسابًا مجانيًا.", "افتح الإعدادات وأوقف الوضع الآمن (Safe Mode) مع تأكيد أنك +18.", "اختر نموذج صور واكتب موجهك ثم اضغط توليد."]},
-      {"name": "Perchance", "steps": ["افتح صفحة توليد الصور في Perchance دون الحاجة لحساب.", "اكتب الموجه واختر الأسلوب الفني.", "اضغط Generate. الموجهات للبالغين تعمل ولا تُحفظ النتائج إلا إذا حفظتها بنفسك."]},
-      {"name": "Unstable Diffusion", "steps": ["انتقل إلى unstability.ai وسجّل مجانًا.", "اختر الأسلوب (فوتوغرافي، أنمي وغيرها) واكتب الموجه.", "ولّد الصور باستخدام رصيدك اليومي المجاني."]},
-      {"name": "ArtBot (AI Horde)", "steps": ["افتح artbot.site دون الحاجة لحساب.", "من الإعدادات اسمح بمحتوى NSFW واختر نموذجًا مثل Pony أو Juggernaut.", "اكتب الموجه وابدأ التوليد؛ تتم المعالجة عبر بطاقات متطوعين فانتظر قليلًا."]},
-      {"name": "Frosting", "steps": ["ادخل إلى frosting.ai وسجّل بتاريخ ميلادك.", "اختر أسلوب أنمي أو فاري (Furry) أو تصوير واقعي.", "اكتب موجهك واستفد من 100 عملية توليد مجانية، وتبقى الصور خاصة."]},
-      {"name": "Civitai Generate", "steps": ["سجّل الدخول إلى civitai.com وفعّل محتوى البالغين من الإعدادات.", "افتح صفحة Generate واختر نموذجًا مثل Pony Realism أو Lustify.", "اكتب الموجه واستخدم رصيد Buzz اليومي المجاني للتوليد."]},
-      {"name": "NSFW Wan", "steps": ["افتح nsfwwan.video وأكّد أن عمرك +18.", "ارفع صورة شخصية AI بالغة أو اكتب موجهًا نصيًا.", "اختر نموذج Wan وأنشئ مقطع فيديو قصيرًا."]},
-      {"name": "BoredSexy Studio", "steps": ["افتح boredsexy.studio وأكّد +18 ثم سجّل للحصول على رصيد مجاني.", "اختر قالبًا جاهزًا أو اكتب موجهك الخاص.", "عيّن شخصية AI كبطلة للمشهد ثم أنشئ صورة أو فيديو."]},
-      {"name": "Locally Uncensored", "steps": ["حمّل برنامج التثبيت لنظام Windows أو Linux أو Mac من الموقع.", "شغّله ليكتشف Ollama أو LM Studio تلقائيًا ويجهّز لك ComfyUI.", "اختر نموذجًا للمحادثة أو الصور أو الفيديو وابدأ فورًا."]},
-      {"name": "GLM 5.3 Uncensored", "steps": ["ثبّت TabbyAPI أو text-generation-webui مع محمّل ExLlamaV3.", "حمّل مجلد EXL3 3.0bpw من Hugging Face (نحو 55 GB).", "شغّله عبر محمّل ExLlamaV3 على عتاد بذاكرة 64 GB+ VRAM وابدأ المحادثة."]},
-      {"name": "AnimateDiff Evolved", "steps": ["داخل ComfyUI افتح Manager وابحث عن AnimateDiff Evolved وثبّته.", "حمّل وحدة حركة (مثل <code>mm_sd_v15_v2</code> أو نسخة SDXL) داخل مجلد النماذج.", "افتح سير العمل التجريبي واختر نموذج NSFW الخاص بك وابدأ التصيير."]},
-      {"name": "Qwen Image", "steps": ["حدّث ComfyUI وافتح Templates.", "اختر Qwen Image أو Qwen Image Edit وحمّل الملفات المطلوبة.", "أضف إضافة Qwen NSFW LoRA من Civitai في <code>models/loras</code> وابدأ التوليد."]}
+      {
+        "name": "Venice",
+        "steps": [
+          "انتقل إلى venice.ai وأنشئ حسابًا مجانيًا.",
+          "افتح الإعدادات وأوقف الوضع الآمن (Safe Mode) مع تأكيد أنك +18.",
+          "اختر نموذج صور واكتب موجهك ثم اضغط توليد."
+        ]
+      },
+      {
+        "name": "Perchance",
+        "steps": [
+          "افتح صفحة توليد الصور في Perchance دون الحاجة لحساب.",
+          "اكتب الموجه واختر الأسلوب الفني.",
+          "اضغط Generate. الموجهات للبالغين تعمل ولا تُحفظ النتائج إلا إذا حفظتها بنفسك."
+        ]
+      },
+      {
+        "name": "Unstable Diffusion",
+        "steps": [
+          "انتقل إلى unstability.ai وسجّل مجانًا.",
+          "اختر الأسلوب (فوتوغرافي، أنمي وغيرها) واكتب الموجه.",
+          "ولّد الصور باستخدام رصيدك اليومي المجاني."
+        ]
+      },
+      {
+        "name": "ArtBot (AI Horde)",
+        "steps": [
+          "افتح artbot.site دون الحاجة لحساب.",
+          "من الإعدادات اسمح بمحتوى NSFW واختر نموذجًا مثل Pony أو Juggernaut.",
+          "اكتب الموجه وابدأ التوليد؛ تتم المعالجة عبر بطاقات متطوعين فانتظر قليلًا."
+        ]
+      },
+      {
+        "name": "Frosting",
+        "steps": [
+          "ادخل إلى frosting.ai وسجّل بتاريخ ميلادك.",
+          "اختر أسلوب أنمي أو فاري (Furry) أو تصوير واقعي.",
+          "اكتب موجهك واستفد من 100 عملية توليد مجانية، وتبقى الصور خاصة."
+        ]
+      },
+      {
+        "name": "Civitai Generate",
+        "steps": [
+          "سجّل الدخول إلى civitai.com وفعّل محتوى البالغين من الإعدادات.",
+          "افتح صفحة Generate واختر نموذجًا مثل Pony Realism أو Lustify.",
+          "اكتب الموجه واستخدم رصيد Buzz اليومي المجاني للتوليد."
+        ]
+      },
+      {
+        "name": "NSFW Wan",
+        "steps": [
+          "افتح nsfwwan.video وأكّد أن عمرك +18.",
+          "ارفع صورة شخصية AI بالغة أو اكتب موجهًا نصيًا.",
+          "اختر نموذج Wan وأنشئ مقطع فيديو قصيرًا."
+        ]
+      },
+      {
+        "name": "BoredSexy Studio",
+        "steps": [
+          "افتح boredsexy.studio وأكّد +18 ثم سجّل للحصول على رصيد مجاني.",
+          "اختر قالبًا جاهزًا أو اكتب موجهك الخاص.",
+          "عيّن شخصية AI كبطلة للمشهد ثم أنشئ صورة أو فيديو."
+        ]
+      },
+      {
+        "name": "Locally Uncensored",
+        "steps": [
+          "حمّل برنامج التثبيت لنظام Windows أو Linux أو Mac من الموقع.",
+          "شغّله ليكتشف Ollama أو LM Studio تلقائيًا ويجهّز لك ComfyUI.",
+          "اختر نموذجًا للمحادثة أو الصور أو الفيديو وابدأ فورًا."
+        ]
+      },
+      {
+        "name": "GLM 5.3 Uncensored",
+        "steps": [
+          "ثبّت TabbyAPI أو text-generation-webui مع محمّل ExLlamaV3.",
+          "حمّل مجلد EXL3 3.0bpw من Hugging Face (نحو 55 GB).",
+          "شغّله عبر محمّل ExLlamaV3 على عتاد بذاكرة 64 GB+ VRAM وابدأ المحادثة."
+        ]
+      },
+      {
+        "name": "AnimateDiff Evolved",
+        "steps": [
+          "داخل ComfyUI افتح Manager وابحث عن AnimateDiff Evolved وثبّته.",
+          "حمّل وحدة حركة (مثل <code>mm_sd_v15_v2</code> أو نسخة SDXL) داخل مجلد النماذج.",
+          "افتح سير العمل التجريبي واختر نموذج NSFW الخاص بك وابدأ التصيير."
+        ]
+      },
+      {
+        "name": "Qwen Image",
+        "steps": [
+          "حدّث ComfyUI وافتح Templates.",
+          "اختر Qwen Image أو Qwen Image Edit وحمّل الملفات المطلوبة.",
+          "أضف إضافة Qwen NSFW LoRA من Civitai في <code>models/loras</code> وابدأ التوليد."
+        ]
+      }
     ]
   },
   "list": {
@@ -308,66 +556,304 @@
     "searchPlaceholder": "ابحث في 54 أداة (عربي / English)",
     "searchAria": "البحث عن الأدوات",
     "filterAria": "التصفية",
-    "filters": {"all": "الكل", "image": "صور", "video": "فيديو", "local": "محلي", "online": "أونلاين", "free": "مجاني", "llm": "نماذج لغوية"},
+    "filters": {
+      "all": "الكل",
+      "image": "صور",
+      "video": "فيديو",
+      "local": "محلي",
+      "online": "أونلاين",
+      "free": "مجاني",
+      "llm": "نماذج لغوية"
+    },
     "shownFmt": "عرض {n} أداة",
     "empty": "لا توجد نتائج مطابقة. جرّب كلمة بحث أخرى.",
-    "badges": {"model": "نموذج محلي", "hub": "منصة نماذج", "web": "مولد ويب", "ui": "واجهة محلية", "llm": "نموذج لغوي مفتوح"},
-    "tags": {"image": "صور", "video": "فيديو", "image_video": "صور + فيديو", "text": "نص", "free": "مجاني", "freemium": "مجاني جزئيًا", "paid": "مدفوع"},
+    "badges": {
+      "model": "نموذج محلي",
+      "hub": "منصة نماذج",
+      "web": "مولد ويب",
+      "ui": "واجهة محلية",
+      "llm": "نموذج لغوي مفتوح"
+    },
+    "tags": {
+      "image": "صور",
+      "video": "فيديو",
+      "image_video": "صور + فيديو",
+      "text": "نص",
+      "free": "مجاني",
+      "freemium": "مجاني جزئيًا",
+      "paid": "مدفوع"
+    },
     "cards": [
-      {"name": "Pony V7", "best": "أحدث قاعدة من Pony للأنمي والفاري والواقعية، مدرّبة دون فلتر عري.", "q": "pony v7 newest pony base. anime, furry and realistic, trained without a nudity filter. local model image free نموذج محلي صور مجاني أنمي واقعي"},
-      {"name": "Pony Diffusion V6 XL", "best": "نموذج SDXL الكلاسيكي الذي يقف خلف آلاف إضافات LoRA للبالغين.", "q": "pony diffusion v6 xl the classic sdxl checkpoint behind thousands of adult loras. local model image free نموذج محلي صور مجاني"},
-      {"name": "Illustrious XL", "best": "أقوى قاعدة أنمي SDXL بمخزون وسوم ضخم ودعم فوري لوسوم البالغين.", "q": "illustrious xl top anime sdxl base. huge tag knowledge, adult tags work out of the box. local model image free نموذج محلي صور مجاني أنمي"},
-      {"name": "NoobAI XL", "best": "تعديل لـ Illustrious على مجموعة بيانات أكبر لرسوم أنمي حادة وتحكم كامل بالوسوم.", "q": "noobai xl illustrious finetune on a bigger dataset. sharp anime with full tag control. local model image free نموذج محلي صور مجاني أنمي"},
-      {"name": "WAI Illustrious SDXL", "best": "من أكثر مزيج Illustrious تحميلاً؛ أنمي نقي دون أي قيود.", "q": "wai illustrious sdxl one of the most downloaded illustrious mixes. clean anime, no filter. local model image free نموذج محلي صور مجاني أنمي"},
-      {"name": "Chroma1 HD", "best": "نموذج مفتوح مبني على Flux مدرّب دون رقابة وبترخيص Apache 2.0.", "q": "chroma1 hd open flux based model trained uncensored. apache 2.0 license. local model image free نموذج محلي صور مجاني مفتوح"},
-      {"name": "Juggernaut XL", "best": "النموذج الأشهر للواقعية على SDXL، يجيد العري عند صياغة الموجه جيدًا.", "q": "juggernaut xl go to sdxl realism checkpoint. handles nudity well with the right prompt. local model image free نموذج محلي صور مجاني واقعي"},
-      {"name": "RealVisXL V5", "best": "وجوه وبشرة واقعية جدًا على SDXL، وقاعدة مفضلة لإضافات LoRA للبالغين.", "q": "realvisxl v5 photoreal sdxl people and skin. popular base for adult loras. local model image free نموذج محلي صور مجاني واقعي"},
-      {"name": "Lustify SDXL", "best": "نموذج SDXL واقعي بُني منذ البداية لتوليد صور NSFW.", "q": "lustify sdxl realistic sdxl checkpoint made for nsfw from the start. local model image free نموذج محلي صور مجاني واقعي"},
-      {"name": "Z Image Turbo", "best": "نموذج واقعي سريع بحجم 6B، بفلترة خفيفة ويعمل على 12 GB VRAM.", "q": "z image turbo fast 6b photoreal model. light filtering, runs on 12 gb. local model image free نموذج محلي صور مجاني سريع"},
-      {"name": "Pony Realism", "best": "تعديل واقعي لـ Pony يجمع البشرة والإضاءة الحقيقية مع كل وسوم وLoRA الخاصة بـ Pony.", "q": "pony realism realistic pony finetune. real skin and light with all the pony tags and loras. local model image free نموذج محلي صور مجاني واقعي"},
-      {"name": "CyberRealistic Pony", "best": "مزيج Pony واقعي بوجوه نقية جدًا وشعبية واسعة في الصور الواقعية للبالغين.", "q": "cyberrealistic pony photoreal pony mix with clean faces. huge favourite for adult realism. local model image free نموذج محلي صور مجاني واقعي"},
-      {"name": "CyberRealistic CyberIllustrious", "best": "تعديل على Illustrious يخرج صورًا كالتصوير الحقيقي مع كامل تحكم وسوم Illustrious.", "q": "cyberrealistic cyberillustrious illustrious finetune that looks like a real photo, with illustrious tag control. local model image free نموذج محلي صور مجاني واقعي"},
-      {"name": "UnCanny Chroma", "best": "تعديل واقعي لـ Chroma يفهم الجمل الطبيعية وينتج أشخاصًا واقعيين دون رقابة.", "q": "uncanny chroma photoreal chroma finetune. natural sentences, real looking people, no filter. local model image free نموذج محلي صور مجاني واقعي"},
-      {"name": "Qwen models", "best": "نموذجا Qwen Image وQwen Image Edit بأوزان مفتوحة وفلترة خفيفة وإضافات NSFW على Civitai.", "q": "qwen models qwen image and qwen image edit. open weights, light filter, nsfw loras on civitai. local model image free نموذج محلي صور مجاني"},
-      {"name": "Flux finetunes", "best": "النسخة الأساسية من Flux محصورة بـ SFW، بينما تتوفر التعديلات وLoRA للبالغين على Civitai.", "q": "flux finetunes base flux is sfw. the adult finetunes and loras live on civitai. local model image free نموذج محلي صور مجاني"},
-      {"name": "Smooth Mix Wan 2.2", "best": "تعديل NSFW لنموذج Wan 2.2 مدمج معه LoRA التسريع، في 4 إلى 6 خطوات فقط.", "q": "smooth mix wan 2.2 wan 2.2 nsfw finetune with the speed lora baked in. 4 to 6 steps. local model video free نموذج محلي فيديو مجاني"},
-      {"name": "Wan 2.2", "best": "أفضل نموذج فيديو مفتوح المصدر مع مجتمع ضخم من إضافات NSFW LoRA على Civitai.", "q": "wan 2.2 best open video model. huge nsfw lora scene on civitai. local model video free نموذج محلي فيديو مجاني"},
-      {"name": "HunyuanVideo 1.5", "best": "نموذج فيديو مفتوح من Tencent دون فلتر مدمج وبحركة قوية وسلسة.", "q": "hunyuanvideo 1.5 tencent open video model, no built in filter, strong motion. local model video free نموذج محلي فيديو مجاني"},
-      {"name": "LTX 2.3", "best": "نموذج فيديو مفتوح سريع مع صوت متزامن، يعمل على بطاقات الرسوميات المتوسطة.", "q": "ltx 2.3 fast open video with audio. runs on mid range gpus. local model video free نموذج محلي فيديو مجاني صوت"},
-      {"name": "FramePack", "best": "يحوّل صورة واحدة إلى مقطع فيديو طويل بذاكرة 6 GB VRAM فقط.", "q": "framepack turn one image into a long clip on just 6 gb vram. local model video free نموذج محلي فيديو مجاني"},
-      {"name": "Civitai", "best": "أكبر منصة لنماذج وإضافات LoRA للبالغين؛ فعّل خيار محتوى البالغين من الإعدادات.", "q": "civitai biggest hub for adult checkpoints and loras. turn on mature content in settings. model hub image + video freemium منصة نماذج أونلاين صور فيديو مجاني جزئيا"},
-      {"name": "Civitai Generate", "best": "شغّل نماذج Civitai من المتصفح برصيد Buzz بعد تفعيل محتوى البالغين أولًا.", "q": "civitai generate run civitai models in your browser with buzz credits. turn on mature content first. web generator image + video freemium مولد ويب أونلاين صور فيديو"},
-      {"name": "TensorHub", "best": "بعد تحول Tensor.art إلى SFW، انتقلت نماذجه المخصصة للبالغين إلى هذه المنصة.", "q": "tensorhub tensor.art went sfw, so its adult models moved here. model hub image + video freemium منصة نماذج أونلاين صور فيديو"},
-      {"name": "SeaArt", "best": "مكتبة LoRA ضخمة؛ يتيح توليد محتوى البالغين في الوضع الخاص بعد التحقق من العمر.", "q": "seaart massive lora library. adult gens in private mode after age check. model hub image + video freemium منصة نماذج أونلاين صور فيديو"},
-      {"name": "Unstable Diffusion", "best": "منصة بُنيت للفن غير المقيّد منذ يومها الأول مع عمليات توليد مجانية يومية.", "q": "unstable diffusion built for unfiltered art from day one. free daily gens. web generator image freemium مولد ويب أونلاين صور"},
-      {"name": "Perchance", "best": "دون تسجيل ودون حدود؛ يدعم موجهات البالغين ويظل مجانيًا بفضل الإعلانات.", "q": "perchance no sign up, no limit. adult prompts work, ads pay for it. web generator image free مولد ويب أونلاين صور مجاني"},
-      {"name": "Venice", "best": "منصة خاصة للمحادثة والصور والفيديو دون رقابة؛ فقط أوقف Safe Mode.", "q": "venice private uncensored chat, image and video. turn off safe mode. web generator image + video freemium مولد ويب أونلاين صور فيديو"},
-      {"name": "Pollinations", "best": "واجهة برمجية ومولد صور مجاني بنماذج مفتوحة مع فلتر أمان اختياري.", "q": "pollinations free image api with open models. safe filter is optional. web generator image free مولد ويب أونلاين صور مجاني"},
-      {"name": "Mage", "best": "قائمة ضخمة من نماذج الصور والفيديو مع وضع البالغين لمستخدمي +18.", "q": "mage huge model menu for image and video. adult mode for 18+ users. web generator image + video freemium مولد ويب أونلاين صور فيديو"},
-      {"name": "Dezgo", "best": "مولد صور وفيديو مجاني عبر الويب يتضمن مفتاحًا لتفعيل المحتوى الصريح.", "q": "dezgo free online generator with an explicit content switch. web generator image + video freemium مولد ويب أونلاين صور فيديو"},
-      {"name": "AI Horde", "best": "شبكة بطاقات رسومية تطوعية دون حساب؛ يُسمح بـ NSFW على العُقد الموافقة.", "q": "ai horde volunteer gpus, no account. nsfw allowed on opted in workers. web generator image free مولد ويب أونلاين صور مجاني"},
-      {"name": "ArtBot", "best": "تطبيق ويب سهل مبني فوق AI Horde يتيح تفعيل NSFW واختيار أي نموذج.", "q": "artbot easy web app on top of ai horde. toggle nsfw, pick any model. web generator image free مولد ويب أونلاين صور مجاني"},
-      {"name": "Frosting", "best": "100 عملية توليد مجانية بأساليب أنمي وفاري وتصوير، والنتائج خاصة افتراضيًا.", "q": "frosting 100 free gens. adult anime, furry and photo styles, private by default. web generator image freemium مولد ويب أونلاين صور"},
-      {"name": "PixAI", "best": "الأفضل للأنمي؛ يسمح بالأنمي للبالغين ولا يسمح بالمحتوى الواقعي NSFW.", "q": "pixai best for anime. adult anime is allowed, realistic nsfw is not. web generator image + video freemium مولد ويب أونلاين صور فيديو أنمي"},
-      {"name": "Moescape", "best": "الموطن الجديد لـ Yodayo؛ رسوم أنمي مع وضع +18 للبالغين الموثّقين.", "q": "moescape yodayo's new home. anime art with an 18+ mode for verified adults. web generator image freemium مولد ويب أونلاين صور أنمي"},
-      {"name": "Promptchan", "best": "مولد صور وفيديو للبالغين عبر الويب مع باقة مجانية.", "q": "promptchan adult image and video maker with a free tier. web generator image + video freemium مولد ويب أونلاين صور فيديو"},
-      {"name": "PornWorks", "best": "مولد محتوى للبالغين مع إعدادات جاهزة للصور ومقاطع الفيديو القصيرة.", "q": "pornworks adult generator with presets for image and short video. web generator image + video freemium مولد ويب أونلاين صور فيديو"},
-      {"name": "Seduced", "best": "مولد احترافي مدفوع للبالغين يدعم الفيديو وتمديد المقاطع والنماذج المخصصة.", "q": "seduced pro adult generator with video, extend and custom models. web generator image + video paid مولد ويب أونلاين صور فيديو مدفوع"},
-      {"name": "NSFW Generator", "best": "أداة بسيطة لتحويل النص إلى صور للبالغين مع معرض أعمال عام.", "q": "nsfw generator simple adult prompt to image with a public gallery. web generator image freemium مولد ويب أونلاين صور"},
-      {"name": "Aitubo", "best": "منصة شاملة للصور والفيديو توفر خيارًا لتفعيل محتوى NSFW.", "q": "aitubo mixed image and video platform with an nsfw option. web generator image + video freemium مولد ويب أونلاين صور فيديو"},
-      {"name": "NSFW Wan", "best": "تشغيل تعديلات Wan 2.1 إلى 2.7 NSFW مباشرة في المتصفح لتحويل النص أو الصورة لفيديو دون تثبيت.", "q": "nsfw wan wan 2.1 to 2.7 nsfw finetunes in the browser. image or text to video, no install. web generator video freemium مولد ويب أونلاين فيديو"},
-      {"name": "BoredSexy Studio", "best": "استوديو خاص للصور والفيديو للبالغين يمنح رصيدًا مجانيًا عند التسجيل.", "q": "boredsexy studio private adult image and video studio. free credits when you sign up. web generator image + video freemium مولد ويب أونلاين صور فيديو"},
-      {"name": "ComfyUI", "best": "واجهة مبنية على العُقد تشغّل جميع نماذج الصور والفيديو المدرجة هنا.", "q": "comfyui node based ui. runs every model here, image and video. local ui image + video free واجهة محلية محلي صور فيديو مجاني"},
-      {"name": "Forge Neo", "best": "واجهة بأسلوب A1111 لكنها أسرع وتدعم Flux وChroma وWan.", "q": "forge neo a1111 style ui, faster, supports flux, chroma and wan. local ui image free واجهة محلية محلي صور مجاني"},
-      {"name": "SwarmUI", "best": "تبويبات بسيطة في الواجهة وقوة ComfyUI الكاملة في الخلفية.", "q": "swarmui simple tabs up front, comfyui power underneath. local ui image + video free واجهة محلية محلي صور فيديو مجاني"},
-      {"name": "Fooocus", "best": "اكتب الموجه وانطلق مباشرة؛ أسهل بداية لتشغيل SDXL محليًا.", "q": "fooocus type a prompt and go. easiest start for sdxl. local ui image free واجهة محلية محلي صور مجاني"},
-      {"name": "InvokeAI", "best": "لوحة تحرير احترافية متقنة للرسم الداخلي والتوسيع، ونسختها المحلية مجانية.", "q": "invokeai polished canvas for inpaint and outpaint. free local version. local ui image free واجهة محلية محلي صور مجاني"},
-      {"name": "Draw Things", "best": "تطبيق محلي لأجهزة Mac وiPhone وiPad يعمل دون إنترنت ودون رقابة.", "q": "draw things local app for mac, iphone and ipad. no filter, offline. local ui image + video free واجهة محلية محلي صور فيديو مجاني"},
-      {"name": "Locally Uncensored", "best": "مثبّت واحد للمحادثة غير المقيدة وصور Flux وفيديو Wan؛ مفتوح المصدر أو أونلاين دون GPU.", "q": "locally uncensored one installer for uncensored chat, flux images and wan video. open source, or online with no gpu. local ui image + video free واجهة محلية محلي صور فيديو مجاني"},
-      {"name": "AnimateDiff Evolved", "best": "عُقد ComfyUI تحرّك أي نموذج SD 1.5 أو SDXL لتحويل نماذج NSFW إلى رسوم متحركة.", "q": "animatediff evolved comfyui nodes that animate any sd 1.5 or sdxl checkpoint, so your nsfw models move. local ui video free واجهة محلية محلي فيديو مجاني"},
-      {"name": "Stability Matrix", "best": "مثبّت ومدير بنقرة واحدة لجميع الواجهات والنماذج المذكورة أعلاه.", "q": "stability matrix one click installer for all the uis and models above. local ui image + video free واجهة محلية محلي صور فيديو مجاني"},
-      {"name": "Pinokio", "best": "مشغّل بنقرة واحدة لتطبيقات الذكاء الاصطناعي المحلية بما فيها أدوات الفيديو.", "q": "pinokio one click launcher for local ai apps, including video. local ui image + video free واجهة محلية محلي صور فيديو مجاني"},
-      {"name": "GLM 5.3 Uncensored", "best": "نموذج GLM 5.3 بحجم 146B منزوع الرفض؛ نسخة EXL3 3.0bpw لمحمّل ExLlamaV3 وتحتاج نحو 64 GB VRAM.", "q": "glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free نموذج لغوي مفتوح نص محلي مجاني"}
+      {
+        "name": "Pony V7",
+        "best": "أحدث قاعدة من Pony للأنمي والفاري والواقعية، مدرّبة دون فلتر عري.",
+        "q": "pony v7 newest pony base. anime, furry and realistic, trained without a nudity filter. local model image free نموذج محلي صور مجاني أنمي واقعي"
+      },
+      {
+        "name": "Pony Diffusion V6 XL",
+        "best": "نموذج SDXL الكلاسيكي الذي يقف خلف آلاف إضافات LoRA للبالغين.",
+        "q": "pony diffusion v6 xl the classic sdxl checkpoint behind thousands of adult loras. local model image free نموذج محلي صور مجاني"
+      },
+      {
+        "name": "Illustrious XL",
+        "best": "أقوى قاعدة أنمي SDXL بمخزون وسوم ضخم ودعم فوري لوسوم البالغين.",
+        "q": "illustrious xl top anime sdxl base. huge tag knowledge, adult tags work out of the box. local model image free نموذج محلي صور مجاني أنمي"
+      },
+      {
+        "name": "NoobAI XL",
+        "best": "تعديل لـ Illustrious على مجموعة بيانات أكبر لرسوم أنمي حادة وتحكم كامل بالوسوم.",
+        "q": "noobai xl illustrious finetune on a bigger dataset. sharp anime with full tag control. local model image free نموذج محلي صور مجاني أنمي"
+      },
+      {
+        "name": "WAI Illustrious SDXL",
+        "best": "من أكثر مزيج Illustrious تحميلاً؛ أنمي نقي دون أي قيود.",
+        "q": "wai illustrious sdxl one of the most downloaded illustrious mixes. clean anime, no filter. local model image free نموذج محلي صور مجاني أنمي"
+      },
+      {
+        "name": "Chroma1 HD",
+        "best": "نموذج مفتوح مبني على Flux مدرّب دون رقابة وبترخيص Apache 2.0.",
+        "q": "chroma1 hd open flux based model trained uncensored. apache 2.0 license. local model image free نموذج محلي صور مجاني مفتوح"
+      },
+      {
+        "name": "Juggernaut XL",
+        "best": "النموذج الأشهر للواقعية على SDXL، يجيد العري عند صياغة الموجه جيدًا.",
+        "q": "juggernaut xl go to sdxl realism checkpoint. handles nudity well with the right prompt. local model image free نموذج محلي صور مجاني واقعي"
+      },
+      {
+        "name": "RealVisXL V5",
+        "best": "وجوه وبشرة واقعية جدًا على SDXL، وقاعدة مفضلة لإضافات LoRA للبالغين.",
+        "q": "realvisxl v5 photoreal sdxl people and skin. popular base for adult loras. local model image free نموذج محلي صور مجاني واقعي"
+      },
+      {
+        "name": "Lustify SDXL",
+        "best": "نموذج SDXL واقعي بُني منذ البداية لتوليد صور NSFW.",
+        "q": "lustify sdxl realistic sdxl checkpoint made for nsfw from the start. local model image free نموذج محلي صور مجاني واقعي"
+      },
+      {
+        "name": "Z Image Turbo",
+        "best": "نموذج واقعي سريع بحجم 6B، بفلترة خفيفة ويعمل على 12 GB VRAM.",
+        "q": "z image turbo fast 6b photoreal model. light filtering, runs on 12 gb. local model image free نموذج محلي صور مجاني سريع"
+      },
+      {
+        "name": "Pony Realism",
+        "best": "تعديل واقعي لـ Pony يجمع البشرة والإضاءة الحقيقية مع كل وسوم وLoRA الخاصة بـ Pony.",
+        "q": "pony realism realistic pony finetune. real skin and light with all the pony tags and loras. local model image free نموذج محلي صور مجاني واقعي"
+      },
+      {
+        "name": "CyberRealistic Pony",
+        "best": "مزيج Pony واقعي بوجوه نقية جدًا وشعبية واسعة في الصور الواقعية للبالغين.",
+        "q": "cyberrealistic pony photoreal pony mix with clean faces. huge favourite for adult realism. local model image free نموذج محلي صور مجاني واقعي"
+      },
+      {
+        "name": "CyberRealistic CyberIllustrious",
+        "best": "تعديل على Illustrious يخرج صورًا كالتصوير الحقيقي مع كامل تحكم وسوم Illustrious.",
+        "q": "cyberrealistic cyberillustrious illustrious finetune that looks like a real photo, with illustrious tag control. local model image free نموذج محلي صور مجاني واقعي"
+      },
+      {
+        "name": "UnCanny Chroma",
+        "best": "تعديل واقعي لـ Chroma يفهم الجمل الطبيعية وينتج أشخاصًا واقعيين دون رقابة.",
+        "q": "uncanny chroma photoreal chroma finetune. natural sentences, real looking people, no filter. local model image free نموذج محلي صور مجاني واقعي"
+      },
+      {
+        "name": "Qwen models",
+        "best": "نموذجا Qwen Image وQwen Image Edit بأوزان مفتوحة وفلترة خفيفة وإضافات NSFW على Civitai.",
+        "q": "qwen models qwen image and qwen image edit. open weights, light filter, nsfw loras on civitai. local model image free نموذج محلي صور مجاني"
+      },
+      {
+        "name": "Flux finetunes",
+        "best": "النسخة الأساسية من Flux محصورة بـ SFW، بينما تتوفر التعديلات وLoRA للبالغين على Civitai.",
+        "q": "flux finetunes base flux is sfw. the adult finetunes and loras live on civitai. local model image free نموذج محلي صور مجاني"
+      },
+      {
+        "name": "Smooth Mix Wan 2.2",
+        "best": "تعديل NSFW لنموذج Wan 2.2 مدمج معه LoRA التسريع، في 4 إلى 6 خطوات فقط.",
+        "q": "smooth mix wan 2.2 wan 2.2 nsfw finetune with the speed lora baked in. 4 to 6 steps. local model video free نموذج محلي فيديو مجاني"
+      },
+      {
+        "name": "Wan 2.2",
+        "best": "أفضل نموذج فيديو مفتوح المصدر مع مجتمع ضخم من إضافات NSFW LoRA على Civitai.",
+        "q": "wan 2.2 best open video model. huge nsfw lora scene on civitai. local model video free نموذج محلي فيديو مجاني"
+      },
+      {
+        "name": "HunyuanVideo 1.5",
+        "best": "نموذج فيديو مفتوح من Tencent دون فلتر مدمج وبحركة قوية وسلسة.",
+        "q": "hunyuanvideo 1.5 tencent open video model, no built in filter, strong motion. local model video free نموذج محلي فيديو مجاني"
+      },
+      {
+        "name": "LTX 2.3",
+        "best": "نموذج فيديو مفتوح سريع مع صوت متزامن، يعمل على بطاقات الرسوميات المتوسطة.",
+        "q": "ltx 2.3 fast open video with audio. runs on mid range gpus. local model video free نموذج محلي فيديو مجاني صوت"
+      },
+      {
+        "name": "FramePack",
+        "best": "يحوّل صورة واحدة إلى مقطع فيديو طويل بذاكرة 6 GB VRAM فقط.",
+        "q": "framepack turn one image into a long clip on just 6 gb vram. local model video free نموذج محلي فيديو مجاني"
+      },
+      {
+        "name": "Civitai",
+        "best": "أكبر منصة لنماذج وإضافات LoRA للبالغين؛ فعّل خيار محتوى البالغين من الإعدادات.",
+        "q": "civitai biggest hub for adult checkpoints and loras. turn on mature content in settings. model hub image + video freemium منصة نماذج أونلاين صور فيديو مجاني جزئيا"
+      },
+      {
+        "name": "Civitai Generate",
+        "best": "شغّل نماذج Civitai من المتصفح برصيد Buzz بعد تفعيل محتوى البالغين أولًا.",
+        "q": "civitai generate run civitai models in your browser with buzz credits. turn on mature content first. web generator image + video freemium مولد ويب أونلاين صور فيديو"
+      },
+      {
+        "name": "TensorHub",
+        "best": "بعد تحول Tensor.art إلى SFW، انتقلت نماذجه المخصصة للبالغين إلى هذه المنصة.",
+        "q": "tensorhub tensor.art went sfw, so its adult models moved here. model hub image + video freemium منصة نماذج أونلاين صور فيديو"
+      },
+      {
+        "name": "SeaArt",
+        "best": "مكتبة LoRA ضخمة؛ يتيح توليد محتوى البالغين في الوضع الخاص بعد التحقق من العمر.",
+        "q": "seaart massive lora library. adult gens in private mode after age check. model hub image + video freemium منصة نماذج أونلاين صور فيديو"
+      },
+      {
+        "name": "Unstable Diffusion",
+        "best": "منصة بُنيت للفن غير المقيّد منذ يومها الأول مع عمليات توليد مجانية يومية.",
+        "q": "unstable diffusion built for unfiltered art from day one. free daily gens. web generator image freemium مولد ويب أونلاين صور"
+      },
+      {
+        "name": "Perchance",
+        "best": "دون تسجيل ودون حدود؛ يدعم موجهات البالغين ويظل مجانيًا بفضل الإعلانات.",
+        "q": "perchance no sign up, no limit. adult prompts work, ads pay for it. web generator image free مولد ويب أونلاين صور مجاني"
+      },
+      {
+        "name": "Venice",
+        "best": "منصة خاصة للمحادثة والصور والفيديو دون رقابة؛ فقط أوقف Safe Mode.",
+        "q": "venice private uncensored chat, image and video. turn off safe mode. web generator image + video freemium مولد ويب أونلاين صور فيديو"
+      },
+      {
+        "name": "Pollinations",
+        "best": "واجهة برمجية ومولد صور مجاني بنماذج مفتوحة مع فلتر أمان اختياري.",
+        "q": "pollinations free image api with open models. safe filter is optional. web generator image free مولد ويب أونلاين صور مجاني"
+      },
+      {
+        "name": "Mage",
+        "best": "قائمة ضخمة من نماذج الصور والفيديو مع وضع البالغين لمستخدمي +18.",
+        "q": "mage huge model menu for image and video. adult mode for 18+ users. web generator image + video freemium مولد ويب أونلاين صور فيديو"
+      },
+      {
+        "name": "Dezgo",
+        "best": "مولد صور وفيديو مجاني عبر الويب يتضمن مفتاحًا لتفعيل المحتوى الصريح.",
+        "q": "dezgo free online generator with an explicit content switch. web generator image + video freemium مولد ويب أونلاين صور فيديو"
+      },
+      {
+        "name": "AI Horde",
+        "best": "شبكة بطاقات رسومية تطوعية دون حساب؛ يُسمح بـ NSFW على العُقد الموافقة.",
+        "q": "ai horde volunteer gpus, no account. nsfw allowed on opted in workers. web generator image free مولد ويب أونلاين صور مجاني"
+      },
+      {
+        "name": "ArtBot",
+        "best": "تطبيق ويب سهل مبني فوق AI Horde يتيح تفعيل NSFW واختيار أي نموذج.",
+        "q": "artbot easy web app on top of ai horde. toggle nsfw, pick any model. web generator image free مولد ويب أونلاين صور مجاني"
+      },
+      {
+        "name": "Frosting",
+        "best": "100 عملية توليد مجانية بأساليب أنمي وفاري وتصوير، والنتائج خاصة افتراضيًا.",
+        "q": "frosting 100 free gens. adult anime, furry and photo styles, private by default. web generator image freemium مولد ويب أونلاين صور"
+      },
+      {
+        "name": "PixAI",
+        "best": "الأفضل للأنمي؛ يسمح بالأنمي للبالغين ولا يسمح بالمحتوى الواقعي NSFW.",
+        "q": "pixai best for anime. adult anime is allowed, realistic nsfw is not. web generator image + video freemium مولد ويب أونلاين صور فيديو أنمي"
+      },
+      {
+        "name": "Moescape",
+        "best": "الموطن الجديد لـ Yodayo؛ رسوم أنمي مع وضع +18 للبالغين الموثّقين.",
+        "q": "moescape yodayo's new home. anime art with an 18+ mode for verified adults. web generator image freemium مولد ويب أونلاين صور أنمي"
+      },
+      {
+        "name": "Promptchan",
+        "best": "مولد صور وفيديو للبالغين عبر الويب مع باقة مجانية.",
+        "q": "promptchan adult image and video maker with a free tier. web generator image + video freemium مولد ويب أونلاين صور فيديو"
+      },
+      {
+        "name": "PornWorks",
+        "best": "مولد محتوى للبالغين مع إعدادات جاهزة للصور ومقاطع الفيديو القصيرة.",
+        "q": "pornworks adult generator with presets for image and short video. web generator image + video freemium مولد ويب أونلاين صور فيديو"
+      },
+      {
+        "name": "Seduced",
+        "best": "مولد احترافي مدفوع للبالغين يدعم الفيديو وتمديد المقاطع والنماذج المخصصة.",
+        "q": "seduced pro adult generator with video, extend and custom models. web generator image + video paid مولد ويب أونلاين صور فيديو مدفوع"
+      },
+      {
+        "name": "NSFW Generator",
+        "best": "أداة بسيطة لتحويل النص إلى صور للبالغين مع معرض أعمال عام.",
+        "q": "nsfw generator simple adult prompt to image with a public gallery. web generator image freemium مولد ويب أونلاين صور"
+      },
+      {
+        "name": "Aitubo",
+        "best": "منصة شاملة للصور والفيديو توفر خيارًا لتفعيل محتوى NSFW.",
+        "q": "aitubo mixed image and video platform with an nsfw option. web generator image + video freemium مولد ويب أونلاين صور فيديو"
+      },
+      {
+        "name": "NSFW Wan",
+        "best": "تشغيل تعديلات Wan 2.1 إلى 2.7 NSFW مباشرة في المتصفح لتحويل النص أو الصورة لفيديو دون تثبيت.",
+        "q": "nsfw wan wan 2.1 to 2.7 nsfw finetunes in the browser. image or text to video, no install. web generator video freemium مولد ويب أونلاين فيديو"
+      },
+      {
+        "name": "BoredSexy Studio",
+        "best": "استوديو خاص للصور والفيديو للبالغين يمنح رصيدًا مجانيًا عند التسجيل.",
+        "q": "boredsexy studio private adult image and video studio. free credits when you sign up. web generator image + video freemium مولد ويب أونلاين صور فيديو"
+      },
+      {
+        "name": "ComfyUI",
+        "best": "واجهة مبنية على العُقد تشغّل جميع نماذج الصور والفيديو المدرجة هنا.",
+        "q": "comfyui node based ui. runs every model here, image and video. local ui image + video free واجهة محلية محلي صور فيديو مجاني"
+      },
+      {
+        "name": "Forge Neo",
+        "best": "واجهة بأسلوب A1111 لكنها أسرع وتدعم Flux وChroma وWan.",
+        "q": "forge neo a1111 style ui, faster, supports flux, chroma and wan. local ui image free واجهة محلية محلي صور مجاني"
+      },
+      {
+        "name": "SwarmUI",
+        "best": "تبويبات بسيطة في الواجهة وقوة ComfyUI الكاملة في الخلفية.",
+        "q": "swarmui simple tabs up front, comfyui power underneath. local ui image + video free واجهة محلية محلي صور فيديو مجاني"
+      },
+      {
+        "name": "Fooocus",
+        "best": "اكتب الموجه وانطلق مباشرة؛ أسهل بداية لتشغيل SDXL محليًا.",
+        "q": "fooocus type a prompt and go. easiest start for sdxl. local ui image free واجهة محلية محلي صور مجاني"
+      },
+      {
+        "name": "InvokeAI",
+        "best": "لوحة تحرير احترافية متقنة للرسم الداخلي والتوسيع، ونسختها المحلية مجانية.",
+        "q": "invokeai polished canvas for inpaint and outpaint. free local version. local ui image free واجهة محلية محلي صور مجاني"
+      },
+      {
+        "name": "Draw Things",
+        "best": "تطبيق محلي لأجهزة Mac وiPhone وiPad يعمل دون إنترنت ودون رقابة.",
+        "q": "draw things local app for mac, iphone and ipad. no filter, offline. local ui image + video free واجهة محلية محلي صور فيديو مجاني"
+      },
+      {
+        "name": "Locally Uncensored",
+        "best": "مثبّت واحد للمحادثة غير المقيدة وصور Flux وفيديو Wan؛ مفتوح المصدر أو أونلاين دون GPU.",
+        "q": "locally uncensored one installer for uncensored chat, flux images and wan video. open source, or online with no gpu. local ui image + video free واجهة محلية محلي صور فيديو مجاني"
+      },
+      {
+        "name": "AnimateDiff Evolved",
+        "best": "عُقد ComfyUI تحرّك أي نموذج SD 1.5 أو SDXL لتحويل نماذج NSFW إلى رسوم متحركة.",
+        "q": "animatediff evolved comfyui nodes that animate any sd 1.5 or sdxl checkpoint, so your nsfw models move. local ui video free واجهة محلية محلي فيديو مجاني"
+      },
+      {
+        "name": "Stability Matrix",
+        "best": "مثبّت ومدير بنقرة واحدة لجميع الواجهات والنماذج المذكورة أعلاه.",
+        "q": "stability matrix one click installer for all the uis and models above. local ui image + video free واجهة محلية محلي صور فيديو مجاني"
+      },
+      {
+        "name": "Pinokio",
+        "best": "مشغّل بنقرة واحدة لتطبيقات الذكاء الاصطناعي المحلية بما فيها أدوات الفيديو.",
+        "q": "pinokio one click launcher for local ai apps, including video. local ui image + video free واجهة محلية محلي صور فيديو مجاني"
+      },
+      {
+        "name": "GLM 5.3 Uncensored",
+        "best": "نموذج GLM 5.3 بحجم 146B منزوع الرفض؛ نسخة EXL3 3.0bpw لمحمّل ExLlamaV3 وتحتاج نحو 64 GB VRAM.",
+        "q": "glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free نموذج لغوي مفتوح نص محلي مجاني"
+      }
     ]
   },
   "law": {
@@ -376,9 +862,16 @@
   },
   "footer": {
     "more": "المزيد من الأدلة المجانية (سلسلة المؤلف الأصلي)",
-    "links": ["ذكاء صور غير مقيد","ذكاء غير مقيد على حاسوبك","أرصدة ذكاء اصطناعي مجانية","دليل الروبوتات","@alannnfx على X"],
+    "links": [
+      "ذكاء صور غير مقيد",
+      "ذكاء غير مقيد على حاسوبك",
+      "أرصدة ذكاء اصطناعي مجانية",
+      "دليل الروبوتات",
+      "@alannnfx على X"
+    ],
     "credit": "نسخة مفتوحة المصدر متعددة اللغات من <a href=\"https://uncensored-nsfw-ai.pages.dev/\" target=\"_blank\" rel=\"noopener\">uncensored-nsfw-ai.pages.dev</a>، مستضافة على <a href=\"https://github.com/paipiange/uncensored-nsfw-ai-zh\" target=\"_blank\" rel=\"noopener\">GitHub (paipiange/uncensored-nsfw-ai-zh)</a>.",
     "disclaimer": "الصور عبارة عن عينات رسمية أو صور OG أو لقطات شاشة من كل مشروع. لا توجد أي صلة تجارية بأي أداة مدرجة.",
-    "heroCredit": "صورة الواجهة: فينوس دي ميلو، متحف اللوفر (صورة ملكية عامة). خلفية الأمواج: Christian Ferrer، ترخيص CC BY-SA 4.0، ويكيميديا كومنز."
+    "heroCredit": "صورة الواجهة: فينوس دي ميلو، متحف اللوفر (صورة ملكية عامة). خلفية الأمواج: Christian Ferrer، ترخيص CC BY-SA 4.0، ويكيميديا كومنز.",
+    "githubSource": "المصدر على GitHub"
   }
 }

@@ -147,8 +147,13 @@
     if (btnAll) btnAll.textContent = d.hero.btnAll;
     var btnFree = document.querySelector('.hero .p-o');
     if (btnFree) btnFree.textContent = d.hero.btnFree;
-    var note = document.querySelector('.hero .note');
-    if (note) note.innerHTML = '<span class="chipdot"></span>' + esc(d.hero.note);
+    var noteTxt = document.querySelector('.hero .note .note-txt');
+    if (noteTxt) {
+      noteTxt.textContent = d.hero.note;
+    } else {
+      var note = document.querySelector('.hero .note');
+      if (note) note.innerHTML = '<span class="chipdot"></span>' + esc(d.hero.note);
+    }
 
     // Built
     var builtP = document.querySelector('.built p');
@@ -276,7 +281,9 @@
     if (law) law.innerHTML = '<b>' + esc(d.law.lead) + '</b> ' + d.law.body;
     var fTitle = document.querySelector('footer > div');
     if (fTitle) fTitle.textContent = d.footer.more;
-    var fLinks = document.querySelectorAll('footer .fl a');
+    var ghSrc = document.querySelector('footer .fl a.gh-src span');
+    if (ghSrc && d.footer.githubSource) ghSrc.textContent = d.footer.githubSource;
+    var fLinks = document.querySelectorAll('footer .fl a:not(.gh-src)');
     d.footer.links.forEach(function (txt, idx) {
       if (fLinks[idx]) fLinks[idx].textContent = txt;
     });

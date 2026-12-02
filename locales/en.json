@@ -871,6 +871,7 @@
     ],
     "credit": "Open-source multilingual mirror of <a href=\"https://uncensored-nsfw-ai.pages.dev/\" target=\"_blank\" rel=\"noopener\">uncensored-nsfw-ai.pages.dev</a>, hosted on <a href=\"https://github.com/paipiange/uncensored-nsfw-ai-zh\" target=\"_blank\" rel=\"noopener\">GitHub (paipiange/uncensored-nsfw-ai-zh)</a>.",
     "disclaimer": "Images are official samples, og images or app screenshots from each project. Not affiliated with any tool listed.",
-    "heroCredit": "Hero: Venus de Milo, Louvre, public domain photo. Waves: Christian Ferrer, CC BY-SA 4.0, Wikimedia Commons."
+    "heroCredit": "Hero: Venus de Milo, Louvre, public domain photo. Waves: Christian Ferrer, CC BY-SA 4.0, Wikimedia Commons.",
+    "githubSource": "GitHub source"
   }
 }

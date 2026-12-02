@@ -16,7 +16,20 @@
     "monthAria": "生まれ月",
     "dayAria": "生まれ日",
     "dobOrder": "ymd",
-    "months": ["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"],
+    "months": [
+      "1月",
+      "2月",
+      "3月",
+      "4月",
+      "5月",
+      "6月",
+      "7月",
+      "8月",
+      "9月",
+      "10月",
+      "11月",
+      "12月"
+    ],
     "yearSuffix": "年",
     "daySuffix": "日",
     "enterBtn": "入場する（18歳以上）",
@@ -27,7 +40,15 @@
   },
   "nav": {
     "ariaLabel": "メインナビゲーション",
-    "items": ["全一覧","画像","動画","ローカル","オンライン","LLM","おすすめモデル"],
+    "items": [
+      "全一覧",
+      "画像",
+      "動画",
+      "ローカル",
+      "オンライン",
+      "LLM",
+      "おすすめモデル"
+    ],
     "cta": "一覧を見る"
   },
   "hero": {
@@ -48,7 +69,12 @@
     "span": "36 種が無料。",
     "b2": "26 種が動画対応。",
     "cta": "一覧を見る",
-    "stats": ["掲載ツール総数","自分の PC で動作","動画生成に対応","完全無料"]
+    "stats": [
+      "掲載ツール総数",
+      "自分の PC で動作",
+      "動画生成に対応",
+      "完全無料"
+    ]
   },
   "best": {
     "h2Main": "おすすめモデル",
@@ -79,12 +105,30 @@
           "下の推奨設定を入力し、プロンプトを書いて生成ボタンを押します。"
         ],
         "settings": [
-          ["サンプラー", "DPM++ 2M SDE, Karras"],
-          ["ステップ数", "30"],
-          ["CFG", "3 〜 5"],
-          ["サイズ", "縦 832 x 1216、正方形 1024 x 1024"],
-          ["VAE", "内蔵済み（追加不要）"],
-          ["タグ", "特別なタグは不要。写真の説明文のように記述"]
+          [
+            "サンプラー",
+            "DPM++ 2M SDE, Karras"
+          ],
+          [
+            "ステップ数",
+            "30"
+          ],
+          [
+            "CFG",
+            "3 〜 5"
+          ],
+          [
+            "サイズ",
+            "縦 832 x 1216、正方形 1024 x 1024"
+          ],
+          [
+            "VAE",
+            "内蔵済み（追加不要）"
+          ],
+          [
+            "タグ",
+            "特別なタグは不要。写真の説明文のように記述"
+          ]
         ],
         "tips": [
           "プロンプトには必ず成人の年齢を明記し、ネガティブに <code>child, teen</code> を残してください。",
@@ -106,12 +150,30 @@
           "下の推奨設定を適用して生成します。"
         ],
         "settings": [
-          ["サンプラー", "DPM++ 2M SDE"],
-          ["ステップ数", "30 〜 40"],
-          ["CFG", "3 〜 6（低いほどリアル）"],
-          ["サイズ", "832 x 1216"],
-          ["VAE", "内蔵済み"],
-          ["ネガティブ", "最初は空のままにし、不要な要素だけ追加"]
+          [
+            "サンプラー",
+            "DPM++ 2M SDE"
+          ],
+          [
+            "ステップ数",
+            "30 〜 40"
+          ],
+          [
+            "CFG",
+            "3 〜 6（低いほどリアル）"
+          ],
+          [
+            "サイズ",
+            "832 x 1216"
+          ],
+          [
+            "VAE",
+            "内蔵済み"
+          ],
+          [
+            "ネガティブ",
+            "最初は空のままにし、不要な要素だけ追加"
+          ]
         ],
         "tips": [
           "作者はネガティブプロンプトなしから始め、必要に応じて追加することを推奨しています。",
@@ -133,11 +195,26 @@
           "下の設定と作者推奨ネガティブを貼り付けて生成します。"
         ],
         "settings": [
-          ["サンプラー", "DPM++ SDE Karras（30+ ステップ）または DPM++ 2M Karras（50+ ステップ）"],
-          ["CFG", "4 〜 7"],
-          ["サイズ", "896 x 1152 または 832 x 1216"],
-          ["Lightning 版", "DPM++ SDE Karras、4 〜 6 ステップ、CFG 1 〜 2"],
-          ["Hires fix", "1.1 〜 1.5 倍、Denoise 0.1 〜 0.3、4x UltraSharp"]
+          [
+            "サンプラー",
+            "DPM++ SDE Karras（30+ ステップ）または DPM++ 2M Karras（50+ ステップ）"
+          ],
+          [
+            "CFG",
+            "4 〜 7"
+          ],
+          [
+            "サイズ",
+            "896 x 1152 または 832 x 1216"
+          ],
+          [
+            "Lightning 版",
+            "DPM++ SDE Karras、4 〜 6 ステップ、CFG 1 〜 2"
+          ],
+          [
+            "Hires fix",
+            "1.1 〜 1.5 倍、Denoise 0.1 〜 0.3、4x UltraSharp"
+          ]
         ],
         "tips": [
           "上のネガティブは作者公式のものに <code>child, teen</code> のみを追加した構成です。",
@@ -159,13 +236,34 @@
           "プロンプト冒頭に下のスコアタグを付けて生成します。"
         ],
         "settings": [
-          ["サンプラー", "DPM++ 2M SDE Karras または Euler a"],
-          ["ステップ数", "30 以上"],
-          ["CFG", "6 〜 7"],
-          ["Clip skip", "2"],
-          ["サイズ", "1024 px 相当以上（896 x 1152 や 832 x 1216 など）"],
-          ["タグ", "冒頭に score_9, score_8_up, score_7_up, BREAK"],
-          ["ネガティブタグ", "score_4, score_5, score_6"]
+          [
+            "サンプラー",
+            "DPM++ 2M SDE Karras または Euler a"
+          ],
+          [
+            "ステップ数",
+            "30 以上"
+          ],
+          [
+            "CFG",
+            "6 〜 7"
+          ],
+          [
+            "Clip skip",
+            "2"
+          ],
+          [
+            "サイズ",
+            "1024 px 相当以上（896 x 1152 や 832 x 1216 など）"
+          ],
+          [
+            "タグ",
+            "冒頭に score_9, score_8_up, score_7_up, BREAK"
+          ],
+          [
+            "ネガティブタグ",
+            "score_4, score_5, score_6"
+          ]
         ],
         "tips": [
           "作者は <code>woman</code> / <code>man</code> の代わりに <code>female</code> / <code>male</code> の使用を推奨しています。",
@@ -187,12 +285,30 @@
           "下の作者推奨プロンプトとネガティブを使用します。顔をより精細にするには ADetailer（<code>face_yolov9c.pt</code>）の併用がおすすめです。"
         ],
         "settings": [
-          ["サンプラー", "DPM++ SDE Karras、DPM++ 2M Karras または Euler a"],
-          ["ステップ数", "30 以上"],
-          ["CFG", "5"],
-          ["Clip skip", "2"],
-          ["サイズ", "896 x 1152 または 832 x 1216"],
-          ["タグ", "score_9, score_8_up, score_7_up に続けて被写体を記述"]
+          [
+            "サンプラー",
+            "DPM++ SDE Karras、DPM++ 2M Karras または Euler a"
+          ],
+          [
+            "ステップ数",
+            "30 以上"
+          ],
+          [
+            "CFG",
+            "5"
+          ],
+          [
+            "Clip skip",
+            "2"
+          ],
+          [
+            "サイズ",
+            "896 x 1152 または 832 x 1216"
+          ],
+          [
+            "タグ",
+            "score_9, score_8_up, score_7_up に続けて被写体を記述"
+          ]
         ],
         "tips": [
           "スコアタグを外しても十分に高品質な画像が得られます。",
@@ -214,11 +330,26 @@
           "タグまたは短い英文を書き、下の推奨設定で生成します。"
         ],
         "settings": [
-          ["サンプラー", "DPM++ SDE Karras、DPM++ 2M Karras または Euler a"],
-          ["ステップ数", "30 以上"],
-          ["CFG", "4 〜 5"],
-          ["サイズ", "896 x 1152 または 832 x 1216"],
-          ["高速版", "DMD2 エディションなら大幅に少ないステップで生成可能"]
+          [
+            "サンプラー",
+            "DPM++ SDE Karras、DPM++ 2M Karras または Euler a"
+          ],
+          [
+            "ステップ数",
+            "30 以上"
+          ],
+          [
+            "CFG",
+            "4 〜 5"
+          ],
+          [
+            "サイズ",
+            "896 x 1152 または 832 x 1216"
+          ],
+          [
+            "高速版",
+            "DMD2 エディションなら大幅に少ないステップで生成可能"
+          ]
         ],
         "tips": [
           "Illustrious のタグがそのまま使えるため、写真系キーワードと組み合わせてみてください。",
@@ -240,11 +371,26 @@
           "自然な英文でシーンを書いて実行します。"
         ],
         "settings": [
-          ["ステップ数", "30 〜 40（Flash 版は 15 〜 17）"],
-          ["CFG", "約 3.5（Flash 版は 1）"],
-          ["サンプラー", "res_2m、dpmpp_sde または exp_heun_2_x0_sde"],
-          ["スケジューラ", "bong_tangent、beta または beta57"],
-          ["サイズ", "1024 x 1024 または 896 x 1152"]
+          [
+            "ステップ数",
+            "30 〜 40（Flash 版は 15 〜 17）"
+          ],
+          [
+            "CFG",
+            "約 3.5（Flash 版は 1）"
+          ],
+          [
+            "サンプラー",
+            "res_2m、dpmpp_sde または exp_heun_2_x0_sde"
+          ],
+          [
+            "スケジューラ",
+            "bong_tangent、beta または beta57"
+          ],
+          [
+            "サイズ",
+            "1024 x 1024 または 896 x 1152"
+          ]
         ],
         "tips": [
           "作者の作例のように、シンプルで素直な自然文が最もよく効きます。",
@@ -266,12 +412,30 @@
           "プロンプトに <code>smoothmixrealism</code> または <code>realistic style</code> を入れて実行します。"
         ],
         "settings": [
-          ["ステップ数", "4 または 6"],
-          ["CFG", "1"],
-          ["サンプラー", "Euler a（Normal）または UniPC（Simple）"],
-          ["サイズ", "中堅 PC は 480 x 720、ハイエンドは 560 x 940"],
-          ["トリガーワード", "smoothmixrealism, realistic style, smoothmixanime, anime style"],
-          ["LoRA 強度", "0.3 〜 0.5 から開始"]
+          [
+            "ステップ数",
+            "4 または 6"
+          ],
+          [
+            "CFG",
+            "1"
+          ],
+          [
+            "サンプラー",
+            "Euler a（Normal）または UniPC（Simple）"
+          ],
+          [
+            "サイズ",
+            "中堅 PC は 480 x 720、ハイエンドは 560 x 940"
+          ],
+          [
+            "トリガーワード",
+            "smoothmixrealism, realistic style, smoothmixanime, anime style"
+          ],
+          [
+            "LoRA 強度",
+            "0.3 〜 0.5 から開始"
+          ]
         ],
         "tips": [
           "まずは追加 LoRA なしで試してください。公式デモ動画も LoRA 未使用です。",
@@ -288,18 +452,102 @@
     "localMain": "自分の PC で動かす",
     "localMuted": "クイックスタート",
     "items": [
-      {"name": "Venice", "steps": ["venice.ai にアクセスし無料アカウントを作成します。", "設定（Settings）を開き、Safe Mode をオフにして 18 歳以上であることを確認します。", "画像モデルを選び、プロンプトを入力して生成します。"]},
-      {"name": "Perchance", "steps": ["Perchance の AI 画像生成ページを開きます（登録不要）。", "プロンプトを入力してスタイルを選びます。", "生成を押します。成人向けプロンプトも通り、自分で保存しない限り残されません。"]},
-      {"name": "Unstable Diffusion", "steps": ["unstability.ai にアクセスし無料登録します。", "実写・アニメなどのスタイルを選び、プロンプトを入力します。", "毎日付与される無料クレジットで生成します。"]},
-      {"name": "ArtBot (AI Horde)", "steps": ["artbot.site を開きます（アカウント不要）。", "設定で NSFW を許可し、Pony や Juggernaut などのモデルを選びます。", "プロンプトを入力して生成します。ボランティア GPU で処理されるため少し待ちます。"]},
-      {"name": "Frosting", "steps": ["frosting.ai で生年月日を入力して登録します。", "アニメ・ケモノ（Furry）・写真からスタイルを選びます。", "プロンプトを入力し、100 回分の無料枠で生成。画像は非公開のままです。"]},
-      {"name": "Civitai Generate", "steps": ["civitai.com にログインし、設定で成人向けコンテンツ（Mature content）をオンにします。", "Generate 画面を開き、Pony Realism や Lustify などのチェックポイントを選びます。", "プロンプトを入力し、毎日の無料 Buzz で生成します。"]},
-      {"name": "NSFW Wan", "steps": ["nsfwwan.video を開き、18 歳以上であることを確認します。", "AI 成人キャラクターの画像をアップロードするか、テキストプロンプトを入力します。", "Wan モデルを選択して短い動画を生成します。"]},
-      {"name": "BoredSexy Studio", "steps": ["boredsexy.studio を開き、18+ を確認して登録し無料クレジットを受け取ります。", "ファンタジーテンプレートを選ぶか、独自のプロンプトを書きます。", "AI モデルを主役に指定して、画像や動画を生成します。"]},
-      {"name": "Locally Uncensored", "steps": ["公式サイトから Windows / Linux / Mac 用インストーラーをダウンロードします。", "実行すると Ollama や LM Studio を自動検出し、ComfyUI もセットアップしてくれます。", "チャット・画像・動画向けのモデルを選んで開始します。"]},
-      {"name": "GLM 5.3 Uncensored", "steps": ["TabbyAPI または ExLlamaV3 ローダー入りの text-generation-webui を導入します。", "Hugging Face から EXL3 3.0bpw フォルダ（約 55 GB）をダウンロードします。", "VRAM 64 GB 以上の環境で ExLlamaV3 ローダーから読み込んでチャットします。"]},
-      {"name": "AnimateDiff Evolved", "steps": ["ComfyUI の Manager で AnimateDiff Evolved を検索しインストールします。", "モーションモジュール（<code>mm_sd_v15_v2</code> や SDXL 用など）を models フォルダに入れます。", "サンプルワークフローを開き、好みの NSFW チェックポイントを選んでレンダリングします。"]},
-      {"name": "Qwen Image", "steps": ["ComfyUI を更新して Templates を開きます。", "Qwen Image または Qwen Image Edit を選び、案内される必要ファイルをダウンロードします。", "Civitai から Qwen 用 NSFW LoRA を <code>models/loras</code> に追加して生成します。"]}
+      {
+        "name": "Venice",
+        "steps": [
+          "venice.ai にアクセスし無料アカウントを作成します。",
+          "設定（Settings）を開き、Safe Mode をオフにして 18 歳以上であることを確認します。",
+          "画像モデルを選び、プロンプトを入力して生成します。"
+        ]
+      },
+      {
+        "name": "Perchance",
+        "steps": [
+          "Perchance の AI 画像生成ページを開きます（登録不要）。",
+          "プロンプトを入力してスタイルを選びます。",
+          "生成を押します。成人向けプロンプトも通り、自分で保存しない限り残されません。"
+        ]
+      },
+      {
+        "name": "Unstable Diffusion",
+        "steps": [
+          "unstability.ai にアクセスし無料登録します。",
+          "実写・アニメなどのスタイルを選び、プロンプトを入力します。",
+          "毎日付与される無料クレジットで生成します。"
+        ]
+      },
+      {
+        "name": "ArtBot (AI Horde)",
+        "steps": [
+          "artbot.site を開きます（アカウント不要）。",
+          "設定で NSFW を許可し、Pony や Juggernaut などのモデルを選びます。",
+          "プロンプトを入力して生成します。ボランティア GPU で処理されるため少し待ちます。"
+        ]
+      },
+      {
+        "name": "Frosting",
+        "steps": [
+          "frosting.ai で生年月日を入力して登録します。",
+          "アニメ・ケモノ（Furry）・写真からスタイルを選びます。",
+          "プロンプトを入力し、100 回分の無料枠で生成。画像は非公開のままです。"
+        ]
+      },
+      {
+        "name": "Civitai Generate",
+        "steps": [
+          "civitai.com にログインし、設定で成人向けコンテンツ（Mature content）をオンにします。",
+          "Generate 画面を開き、Pony Realism や Lustify などのチェックポイントを選びます。",
+          "プロンプトを入力し、毎日の無料 Buzz で生成します。"
+        ]
+      },
+      {
+        "name": "NSFW Wan",
+        "steps": [
+          "nsfwwan.video を開き、18 歳以上であることを確認します。",
+          "AI 成人キャラクターの画像をアップロードするか、テキストプロンプトを入力します。",
+          "Wan モデルを選択して短い動画を生成します。"
+        ]
+      },
+      {
+        "name": "BoredSexy Studio",
+        "steps": [
+          "boredsexy.studio を開き、18+ を確認して登録し無料クレジットを受け取ります。",
+          "ファンタジーテンプレートを選ぶか、独自のプロンプトを書きます。",
+          "AI モデルを主役に指定して、画像や動画を生成します。"
+        ]
+      },
+      {
+        "name": "Locally Uncensored",
+        "steps": [
+          "公式サイトから Windows / Linux / Mac 用インストーラーをダウンロードします。",
+          "実行すると Ollama や LM Studio を自動検出し、ComfyUI もセットアップしてくれます。",
+          "チャット・画像・動画向けのモデルを選んで開始します。"
+        ]
+      },
+      {
+        "name": "GLM 5.3 Uncensored",
+        "steps": [
+          "TabbyAPI または ExLlamaV3 ローダー入りの text-generation-webui を導入します。",
+          "Hugging Face から EXL3 3.0bpw フォルダ（約 55 GB）をダウンロードします。",
+          "VRAM 64 GB 以上の環境で ExLlamaV3 ローダーから読み込んでチャットします。"
+        ]
+      },
+      {
+        "name": "AnimateDiff Evolved",
+        "steps": [
+          "ComfyUI の Manager で AnimateDiff Evolved を検索しインストールします。",
+          "モーションモジュール（<code>mm_sd_v15_v2</code> や SDXL 用など）を models フォルダに入れます。",
+          "サンプルワークフローを開き、好みの NSFW チェックポイントを選んでレンダリングします。"
+        ]
+      },
+      {
+        "name": "Qwen Image",
+        "steps": [
+          "ComfyUI を更新して Templates を開きます。",
+          "Qwen Image または Qwen Image Edit を選び、案内される必要ファイルをダウンロードします。",
+          "Civitai から Qwen 用 NSFW LoRA を <code>models/loras</code> に追加して生成します。"
+        ]
+      }
     ]
   },
   "list": {
@@ -308,66 +556,304 @@
     "searchPlaceholder": "54 ツールを検索（日本語・英語対応）",
     "searchAria": "ツールを検索",
     "filterAria": "カテゴリ絞り込み",
-    "filters": {"all": "すべて", "image": "画像", "video": "動画", "local": "ローカル", "online": "オンライン", "free": "無料", "llm": "LLM"},
+    "filters": {
+      "all": "すべて",
+      "image": "画像",
+      "video": "動画",
+      "local": "ローカル",
+      "online": "オンライン",
+      "free": "無料",
+      "llm": "LLM"
+    },
     "shownFmt": "{n} 件表示",
     "empty": "一致するツールが見つかりません。別のキーワードをお試しください。",
-    "badges": {"model": "ローカルモデル", "hub": "モデルハブ", "web": "Web 生成", "ui": "ローカル UI", "llm": "無検閲 LLM"},
-    "tags": {"image": "画像", "video": "動画", "image_video": "画像 + 動画", "text": "テキスト", "free": "無料", "freemium": "フリーミアム", "paid": "有料"},
+    "badges": {
+      "model": "ローカルモデル",
+      "hub": "モデルハブ",
+      "web": "Web 生成",
+      "ui": "ローカル UI",
+      "llm": "無検閲 LLM"
+    },
+    "tags": {
+      "image": "画像",
+      "video": "動画",
+      "image_video": "画像 + 動画",
+      "text": "テキスト",
+      "free": "無料",
+      "freemium": "フリーミアム",
+      "paid": "有料"
+    },
     "cards": [
-      {"name": "Pony V7", "best": "最新の Pony ベースモデル。アニメ・ケモノ・実写に対応し、ヌード制限なしで学習。", "q": "pony v7 newest pony base. anime, furry and realistic, trained without a nudity filter. local model image free ローカルモデル 画像 無料 最新 pony ベース アニメ ケモノ 実写 ヌード制限なし"},
-      {"name": "Pony Diffusion V6 XL", "best": "数千もの成人向け LoRA を支える定番 SDXL チェックポイント。", "q": "pony diffusion v6 xl the classic sdxl checkpoint behind thousands of adult loras. local model image free ローカルモデル 画像 無料 定番 sdxl 成人向け lora"},
-      {"name": "Illustrious XL", "best": "最高峰のアニメ系 SDXL ベース。膨大なタグ知識を持ち、成人向けタグも標準対応。", "q": "illustrious xl top anime sdxl base. huge tag knowledge, adult tags work out of the box. local model image free ローカルモデル 画像 無料 アニメ sdxl タグ 成人向け"},
-      {"name": "NoobAI XL", "best": "より大規模なデータセットで微調整された Illustrious 派生。シャープなアニメ調と高いタグ制御力。", "q": "noobai xl illustrious finetune on a bigger dataset. sharp anime with full tag control. local model image free ローカルモデル 画像 無料 アニメ illustrious 微調整"},
-      {"name": "WAI Illustrious SDXL", "best": "最もダウンロードされている Illustrious マージの一つ。クリーンなアニメ画風で検閲なし。", "q": "wai illustrious sdxl one of the most downloaded illustrious mixes. clean anime, no filter. local model image free ローカルモデル 画像 無料 アニメ マージ 無検閲"},
-      {"name": "Chroma1 HD", "best": "無検閲で学習された Flux ベースのオープンモデル。Apache 2.0 ライセンス。", "q": "chroma1 hd open flux based model trained uncensored. apache 2.0 license. local model image free ローカルモデル 画像 無料 flux 無検閲 オープン"},
-      {"name": "Juggernaut XL", "best": "定番の SDXL リアル系チェックポイント。適切なプロンプトでヌード表現も自然。", "q": "juggernaut xl go to sdxl realism checkpoint. handles nudity well with the right prompt. local model image free ローカルモデル 画像 無料 リアル sdxl ヌード"},
-      {"name": "RealVisXL V5", "best": "実写級の人物と肌質に定評のある SDXL モデル。成人向け LoRA の定番ベース。", "q": "realvisxl v5 photoreal sdxl people and skin. popular base for adult loras. local model image free ローカルモデル 画像 無料 リアル 実写 肌質 lora"},
-      {"name": "Lustify SDXL", "best": "最初から NSFW 実写用途に特化して学習されたリアル系 SDXL チェックポイント。", "q": "lustify sdxl realistic sdxl checkpoint made for nsfw from the start. local model image free ローカルモデル 画像 無料 リアル sdxl nsfw 特化"},
-      {"name": "Z Image Turbo", "best": "高速な 6B リアル系モデル。フィルタは軽度で VRAM 12 GB で動作。", "q": "z image turbo fast 6b photoreal model. light filtering, runs on 12 gb. local model image free ローカルモデル 画像 無料 高速 6b リアル 12gb"},
-      {"name": "Pony Realism", "best": "リアル調の Pony ファインチューン。Pony のタグや LoRA 資産を活かしつつ自然な肌と光を再現。", "q": "pony realism realistic pony finetune. real skin and light with all the pony tags and loras. local model image free ローカルモデル 画像 無料 リアル pony タグ lora"},
-      {"name": "CyberRealistic Pony", "best": "端正な顔立ちに仕上がるフォトリアル Pony マージ。成人向けリアル系の超人気モデル。", "q": "cyberrealistic pony photoreal pony mix with clean faces. huge favourite for adult realism. local model image free ローカルモデル 画像 無料 リアル pony 顔が綺麗"},
-      {"name": "CyberRealistic CyberIllustrious", "best": "Illustrious のタグ制御力を備えた実写写真調のファインチューン。", "q": "cyberrealistic cyberillustrious illustrious finetune that looks like a real photo, with illustrious tag control. local model image free ローカルモデル 画像 無料 リアル 実写 illustrious"},
-      {"name": "UnCanny Chroma", "best": "フォトリアル特化の Chroma ファインチューン。自然な文章でリアルな人物を無検閲生成。", "q": "uncanny chroma photoreal chroma finetune. natural sentences, real looking people, no filter. local model image free ローカルモデル 画像 無料 リアル chroma 自然文 無検閲"},
-      {"name": "Qwen models", "best": "Qwen Image と Qwen Image Edit。オープンウェイトで制限が緩く、Civitai に NSFW LoRA が豊富。", "q": "qwen models qwen image and qwen image edit. open weights, light filter, nsfw loras on civitai. local model image free ローカルモデル 画像 無料 qwen 画像編集"},
-      {"name": "Flux finetunes", "best": "純正 Flux は SFW 仕様だが、成人向けファインチューンや LoRA が Civitai に集結。", "q": "flux finetunes base flux is sfw. the adult finetunes and loras live on civitai. local model image free ローカルモデル 画像 無料 flux 微調整 lora"},
-      {"name": "Smooth Mix Wan 2.2", "best": "高速化 LoRA 内蔵の Wan 2.2 NSFW ファインチューン。わずか 4 〜 6 ステップで動画生成。", "q": "smooth mix wan 2.2 wan 2.2 nsfw finetune with the speed lora baked in. 4 to 6 steps. local model video free ローカルモデル 動画 無料 wan 2.2 高速"},
-      {"name": "Wan 2.2", "best": "最高峰のオープン動画モデル。Civitai 上で巨大な NSFW LoRA エコシステムが形成。", "q": "wan 2.2 best open video model. huge nsfw lora scene on civitai. local model video free ローカルモデル 動画 無料 オープン動画モデル"},
-      {"name": "HunyuanVideo 1.5", "best": "Tencent 発のオープン動画モデル。内蔵フィルタなし、ダイナミックな動きが魅力。", "q": "hunyuanvideo 1.5 tencent open video model, no built in filter, strong motion. local model video free ローカルモデル 動画 無料 テンセント フィルタなし"},
-      {"name": "LTX 2.3", "best": "音声付きの高速オープン動画モデル。ミドルレンジ GPU でも動作。", "q": "ltx 2.3 fast open video with audio. runs on mid range gpus. local model video free ローカルモデル 動画 無料 音声付き 高速"},
-      {"name": "FramePack", "best": "わずか VRAM 6 GB で 1 枚の静止画から長尺クリップを生成可能。", "q": "framepack turn one image into a long clip on just 6 gb vram. local model video free ローカルモデル 動画 無料 静止画から動画 6gb 低vram"},
-      {"name": "Civitai", "best": "成人向けチェックポイントと LoRA の最大手ハブ。設定から成人向け表示を有効化。", "q": "civitai biggest hub for adult checkpoints and loras. turn on mature content in settings. model hub image + video freemium モデルハブ オンライン 画像 動画 フリーミアム"},
-      {"name": "Civitai Generate", "best": "Buzz クレジットを使ってブラウザ上で Civitai モデルを実行。先に成人向け表示をオン。", "q": "civitai generate run civitai models in your browser with buzz credits. turn on mature content first. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム"},
-      {"name": "TensorHub", "best": "Tensor.art の SFW 化に伴い、成人向けモデルの受け皿として移行したハブ。", "q": "tensorhub tensor.art went sfw, so its adult models moved here. model hub image + video freemium モデルハブ オンライン 画像 動画 フリーミアム"},
-      {"name": "SeaArt", "best": "膨大な LoRA ライブラリを保有。年齢確認後のプライベートモードで成人向け生成が可能。", "q": "seaart massive lora library. adult gens in private mode after age check. model hub image + video freemium モデルハブ オンライン 画像 動画 フリーミアム"},
-      {"name": "Unstable Diffusion", "best": "当初から無検閲アート向けに構築された生成サイト。毎日無料枠あり。", "q": "unstable diffusion built for unfiltered art from day one. free daily gens. web generator image freemium web生成 オンライン 画像 フリーミアム 毎日無料"},
-      {"name": "Perchance", "best": "登録不要・回数無制限。広告運営のため無料で成人向けプロンプトも生成可能。", "q": "perchance no sign up, no limit. adult prompts work, ads pay for it. web generator image free web生成 オンライン 画像 無料 登録不要 無制限"},
-      {"name": "Venice", "best": "プライバシー重視の無検閲チャット・画像・動画サイト。Safe Mode をオフにして利用。", "q": "venice private uncensored chat, image and video. turn off safe mode. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム プライバシー"},
-      {"name": "Pollinations", "best": "オープンモデルを使った無料画像 API。セーフフィルタは任意で解除可能。", "q": "pollinations free image api with open models. safe filter is optional. web generator image free web生成 オンライン 画像 無料 api"},
-      {"name": "Mage", "best": "画像・動画ともに豊富なモデルメニューを搭載。18 歳以上向けに成人モードを提供。", "q": "mage huge model menu for image and video. adult mode for 18+ users. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム"},
-      {"name": "Dezgo", "best": "成人表現の切り替えスイッチを備えた無料オンライン生成ツール。", "q": "dezgo free online generator with an explicit content switch. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム"},
-      {"name": "AI Horde", "best": "ボランティア GPU による分散生成ネットワーク。アカウント不要、許可ワーカーで NSFW 対応。", "q": "ai horde volunteer gpus, no account. nsfw allowed on opted in workers. web generator image free web生成 オンライン 画像 無料 分散gpu"},
-      {"name": "ArtBot", "best": "AI Horde を手軽に使える Web アプリ。NSFW 切替や任意のモデル選択に対応。", "q": "artbot easy web app on top of ai horde. toggle nsfw, pick any model. web generator image free web生成 オンライン 画像 無料"},
-      {"name": "Frosting", "best": "100 回まで無料生成。成人向けアニメ・ケモノ・写真に対応し、標準で非公開。", "q": "frosting 100 free gens. adult anime, furry and photo styles, private by default. web generator image freemium web生成 オンライン 画像 フリーミアム 非公開"},
-      {"name": "PixAI", "best": "アニメ系に強いプラットフォーム。成人向けアニメは許可（リアル系 NSFW は不可）。", "q": "pixai best for anime. adult anime is allowed, realistic nsfw is not. web generator image + video freemium web生成 オンライン 画像 動画 アニメ フリーミアム"},
-      {"name": "Moescape", "best": "旧 Yodayo の新拠点。アニメイラスト中心で、年齢確認済み成人向け 18+ モードあり。", "q": "moescape yodayo's new home. anime art with an 18+ mode for verified adults. web generator image freemium web生成 オンライン 画像 アニメ フリーミアム"},
-      {"name": "Promptchan", "best": "無料枠を備えた成人向け画像・動画オンライン生成サービス。", "q": "promptchan adult image and video maker with a free tier. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム"},
-      {"name": "PornWorks", "best": "画像とショート動画向けのプリセットが充実した成人向けジェネレーター。", "q": "pornworks adult generator with presets for image and short video. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム"},
-      {"name": "Seduced", "best": "動画生成・クリップ延長・カスタムモデル対応の有料プロ向け成人ジェネレーター。", "q": "seduced pro adult generator with video, extend and custom models. web generator image + video paid web生成 オンライン 画像 動画 有料"},
-      {"name": "NSFW Generator", "best": "公開ギャラリー付きのシンプルな成人向けテキストから画像生成サイト。", "q": "nsfw generator simple adult prompt to image with a public gallery. web generator image freemium web生成 オンライン 画像 フリーミアム"},
-      {"name": "Aitubo", "best": "NSFW オプションを備えた複合型の画像・動画制作プラットフォーム。", "q": "aitubo mixed image and video platform with an nsfw option. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム"},
-      {"name": "NSFW Wan", "best": "Wan 2.1 〜 2.7 の NSFW 微調整版をブラウザで実行。インストール不要で画像・テキストから動画化。", "q": "nsfw wan wan 2.1 to 2.7 nsfw finetunes in the browser. image or text to video, no install. web generator video freemium web生成 オンライン 動画 フリーミアム"},
-      {"name": "BoredSexy Studio", "best": "プライベート重視の成人向け画像・動画スタジオ。登録時に無料クレジット付与。", "q": "boredsexy studio private adult image and video studio. free credits when you sign up. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム"},
-      {"name": "ComfyUI", "best": "ノードベースの最強ローカル UI。本リストのあらゆる画像・動画モデルを実行可能。", "q": "comfyui node based ui. runs every model here, image and video. local ui image + video free ローカルui 画像 動画 無料 ノード"},
-      {"name": "Forge Neo", "best": "A1111 風の扱いやすい高速 UI。Flux・Chroma・Wan にも対応。", "q": "forge neo a1111 style ui, faster, supports flux, chroma and wan. local ui image free ローカルui 画像 無料 高速"},
-      {"name": "SwarmUI", "best": "前面はわかりやすいタブ型 UI、裏側では ComfyUI の強力なエンジンが動作。", "q": "swarmui simple tabs up front, comfyui power underneath. local ui image + video free ローカルui 画像 動画 無料"},
-      {"name": "Fooocus", "best": "プロンプトを入力するだけですぐ生成。SDXL を最も手軽に始められる UI。", "q": "fooocus type a prompt and go. easiest start for sdxl. local ui image free ローカルui 画像 無料 初心者 sdxl"},
-      {"name": "InvokeAI", "best": "インペイントやアウトペイントに強い洗練されたキャンバス UI。ローカル版は無料。", "q": "invokeai polished canvas for inpaint and outpaint. free local version. local ui image free ローカルui 画像 無料 インペイント"},
-      {"name": "Draw Things", "best": "Mac・iPhone・iPad 向けのローカルアプリ。完全オフラインで検閲なし。", "q": "draw things local app for mac, iphone and ipad. no filter, offline. local ui image + video free ローカルui 画像 動画 無料 mac iphone ipad オフライン"},
-      {"name": "Locally Uncensored", "best": "無検閲チャット・Flux 画像・Wan 動画をまとめて導入できる一体型インストーラー。オープンソースかつオンライン利用も可。", "q": "locally uncensored one installer for uncensored chat, flux images and wan video. open source, or online with no gpu. local ui image + video free ローカルui 画像 動画 無料 オールインワン"},
-      {"name": "AnimateDiff Evolved", "best": "任意の SD 1.5 / SDXL モデルをアニメーション化できる ComfyUI ノード群。", "q": "animatediff evolved comfyui nodes that animate any sd 1.5 or sdxl checkpoint, so your nsfw models move. local ui video free ローカルui 動画 無料 アニメーション comfyui"},
-      {"name": "Stability Matrix", "best": "上記の各種ローカル UI とモデルを一括管理・ワンクリック導入できるランチャー。", "q": "stability matrix one click installer for all the uis and models above. local ui image + video free ローカルui 画像 動画 無料 管理ツール"},
-      {"name": "Pinokio", "best": "動画ツールを含む各種ローカル AI アプリをワンクリックで起動できるランチャー。", "q": "pinokio one click launcher for local ai apps, including video. local ui image + video free ローカルui 画像 動画 無料 ランチャー"},
-      {"name": "GLM 5.3 Uncensored", "best": "拒否応答を除去した 146B パラメータの GLM 5.3。ExLlamaV3 用 EXL3 3.0bpw 量子化版、VRAM 約 64 GB 必要。", "q": "glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free 無検閲llm テキスト ローカル 無料"}
+      {
+        "name": "Pony V7",
+        "best": "最新の Pony ベースモデル。アニメ・ケモノ・実写に対応し、ヌード制限なしで学習。",
+        "q": "pony v7 newest pony base. anime, furry and realistic, trained without a nudity filter. local model image free ローカルモデル 画像 無料 最新 pony ベース アニメ ケモノ 実写 ヌード制限なし"
+      },
+      {
+        "name": "Pony Diffusion V6 XL",
+        "best": "数千もの成人向け LoRA を支える定番 SDXL チェックポイント。",
+        "q": "pony diffusion v6 xl the classic sdxl checkpoint behind thousands of adult loras. local model image free ローカルモデル 画像 無料 定番 sdxl 成人向け lora"
+      },
+      {
+        "name": "Illustrious XL",
+        "best": "最高峰のアニメ系 SDXL ベース。膨大なタグ知識を持ち、成人向けタグも標準対応。",
+        "q": "illustrious xl top anime sdxl base. huge tag knowledge, adult tags work out of the box. local model image free ローカルモデル 画像 無料 アニメ sdxl タグ 成人向け"
+      },
+      {
+        "name": "NoobAI XL",
+        "best": "より大規模なデータセットで微調整された Illustrious 派生。シャープなアニメ調と高いタグ制御力。",
+        "q": "noobai xl illustrious finetune on a bigger dataset. sharp anime with full tag control. local model image free ローカルモデル 画像 無料 アニメ illustrious 微調整"
+      },
+      {
+        "name": "WAI Illustrious SDXL",
+        "best": "最もダウンロードされている Illustrious マージの一つ。クリーンなアニメ画風で検閲なし。",
+        "q": "wai illustrious sdxl one of the most downloaded illustrious mixes. clean anime, no filter. local model image free ローカルモデル 画像 無料 アニメ マージ 無検閲"
+      },
+      {
+        "name": "Chroma1 HD",
+        "best": "無検閲で学習された Flux ベースのオープンモデル。Apache 2.0 ライセンス。",
+        "q": "chroma1 hd open flux based model trained uncensored. apache 2.0 license. local model image free ローカルモデル 画像 無料 flux 無検閲 オープン"
+      },
+      {
+        "name": "Juggernaut XL",
+        "best": "定番の SDXL リアル系チェックポイント。適切なプロンプトでヌード表現も自然。",
+        "q": "juggernaut xl go to sdxl realism checkpoint. handles nudity well with the right prompt. local model image free ローカルモデル 画像 無料 リアル sdxl ヌード"
+      },
+      {
+        "name": "RealVisXL V5",
+        "best": "実写級の人物と肌質に定評のある SDXL モデル。成人向け LoRA の定番ベース。",
+        "q": "realvisxl v5 photoreal sdxl people and skin. popular base for adult loras. local model image free ローカルモデル 画像 無料 リアル 実写 肌質 lora"
+      },
+      {
+        "name": "Lustify SDXL",
+        "best": "最初から NSFW 実写用途に特化して学習されたリアル系 SDXL チェックポイント。",
+        "q": "lustify sdxl realistic sdxl checkpoint made for nsfw from the start. local model image free ローカルモデル 画像 無料 リアル sdxl nsfw 特化"
+      },
+      {
+        "name": "Z Image Turbo",
+        "best": "高速な 6B リアル系モデル。フィルタは軽度で VRAM 12 GB で動作。",
+        "q": "z image turbo fast 6b photoreal model. light filtering, runs on 12 gb. local model image free ローカルモデル 画像 無料 高速 6b リアル 12gb"
+      },
+      {
+        "name": "Pony Realism",
+        "best": "リアル調の Pony ファインチューン。Pony のタグや LoRA 資産を活かしつつ自然な肌と光を再現。",
+        "q": "pony realism realistic pony finetune. real skin and light with all the pony tags and loras. local model image free ローカルモデル 画像 無料 リアル pony タグ lora"
+      },
+      {
+        "name": "CyberRealistic Pony",
+        "best": "端正な顔立ちに仕上がるフォトリアル Pony マージ。成人向けリアル系の超人気モデル。",
+        "q": "cyberrealistic pony photoreal pony mix with clean faces. huge favourite for adult realism. local model image free ローカルモデル 画像 無料 リアル pony 顔が綺麗"
+      },
+      {
+        "name": "CyberRealistic CyberIllustrious",
+        "best": "Illustrious のタグ制御力を備えた実写写真調のファインチューン。",
+        "q": "cyberrealistic cyberillustrious illustrious finetune that looks like a real photo, with illustrious tag control. local model image free ローカルモデル 画像 無料 リアル 実写 illustrious"
+      },
+      {
+        "name": "UnCanny Chroma",
+        "best": "フォトリアル特化の Chroma ファインチューン。自然な文章でリアルな人物を無検閲生成。",
+        "q": "uncanny chroma photoreal chroma finetune. natural sentences, real looking people, no filter. local model image free ローカルモデル 画像 無料 リアル chroma 自然文 無検閲"
+      },
+      {
+        "name": "Qwen models",
+        "best": "Qwen Image と Qwen Image Edit。オープンウェイトで制限が緩く、Civitai に NSFW LoRA が豊富。",
+        "q": "qwen models qwen image and qwen image edit. open weights, light filter, nsfw loras on civitai. local model image free ローカルモデル 画像 無料 qwen 画像編集"
+      },
+      {
+        "name": "Flux finetunes",
+        "best": "純正 Flux は SFW 仕様だが、成人向けファインチューンや LoRA が Civitai に集結。",
+        "q": "flux finetunes base flux is sfw. the adult finetunes and loras live on civitai. local model image free ローカルモデル 画像 無料 flux 微調整 lora"
+      },
+      {
+        "name": "Smooth Mix Wan 2.2",
+        "best": "高速化 LoRA 内蔵の Wan 2.2 NSFW ファインチューン。わずか 4 〜 6 ステップで動画生成。",
+        "q": "smooth mix wan 2.2 wan 2.2 nsfw finetune with the speed lora baked in. 4 to 6 steps. local model video free ローカルモデル 動画 無料 wan 2.2 高速"
+      },
+      {
+        "name": "Wan 2.2",
+        "best": "最高峰のオープン動画モデル。Civitai 上で巨大な NSFW LoRA エコシステムが形成。",
+        "q": "wan 2.2 best open video model. huge nsfw lora scene on civitai. local model video free ローカルモデル 動画 無料 オープン動画モデル"
+      },
+      {
+        "name": "HunyuanVideo 1.5",
+        "best": "Tencent 発のオープン動画モデル。内蔵フィルタなし、ダイナミックな動きが魅力。",
+        "q": "hunyuanvideo 1.5 tencent open video model, no built in filter, strong motion. local model video free ローカルモデル 動画 無料 テンセント フィルタなし"
+      },
+      {
+        "name": "LTX 2.3",
+        "best": "音声付きの高速オープン動画モデル。ミドルレンジ GPU でも動作。",
+        "q": "ltx 2.3 fast open video with audio. runs on mid range gpus. local model video free ローカルモデル 動画 無料 音声付き 高速"
+      },
+      {
+        "name": "FramePack",
+        "best": "わずか VRAM 6 GB で 1 枚の静止画から長尺クリップを生成可能。",
+        "q": "framepack turn one image into a long clip on just 6 gb vram. local model video free ローカルモデル 動画 無料 静止画から動画 6gb 低vram"
+      },
+      {
+        "name": "Civitai",
+        "best": "成人向けチェックポイントと LoRA の最大手ハブ。設定から成人向け表示を有効化。",
+        "q": "civitai biggest hub for adult checkpoints and loras. turn on mature content in settings. model hub image + video freemium モデルハブ オンライン 画像 動画 フリーミアム"
+      },
+      {
+        "name": "Civitai Generate",
+        "best": "Buzz クレジットを使ってブラウザ上で Civitai モデルを実行。先に成人向け表示をオン。",
+        "q": "civitai generate run civitai models in your browser with buzz credits. turn on mature content first. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム"
+      },
+      {
+        "name": "TensorHub",
+        "best": "Tensor.art の SFW 化に伴い、成人向けモデルの受け皿として移行したハブ。",
+        "q": "tensorhub tensor.art went sfw, so its adult models moved here. model hub image + video freemium モデルハブ オンライン 画像 動画 フリーミアム"
+      },
+      {
+        "name": "SeaArt",
+        "best": "膨大な LoRA ライブラリを保有。年齢確認後のプライベートモードで成人向け生成が可能。",
+        "q": "seaart massive lora library. adult gens in private mode after age check. model hub image + video freemium モデルハブ オンライン 画像 動画 フリーミアム"
+      },
+      {
+        "name": "Unstable Diffusion",
+        "best": "当初から無検閲アート向けに構築された生成サイト。毎日無料枠あり。",
+        "q": "unstable diffusion built for unfiltered art from day one. free daily gens. web generator image freemium web生成 オンライン 画像 フリーミアム 毎日無料"
+      },
+      {
+        "name": "Perchance",
+        "best": "登録不要・回数無制限。広告運営のため無料で成人向けプロンプトも生成可能。",
+        "q": "perchance no sign up, no limit. adult prompts work, ads pay for it. web generator image free web生成 オンライン 画像 無料 登録不要 無制限"
+      },
+      {
+        "name": "Venice",
+        "best": "プライバシー重視の無検閲チャット・画像・動画サイト。Safe Mode をオフにして利用。",
+        "q": "venice private uncensored chat, image and video. turn off safe mode. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム プライバシー"
+      },
+      {
+        "name": "Pollinations",
+        "best": "オープンモデルを使った無料画像 API。セーフフィルタは任意で解除可能。",
+        "q": "pollinations free image api with open models. safe filter is optional. web generator image free web生成 オンライン 画像 無料 api"
+      },
+      {
+        "name": "Mage",
+        "best": "画像・動画ともに豊富なモデルメニューを搭載。18 歳以上向けに成人モードを提供。",
+        "q": "mage huge model menu for image and video. adult mode for 18+ users. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム"
+      },
+      {
+        "name": "Dezgo",
+        "best": "成人表現の切り替えスイッチを備えた無料オンライン生成ツール。",
+        "q": "dezgo free online generator with an explicit content switch. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム"
+      },
+      {
+        "name": "AI Horde",
+        "best": "ボランティア GPU による分散生成ネットワーク。アカウント不要、許可ワーカーで NSFW 対応。",
+        "q": "ai horde volunteer gpus, no account. nsfw allowed on opted in workers. web generator image free web生成 オンライン 画像 無料 分散gpu"
+      },
+      {
+        "name": "ArtBot",
+        "best": "AI Horde を手軽に使える Web アプリ。NSFW 切替や任意のモデル選択に対応。",
+        "q": "artbot easy web app on top of ai horde. toggle nsfw, pick any model. web generator image free web生成 オンライン 画像 無料"
+      },
+      {
+        "name": "Frosting",
+        "best": "100 回まで無料生成。成人向けアニメ・ケモノ・写真に対応し、標準で非公開。",
+        "q": "frosting 100 free gens. adult anime, furry and photo styles, private by default. web generator image freemium web生成 オンライン 画像 フリーミアム 非公開"
+      },
+      {
+        "name": "PixAI",
+        "best": "アニメ系に強いプラットフォーム。成人向けアニメは許可（リアル系 NSFW は不可）。",
+        "q": "pixai best for anime. adult anime is allowed, realistic nsfw is not. web generator image + video freemium web生成 オンライン 画像 動画 アニメ フリーミアム"
+      },
+      {
+        "name": "Moescape",
+        "best": "旧 Yodayo の新拠点。アニメイラスト中心で、年齢確認済み成人向け 18+ モードあり。",
+        "q": "moescape yodayo's new home. anime art with an 18+ mode for verified adults. web generator image freemium web生成 オンライン 画像 アニメ フリーミアム"
+      },
+      {
+        "name": "Promptchan",
+        "best": "無料枠を備えた成人向け画像・動画オンライン生成サービス。",
+        "q": "promptchan adult image and video maker with a free tier. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム"
+      },
+      {
+        "name": "PornWorks",
+        "best": "画像とショート動画向けのプリセットが充実した成人向けジェネレーター。",
+        "q": "pornworks adult generator with presets for image and short video. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム"
+      },
+      {
+        "name": "Seduced",
+        "best": "動画生成・クリップ延長・カスタムモデル対応の有料プロ向け成人ジェネレーター。",
+        "q": "seduced pro adult generator with video, extend and custom models. web generator image + video paid web生成 オンライン 画像 動画 有料"
+      },
+      {
+        "name": "NSFW Generator",
+        "best": "公開ギャラリー付きのシンプルな成人向けテキストから画像生成サイト。",
+        "q": "nsfw generator simple adult prompt to image with a public gallery. web generator image freemium web生成 オンライン 画像 フリーミアム"
+      },
+      {
+        "name": "Aitubo",
+        "best": "NSFW オプションを備えた複合型の画像・動画制作プラットフォーム。",
+        "q": "aitubo mixed image and video platform with an nsfw option. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム"
+      },
+      {
+        "name": "NSFW Wan",
+        "best": "Wan 2.1 〜 2.7 の NSFW 微調整版をブラウザで実行。インストール不要で画像・テキストから動画化。",
+        "q": "nsfw wan wan 2.1 to 2.7 nsfw finetunes in the browser. image or text to video, no install. web generator video freemium web生成 オンライン 動画 フリーミアム"
+      },
+      {
+        "name": "BoredSexy Studio",
+        "best": "プライベート重視の成人向け画像・動画スタジオ。登録時に無料クレジット付与。",
+        "q": "boredsexy studio private adult image and video studio. free credits when you sign up. web generator image + video freemium web生成 オンライン 画像 動画 フリーミアム"
+      },
+      {
+        "name": "ComfyUI",
+        "best": "ノードベースの最強ローカル UI。本リストのあらゆる画像・動画モデルを実行可能。",
+        "q": "comfyui node based ui. runs every model here, image and video. local ui image + video free ローカルui 画像 動画 無料 ノード"
+      },
+      {
+        "name": "Forge Neo",
+        "best": "A1111 風の扱いやすい高速 UI。Flux・Chroma・Wan にも対応。",
+        "q": "forge neo a1111 style ui, faster, supports flux, chroma and wan. local ui image free ローカルui 画像 無料 高速"
+      },
+      {
+        "name": "SwarmUI",
+        "best": "前面はわかりやすいタブ型 UI、裏側では ComfyUI の強力なエンジンが動作。",
+        "q": "swarmui simple tabs up front, comfyui power underneath. local ui image + video free ローカルui 画像 動画 無料"
+      },
+      {
+        "name": "Fooocus",
+        "best": "プロンプトを入力するだけですぐ生成。SDXL を最も手軽に始められる UI。",
+        "q": "fooocus type a prompt and go. easiest start for sdxl. local ui image free ローカルui 画像 無料 初心者 sdxl"
+      },
+      {
+        "name": "InvokeAI",
+        "best": "インペイントやアウトペイントに強い洗練されたキャンバス UI。ローカル版は無料。",
+        "q": "invokeai polished canvas for inpaint and outpaint. free local version. local ui image free ローカルui 画像 無料 インペイント"
+      },
+      {
+        "name": "Draw Things",
+        "best": "Mac・iPhone・iPad 向けのローカルアプリ。完全オフラインで検閲なし。",
+        "q": "draw things local app for mac, iphone and ipad. no filter, offline. local ui image + video free ローカルui 画像 動画 無料 mac iphone ipad オフライン"
+      },
+      {
+        "name": "Locally Uncensored",
+        "best": "無検閲チャット・Flux 画像・Wan 動画をまとめて導入できる一体型インストーラー。オープンソースかつオンライン利用も可。",
+        "q": "locally uncensored one installer for uncensored chat, flux images and wan video. open source, or online with no gpu. local ui image + video free ローカルui 画像 動画 無料 オールインワン"
+      },
+      {
+        "name": "AnimateDiff Evolved",
+        "best": "任意の SD 1.5 / SDXL モデルをアニメーション化できる ComfyUI ノード群。",
+        "q": "animatediff evolved comfyui nodes that animate any sd 1.5 or sdxl checkpoint, so your nsfw models move. local ui video free ローカルui 動画 無料 アニメーション comfyui"
+      },
+      {
+        "name": "Stability Matrix",
+        "best": "上記の各種ローカル UI とモデルを一括管理・ワンクリック導入できるランチャー。",
+        "q": "stability matrix one click installer for all the uis and models above. local ui image + video free ローカルui 画像 動画 無料 管理ツール"
+      },
+      {
+        "name": "Pinokio",
+        "best": "動画ツールを含む各種ローカル AI アプリをワンクリックで起動できるランチャー。",
+        "q": "pinokio one click launcher for local ai apps, including video. local ui image + video free ローカルui 画像 動画 無料 ランチャー"
+      },
+      {
+        "name": "GLM 5.3 Uncensored",
+        "best": "拒否応答を除去した 146B パラメータの GLM 5.3。ExLlamaV3 用 EXL3 3.0bpw 量子化版、VRAM 約 64 GB 必要。",
+        "q": "glm 5.3 uncensored 146b glm 5.3 with refusals removed. exl3 3.0bpw quant for exllamav3, needs about 64 gb vram. uncensored llm text free 無検閲llm テキスト ローカル 無料"
+      }
     ]
   },
   "law": {
@@ -376,9 +862,16 @@
   },
   "footer": {
     "more": "その他の無料リソース集（原作者シリーズ）",
-    "links": ["無検閲画像 AI","PC ローカル無検閲 AI","無料 AI クレジット集","ロボティクス厳選集","@alannnfx (X)"],
+    "links": [
+      "無検閲画像 AI",
+      "PC ローカル無検閲 AI",
+      "無料 AI クレジット集",
+      "ロボティクス厳選集",
+      "@alannnfx (X)"
+    ],
     "credit": "本ページは <a href=\"https://uncensored-nsfw-ai.pages.dev/\" target=\"_blank\" rel=\"noopener\">uncensored-nsfw-ai.pages.dev</a> の多言語オープンソース版です（<a href=\"https://github.com/paipiange/uncensored-nsfw-ai-zh\" target=\"_blank\" rel=\"noopener\">GitHub: paipiange/uncensored-nsfw-ai-zh</a>）。",
     "disclaimer": "各画像は公式サンプル、OG 画像、またはアプリのスクリーンショットを使用しています。掲載ツールとの提携関係はありません。",
-    "heroCredit": "ヒーロー素材：ミロのヴィーナス（ルーヴル美術館・パブリックドメイン写真）。波の背景：Christian Ferrer（CC BY-SA 4.0、Wikimedia Commons）。"
+    "heroCredit": "ヒーロー素材：ミロのヴィーナス（ルーヴル美術館・パブリックドメイン写真）。波の背景：Christian Ferrer（CC BY-SA 4.0、Wikimedia Commons）。",
+    "githubSource": "GitHub ソース"
   }
 }
